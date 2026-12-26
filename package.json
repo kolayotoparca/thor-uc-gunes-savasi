@@ -2,7 +2,7 @@
   "name": "thor-uc-gunes-savasi",
   "private": true,
   "type": "module",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "dependencies": {
     "@fontsource/philosopher": "^6.0.0",
     "@fontsource/saira-semi-condensed": "^6.0.0",

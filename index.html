@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Thor: Üç Güneş Savaşı</title>
-<meta name="claude:search" content="Tek kişilik, üç boyutlu aksiyon oyunu (3D action game, hack and slash). Thor, savaş çekici Mjölnir ile yıldırım çağırır, uçar, dev kolos robotlarıyla dövüşür, üç dev ışın topunun ışınını yıldırım kalkanıyla durdurur ve sonunda zırhlı büyücü Morvane'yle savaşır. Son savaşta Odin'in gücünü alır, yıldırımları altına döner. Karanlık, sinematik; mavi yıldırım kızıl ışına ve yeşil büyüye karşı. İngilizce seslendirme, Türkçe altyazı. Yaklaşık 45 dakikalık hikâye, üç zorluk ve sonsuz dalga kipi; klavye-fare, oyun kolu ve dokunmatik ekranla oynanır.">
+<meta name="claude:search" content="Tek kişilik, üç boyutlu aksiyon oyunu (3D action game, hack and slash). Thor, savaş çekici Mjölnir ile yıldırım çağırır, uçar, dev Sentinel robotlarıyla dövüşür, dev bir ışını yıldırım kalkanıyla durdurur, Bifröst'ten geçip dostlarıyla konuşur ve sonunda zırhlı büyücü Viktor'la savaşır. Son savaşta Odin'in gücünü alır, yıldırımları altına döner. Karanlık, sinematik; mavi yıldırım kızıl ışına ve yeşil büyüye karşı. İngilizce seslendirme, Türkçe altyazı. Yaklaşık 75 dakikalık hikâye, sekiz yan hikâye, üç zorluk ve sonsuz dalga kipi; klavye-fare, oyun kolu ve dokunmatik ekranla oynanır.">
 <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
 <meta name="theme-color" content="#05080b">
 <link rel="stylesheet" href="style.css">
@@ -13,7 +13,7 @@
 <canvas id="c" aria-label="Oyun görüntüsü"></canvas>
 <div id="hud" class="off">
   <div id="edge"></div>
-  <div id="obj"><b></b><span></span></div>
+  <div id="sol"><div id="obj"><b></b><span></span></div><div id="yan" class="no"><b></b><span></span></div></div>
   <div id="top">
     <div id="crust" class="off"><label>Yer kabuğu</label><div class="bar"><i></i></div></div>
     <div id="boss" class="off"><label></label><div class="bar"><u></u><i></i></div><div class="po"><i></i></div></div>
@@ -28,6 +28,7 @@
     <div data-k="blink" class="lk"><svg viewBox="0 0 64 64"><path class="b" d="M32 3 61 32 32 61 3 32Z"/><path class="f" pathLength="100" d="M32 3 61 32 32 61 3 32Z"/><path class="g" d="M16 34h12l-3 9 15-15H28l4-10M44 24h6M42 32h9M38 40h8"/></svg><kbd></kbd></div>
     <div data-k="call" class="lk"><svg viewBox="0 0 64 64"><path class="b" d="M32 3 61 32 32 61 3 32Z"/><path class="f" pathLength="100" d="M32 3 61 32 32 61 3 32Z"/><path class="g" d="M34 12 26 28h8l-5 13M22 43h20M25 43v7h14v-7"/></svg><kbd></kbd></div>
   </div>
+  <div id="gelb" class="no"></div>
   <div id="combo"><b></b><span></span></div>
   <div id="ret"></div><div id="aim"></div><div id="fin"></div>
   <div id="nums"></div><div id="inds"></div>
@@ -41,6 +42,7 @@
   <div id="cmsg"></div>
 </div>
 <div id="toast"></div>
+<div id="kart"><small></small><p></p></div>
 <div id="chap"><small></small><h2></h2><p></p></div>
 <div id="sub"><b></b><span></span></div>
 <button id="skip" class="off">Geç <kbd data-k="ok"></kbd></button>

@@ -1,6 +1,6 @@
 # Thor: Üç Güneş Savaşı
 
-Tek kişilik, üç boyutlu aksiyon oyunu. Üç kara lale gökyüzünü deliyor; Thor çekici ve yıldırımıyla ışınlarının önünde duruyor, sonunda Morvane ile karşılaşıyor. Hikâye yaklaşık 45 dakika. İngilizce seslendirme, Türkçe altyazı.
+Tek kişilik, üç boyutlu aksiyon oyunu. Thor, Asgard'da Heimdall ve Tyr ile çay içerken dünyaları söndüren dev Sentineller belirir. Bifröst onu istila altındaki bir evrene indirir; yolun sonunda Viktor bekler. 34 bölüm, yaklaşık 75 dakika hikâye, sekiz yan hikâye. İngilizce seslendirme, Türkçe altyazı.
 
 ## İndir ve oyna
 
@@ -23,10 +23,11 @@ Tek kişilik, üç boyutlu aksiyon oyunu. Üç kara lale gökyüzünü deliyor; 
 | Q | Girdap |
 | R | En güçlü saldırı |
 | 1, 2, 3, V | Hikâyede açılan güçler |
-| Shift | Atıl |
+| Shift | Atıl (iki kez: takla) |
 | Boşluk | Zıpla, iki kez: uç |
 | C | Uçarken alçal |
 | Tab | Düşmana kilitlen |
+| G | Thor'un gelişimi: seviye, güç ve zırh |
 | Esc | Duraklat |
 
 Gamepad de çalışır.
@@ -45,7 +46,7 @@ Masaüstü uygulaması olarak çalıştırmak için:
 cd masaustu && npm ci && npm run baslat
 ```
 
-**Yeni sürüm:** `masaustu/package.json` içindeki sürümü artır, `SURUM.md` dosyasını yaz, `v1.0.1` gibi bir etiket gönder. GitHub kurulum dosyasını Windows'ta derler, kurup dener, sorun yoksa sürüm olarak yayımlar.
+**Yeni sürüm:** `masaustu/package.json` içindeki sürümü artır, `SURUM.md` dosyasını yaz, `v1.0.2` gibi bir etiket gönder. GitHub kurulum dosyasını Windows'ta derler, kurup dener, sorun yoksa sürüm olarak yayımlar.
 
 - `js/` oyun kodu, `data/` modeller, sesler ve müzik
 - `tools/` modelleri ve sesleri üreten betikler
@@ -58,4 +59,4 @@ cd masaustu && npm ci && npm run baslat
 - Yazı tipleri: Philosopher, Saira Semi Condensed (OFL 1.1)
 - Seslendirme ve ses efektleri: [ElevenLabs](https://elevenlabs.io)
 
-Hikâye, karakterler ve dünyalar özgündür. Thor, Odin, Freya, Tyr, Heimdall, Skadi, Sigrun ve Vidar kuzey söylencelerinden; Umay, Asena ve Ülgen Türk söylencelerinden esinlenir.
+Hikâye, karakterler ve dünyalar özgündür. Thor, Odin, Freya, Tyr, Heimdall, Loki, Skadi, Sigrun ve Vidar kuzey söylencelerinden; Umay, Asena ve Ülgen Türk söylencelerinden esinlenir.

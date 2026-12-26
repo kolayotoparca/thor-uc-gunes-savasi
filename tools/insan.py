@@ -154,6 +154,7 @@ H = {
  'skadi': dict(sex='female', race={C: 1}, old=.18, muscle=.88, weight=.42, prop=.8, t={'head/head-diamond': .5, 'cheek/*-cheek-bones-incr': .6, 'nose/nose-hump-incr': .2, 'chin/chin-bones-incr': .3}),
  'sigrun': dict(sex='female', race={N_: 1}, old=.04, muscle=.92, weight=.44, prop=.9, t={'head/head-oval': .5, 'cheek/*-cheek-bones-incr': .5}),
  'vidar': dict(sex='male', race={N_: .85, C: .15}, old=.20, muscle=1.0, weight=.62, prop=.8, t={'head/head-square': .5, 'chin/chin-width-incr': .4}),
+ 'loki': dict(sex='male', race={C: 1}, old=.14, muscle=.62, weight=.34, prop=.8, t={'head/head-invertedtriangular': .55, 'cheek/*-cheek-bones-incr': .55, 'nose/nose-hump-incr': .35, 'nose/nose-point-up': .25, 'eyes/*-eye-corner2-up': .40, 'chin/chin-bones-incr': .25}),
  'ulgen': dict(sex='male', race={C: .6, A_: .4}, old=.85, muscle=.70, weight=.50, prop=.5, t={'head/head-rectangular': .4, 'nose/nose-hump-incr': .4}),
  'thor': dict(sex='male', race={C: 1}, old=.16, muscle=1.0, weight=.56, prop=.9, curlR=[.55, 1.25, 1.30, 1.35, 1.40], t={'head/head-rectangular': .5, 'chin/chin-width-incr': .4, 'cheek/*-cheek-bones-incr': .45, 'chin/chin-bones-incr': .2}),
 }

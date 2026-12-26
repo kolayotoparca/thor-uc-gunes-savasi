@@ -4,3 +4,4 @@ masaustu/dist/
 masaustu/dene-*.png
 data/assets.bin
 __pycache__/
+/.env
