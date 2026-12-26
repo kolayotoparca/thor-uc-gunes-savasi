@@ -1,0 +1,39 @@
+{
+  "name": "thor-uc-gunes-savasi",
+  "productName": "Thor Uc Gunes Savasi",
+  "version": "1.0.0",
+  "description": "Thor: Üç Güneş Savaşı",
+  "author": "Üç Güneş Savaşı",
+  "main": "main.cjs",
+  "private": true,
+  "scripts": {
+    "hazirla": "node hazirla.mjs",
+    "baslat": "node hazirla.mjs && electron . --pencere",
+    "klasor": "node hazirla.mjs && electron-builder --win dir --x64 --publish never",
+    "exe": "makensis -V2 -INPUTCHARSET UTF8 -DSURUM=%npm_package_version% -DKAYNAK=dist/win-unpacked -DCIKTI=dist/Thor-Uc-Gunes-Savasi-Kurulum.exe kurulum.nsi",
+    "dene": "node dene.mjs"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0"
+  },
+  "build": {
+    "appId": "oyun.ucgunes.thor",
+    "electronLanguages": [
+      "tr",
+      "en-US"
+    ],
+    "files": [
+      "main.cjs",
+      "preload.cjs",
+      "simge.png",
+      "oyun/**/*"
+    ],
+    "win": {
+      "target": [
+        "dir"
+      ],
+      "icon": "simge.ico"
+    }
+  }
+}

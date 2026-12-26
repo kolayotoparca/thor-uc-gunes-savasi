@@ -1,0 +1,62 @@
+# v ile başlayan etiket gelince Windows'ta kurulum dosyasını derler, kurup dener, sağlamsa sürüm olarak yayımlar
+name: Windows kurulumu
+on:
+  push:
+    tags: ['v*']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  derle:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    defaults:
+      run:
+        working-directory: masaustu
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Paketleri kur
+        run: npm ci
+      - name: Oyunu paketle
+        run: |
+          node node_modules/electron/install.js
+          npm run klasor
+      - name: Kurulum dosyasını üret
+        run: |
+          if (-not (Get-Command makensis -ErrorAction SilentlyContinue)) {
+            if (-not (Test-Path "${env:ProgramFiles(x86)}\NSIS\makensis.exe")) { choco install nsis -y --no-progress }
+            $env:PATH += ";${env:ProgramFiles(x86)}\NSIS"
+          }
+          npm run exe
+          Get-Item dist/*.exe | Select-Object Name, Length
+      - name: Kur ve dene
+        run: |
+          Start-Process -Wait dist/Thor-Uc-Gunes-Savasi-Kurulum.exe -ArgumentList '/S'
+          $k = "$env:LOCALAPPDATA\Programs\Thor Uc Gunes Savasi"
+          if (-not (Test-Path "$k\Kaldir.exe")) { throw 'Kurulum tamamlanmadı' }
+          node dene.mjs "$k\Thor Uc Gunes Savasi.exe"
+      - name: Görüntüleri sakla
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: deneme
+          path: masaustu/dene-*.png
+          if-no-files-found: ignore
+      - name: Kurulum dosyasını sakla
+        uses: actions/upload-artifact@v4
+        with:
+          name: kurulum
+          path: masaustu/dist/Thor-Uc-Gunes-Savasi-Kurulum.exe
+          compression-level: 0
+      - name: Sürümü yayımla
+        if: startsWith(github.ref, 'refs/tags/v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $e = 'dist/Thor-Uc-Gunes-Savasi-Kurulum.exe'
+          gh release view "${{ github.ref_name }}" *> $null
+          if ($LASTEXITCODE -eq 0) { gh release upload "${{ github.ref_name }}" $e --clobber }
+          else { gh release create "${{ github.ref_name }}" $e --title "Thor - Üç Güneş Savaşı ${{ github.ref_name }}" --notes-file ../SURUM.md }

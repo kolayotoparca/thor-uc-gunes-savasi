@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Thor: Üç Güneş Savaşı</title>
+<meta name="claude:search" content="Tek kişilik, üç boyutlu aksiyon oyunu (3D action game, hack and slash). Thor, savaş çekici Mjölnir ile yıldırım çağırır, uçar, dev kolos robotlarıyla dövüşür, üç dev ışın topunun ışınını yıldırım kalkanıyla durdurur ve sonunda zırhlı büyücü Morvane'yle savaşır. Son savaşta Odin'in gücünü alır, yıldırımları altına döner. Karanlık, sinematik; mavi yıldırım kızıl ışına ve yeşil büyüye karşı. İngilizce seslendirme, Türkçe altyazı. Yaklaşık 45 dakikalık hikâye, üç zorluk ve sonsuz dalga kipi; klavye-fare, oyun kolu ve dokunmatik ekranla oynanır.">
+<meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no">
+<meta name="theme-color" content="#05080b">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<canvas id="c" aria-label="Oyun görüntüsü"></canvas>
+<div id="hud" class="off">
+  <div id="edge"></div>
+  <div id="obj"><b></b><span></span></div>
+  <div id="top">
+    <div id="crust" class="off"><label>Yer kabuğu</label><div class="bar"><i></i></div></div>
+    <div id="boss" class="off"><label></label><div class="bar"><u></u><i></i></div><div class="po"><i></i></div></div>
+  </div>
+  <div id="stat">
+    <div id="ult"><svg viewBox="0 0 64 64"><path class="b" d="M32 3 61 32 32 61 3 32Z"/><path class="f" pathLength="100" d="M32 3 61 32 32 61 3 32Z"/><path class="z" d="M36 14 22 35h8l-3 15 15-21h-9z"/></svg><kbd data-k="ult"></kbd></div>
+    <div class="bars"><div id="hp" class="bar"><u></u><i></i><s></s></div><div id="st" class="bar"><i></i></div><div id="sh" class="bar"><i></i></div></div>
+  </div>
+  <div id="abil">
+    <div data-k="quake" class="lk"><svg viewBox="0 0 64 64"><path class="b" d="M32 3 61 32 32 61 3 32Z"/><path class="f" pathLength="100" d="M32 3 61 32 32 61 3 32Z"/><path class="g" d="M14 40h9l4-7 5 12 5-9 3 4h10M32 14v11M27 21l5 5 5-5"/></svg><kbd></kbd></div>
+    <div data-k="whirl" class="lk"><svg viewBox="0 0 64 64"><path class="b" d="M32 3 61 32 32 61 3 32Z"/><path class="f" pathLength="100" d="M32 3 61 32 32 61 3 32Z"/><path class="g" d="M18 20h28M22 27h21M27 34h14M29 41h8M32 48h2"/></svg><kbd></kbd></div>
+    <div data-k="blink" class="lk"><svg viewBox="0 0 64 64"><path class="b" d="M32 3 61 32 32 61 3 32Z"/><path class="f" pathLength="100" d="M32 3 61 32 32 61 3 32Z"/><path class="g" d="M16 34h12l-3 9 15-15H28l4-10M44 24h6M42 32h9M38 40h8"/></svg><kbd></kbd></div>
+    <div data-k="call" class="lk"><svg viewBox="0 0 64 64"><path class="b" d="M32 3 61 32 32 61 3 32Z"/><path class="f" pathLength="100" d="M32 3 61 32 32 61 3 32Z"/><path class="g" d="M34 12 26 28h8l-5 13M22 43h20M25 43v7h14v-7"/></svg><kbd></kbd></div>
+  </div>
+  <div id="combo"><b></b><span></span></div>
+  <div id="ret"></div><div id="aim"></div><div id="fin"></div>
+  <div id="nums"></div><div id="inds"></div>
+  <div id="hint"></div>
+  <div id="clash" class="off">
+    <div class="cb"><label>Kalkan</label><div class="v"><i id="csh"></i></div></div>
+    <svg id="cg" viewBox="-110 -110 220 220"><circle class="o" r="100"/><path class="x" d="M-100 0h14M86 0h14M0-100v14M0 86v14"/><g id="cf"><circle class="fh" r="34"/><path class="fd" d="M0-13 13 0 0 13-13 0Z"/></g><g id="cm"><circle class="mr" r="30"/><path class="ml" d="M-30 0h-9M30 0h9M0-30v-9M0 30v9"/></g><g id="cq" visibility="hidden"><circle class="qt" r="44"/><circle class="qr" r="100"/></g></svg>
+    <div class="cb"><label>Geri itme</label><div class="v p"><i id="cpu"></i></div></div>
+    <p id="ck"></p>
+  </div>
+  <div id="cmsg"></div>
+</div>
+<div id="toast"></div>
+<div id="chap"><small></small><h2></h2><p></p></div>
+<div id="sub"><b></b><span></span></div>
+<button id="skip" class="off">Geç <kbd data-k="ok"></kbd></button>
+<div id="touch"><div id="tstick"><i></i></div>
+  <button data-a="pause" class="tp" aria-label="Duraklat">II</button>
+  <button data-a="attack" class="t1">Vur</button><button data-a="heavy" class="t2">Ağır</button><button data-a="dash" class="t3">Atıl</button><button data-a="jump" class="t4">Zıpla<br>Uç</button><button data-a="cast" class="t5">Yıldırım</button><button data-a="shield" class="t6">Kalkan</button><button data-a="spin" class="t7">Girdap</button><button data-a="aim" class="t8">Fırlat</button><button data-a="ult" class="t9">Öfke</button><button data-a="lock" class="ta">Kilit</button><button data-a="sink" class="tb">Alçal</button><button data-a="a1" class="tc lk">Yer<br>Yaran</button><button data-a="a2" class="td lk">Kasırga</button><button data-a="a3" class="te lk">Adım</button><button data-a="call" class="tf lk">Göğü<br>Çağır</button></div>
+<div id="cred"><div></div></div>
+<main id="scr"></main>
+<div id="load"><svg viewBox="0 0 64 64"><path d="M32 3 61 32 32 61 3 32Z"/><path d="M36 14 22 35h8l-3 15 15-21h-9z"/></svg><h1>Thor<small>Üç Güneş Savaşı</small></h1><div class="bar"><i></i></div><p>Hazırlanıyor</p></div>
+<script type="module" src="js/main.js" onerror="document.querySelector('#load p').textContent='Oyun dosyaları indirilemedi. Bağlantını denetleyip sayfayı yenile.';document.querySelector('#load .bar').style.display='none'"></script>
+</body>
+</html>

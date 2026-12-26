@@ -1,0 +1,3 @@
+// data/*.bin -> data/*.json: gzip'lenmiş model paketini base64 satırlarına böler (metin olarak her yerde sunulabilsin diye)
+import fs from 'fs'; import zlib from 'zlib';
+for (const f of ['assets', 'kahramanlar']) { const u = new URL(`../data/${f}.bin`, import.meta.url); if (!fs.existsSync(u)) continue; const b = zlib.gzipSync(fs.readFileSync(u), { level: 9 }), n = 49152, L = []; for (let i = 0; i < b.length; i += n) L.push(b.subarray(i, i + n).toString('base64')); fs.writeFileSync(new URL(`../data/${f}.json`, import.meta.url), '[\n' + L.map(s => JSON.stringify(s)).join(',\n') + '\n]\n'); console.log(f, (b.length * 4 / 3 / 1e6).toFixed(2) + ' MB'); }

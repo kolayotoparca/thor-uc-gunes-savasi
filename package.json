@@ -1,0 +1,13 @@
+{
+  "name": "thor-uc-gunes-savasi",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "dependencies": {
+    "@fontsource/philosopher": "^6.0.0",
+    "@fontsource/saira-semi-condensed": "^6.0.0",
+    "esbuild": "^0.24.0",
+    "meshoptimizer": "^0.22.0",
+    "three": "^0.170.0"
+  }
+}

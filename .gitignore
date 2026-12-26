@@ -1,0 +1,6 @@
+node_modules/
+masaustu/oyun/
+masaustu/dist/
+masaustu/dene-*.png
+data/assets.bin
+__pycache__/

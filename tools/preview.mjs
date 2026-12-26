@@ -1,0 +1,17 @@
+// hızlı yazılım önizlemesi: ağı doğrudan PNG'ye çizer (GPU gerekmez)
+import zlib from 'zlib'; import fs from 'fs';
+export function png(path, W, H, rgb) { const raw = Buffer.alloc((W * 3 + 1) * H); for (let y = 0; y < H; y++) { rgb.copy(raw, y * (W * 3 + 1) + 1, y * W * 3, (y + 1) * W * 3); }
+  const crcT = [...Array(256)].map((_, n) => { for (let k = 0; k < 8; k++) n = n & 1 ? 0xedb88320 ^ (n >>> 1) : n >>> 1; return n >>> 0; }), crc = b => { let c = ~0 >>> 0; for (const v of b) c = crcT[(c ^ v) & 255] ^ (c >>> 8); return ~c >>> 0; };
+  const ch = (t, d) => { const b = Buffer.alloc(12 + d.length); b.writeUInt32BE(d.length); b.write(t, 4); d.copy(b, 8); b.writeUInt32BE(crc(b.subarray(4, 8 + d.length)), 8 + d.length); return b; }; const ih = Buffer.alloc(13); ih.writeUInt32BE(W); ih.writeUInt32BE(H, 4); ih[8] = 8; ih[9] = 2;
+  fs.writeFileSync(path, Buffer.concat([Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]), ch('IHDR', ih), ch('IDAT', zlib.deflateSync(raw)), ch('IEND', Buffer.alloc(0))])); }
+export function shot(path, m, views, S = 700) { const W = S * views.length, buf = Buffer.alloc(W * S * 3, 40), zb = new Float32Array(W * S).fill(-1e9);
+  views.forEach(({ yaw, pitch = 0, c, half }, vi) => { const cy = Math.cos(yaw), sy = Math.sin(yaw), cp = Math.cos(pitch), sp = Math.sin(pitch), rt = (x, y, z) => { const X = cy * x - sy * z, Z = sy * x + cy * z; return [X, cp * y - sp * Z, sp * y + cp * Z]; };
+    const n = m.P.length / 3, V = new Float32Array(n * 3), L = new Float32Array(n * 3), l1 = [.5, .65, .57], l2 = [-.8, .1, -.4];
+    for (let i = 0; i < n; i++) { const p = rt(m.P[i * 3] - c[0], m.P[i * 3 + 1] - c[1], m.P[i * 3 + 2] - c[2]), N = rt(m.N[i * 3], m.N[i * 3 + 1], m.N[i * 3 + 2]); V[i * 3] = vi * S + S / 2 + p[0] / half * S / 2; V[i * 3 + 1] = S / 2 - p[1] / half * S / 2; V[i * 3 + 2] = p[2];
+      const d = Math.max(0, N[0] * l1[0] + N[1] * l1[1] + N[2] * l1[2]), d2 = Math.max(0, N[0] * l2[0] + N[1] * l2[1] + N[2] * l2[2]), hz = N[2] * .82 + N[1] * .4 + N[0] * .3, sr = m.M[i * 4 + 1], mt = m.M[i * 4], sp = Math.pow(Math.max(0, hz), 4 + 60 * (1 - sr)) * (1.2 - sr), ao = m.C[i * 4 + 3], e = m.M[i * 4 + 2];
+      for (let k = 0; k < 3; k++) { const a = m.C[i * 4 + k] ** 2; L[i * 3 + k] = a * (d * 1.6 + d2 * .7 * [.4, .7, 1][k] + .25 + .3 * Math.max(0, N[1])) * (1 - mt * .3) * ao + sp * ao * (mt ? a * 2.2 : .06) + e * a * 1.2; } }
+    for (let t = 0; t < m.I.length; t += 3) { const a = m.I[t] * 3, b = m.I[t + 1] * 3, q = m.I[t + 2] * 3, ar = (V[b] - V[a]) * (V[q + 1] - V[a + 1]) - (V[q] - V[a]) * (V[b + 1] - V[a + 1]); if (ar >= 0) continue;
+      const x0 = Math.max(vi * S, Math.floor(Math.min(V[a], V[b], V[q]))), x1 = Math.min(vi * S + S - 1, Math.ceil(Math.max(V[a], V[b], V[q]))), y0 = Math.max(0, Math.floor(Math.min(V[a + 1], V[b + 1], V[q + 1]))), y1 = Math.min(S - 1, Math.ceil(Math.max(V[a + 1], V[b + 1], V[q + 1])));
+      for (let y = y0; y <= y1; y++) for (let x = x0; x <= x1; x++) { const w1 = ((x - V[a]) * (V[q + 1] - V[a + 1]) - (V[q] - V[a]) * (y - V[a + 1])) / ar, w2 = ((V[b] - V[a]) * (y - V[a + 1]) - (x - V[a]) * (V[b + 1] - V[a + 1])) / ar, w0 = 1 - w1 - w2; if (w0 < 0 || w1 < 0 || w2 < 0) continue;
+        const z = V[a + 2] * w0 + V[b + 2] * w1 + V[q + 2] * w2, o = y * W + x; if (z <= zb[o]) continue; zb[o] = z; for (let k = 0; k < 3; k++) { let v = L[a + k] * w0 + L[b + k] * w1 + L[q + k] * w2; v = v / (v + .5) * 1.35; buf[o * 3 + k] = Math.min(255, 255 * Math.pow(v, 1 / 2.2)); } } } });
+  png(path, W, S, buf); }
