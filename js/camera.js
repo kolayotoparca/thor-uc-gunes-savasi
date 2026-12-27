@@ -4,7 +4,8 @@ const V = (x = 0, y = 0, z = 0) => new T.Vector3(x, y, z), cl = T.MathUtils.clam
 const n1 = (t, s) => Math.sin(t * 1.0 + s) * .5 + Math.sin(t * 2.3 + s * 2.1) * .3 + Math.sin(t * 4.1 + s * .7) * .2;
 export class Cam {
   constructor(eng) { this.c = eng.cam; this.e = eng; this.yaw = 0; this.pitch = .12; this.d = 5; this.tr = 0; this.tg = V(0, 1.5, 0); this.fov = 58; this.kick = 0; this.sh = .55; this.shot = null; this.t = 0; this.pos = V(); this.look = V(); this.shakeK = 1; this.ix = V(); this.iv = V(); this.rl = 0; this.rv = 0; }
-  shake(k) { this.tr = Math.min(1, this.tr + k * this.shakeK); } punch(k) { this.kick = Math.max(this.kick, k); }
+  // .045'in altı her karede beslenen titremedir: kare hızı ne olursa olsun saniyede aynı güç birikir
+  shake(k) { this.tr = Math.min(1, this.tr + k * this.shakeK * (k < .045 ? (this.dt || 1 / 60) * 60 : 1)); } punch(k) { this.kick = Math.max(this.kick, k); }
   // darbe tepmesi: kamera vuruş yönüne itilir, yay gibi geri gelir
   darbe(d, k, roll = 0) { const s = k * this.shakeK; this.iv.addScaledVector(d, 5.2 * s); if (this.iv.length() > 11) this.iv.setLength(11); this.rv = cl(this.rv + roll * s * 1.15, -2.4, 2.4); }
   yay(dt) { let n = Math.max(1, Math.ceil(dt / .009)); if (n > 12) n = 12; const h = Math.min(dt, .1) / n; for (let i = 0; i < n; i++) { this.iv.addScaledVector(this.ix, -620 * h).multiplyScalar(1 - 19 * h); this.ix.addScaledVector(this.iv, h); this.rv += (-520 * this.rl - 17 * this.rv) * h; this.rl += this.rv * h; } if (this.ix.lengthSq() > .16) this.ix.setLength(.4); }
@@ -12,9 +13,11 @@ export class Cam {
   play(s) { this.shot = { ...s, t: 0 }; this.e.cut = !s.soft; if (s.soft) { this.s0 = { p: this.pos.clone(), l: this.look.clone(), f: this.fov }; } }
   stop(soft) { if (this.shot && soft) { this.bl = { p: this.c.position.clone(), q: this.c.quaternion.clone(), t: 0, d: soft === true ? .9 : soft }; } else this.e.cut = true; this.shot = null; }
   update(dt, h, I, lock) {
-    this.t += dt; this.tr = Math.max(0, this.tr - dt * 1.35); this.kick = damp(this.kick, 0, 5, dt); this.yay(dt); const s2 = this.tr * this.tr, T0 = this.t * 21, c = this.c;
+    this.dt = dt; this.t += dt; this.tr = Math.max(0, this.tr - dt * 1.35); this.kick = damp(this.kick, 0, 5, dt); this.yay(dt); const s2 = this.tr * this.tr, T0 = this.t * 21, c = this.c;
     if (this.shot) {
       const s = this.shot; s.t += dt; let k = cl(s.t / s.d, 0, 1); k = s.ease === 'lin' ? k : s.ease === 'out' ? 1 - (1 - k) ** 3 : k * k * (3 - 2 * k); const ev = (v, o) => { if (typeof v === 'function') return v(k, s.t); if (Array.isArray(v)) return o.copy(v[0]).lerp(v[1], k); return v; }; const p = V().copy(ev(s.p, V())), l = V().copy(ev(s.l, V())); let f = Array.isArray(s.fov) ? T.MathUtils.lerp(s.fov[0], s.fov[1], k) : s.fov || 45;
+      // canlı kadraj: konuşan diz çökse, kalksa, yürüse de yüzü çerçevede kalır
+      if (s.iz) { const d = s.iz(); if (d) { if (d.lengthSq() > 9) d.setLength(3); if (!s.izD) s.izD = d.clone(); else s.izD.lerp(d, 1 - Math.exp(-(s.t < .12 ? 60 : 7) * dt)); l.add(s.izD); p.addScaledVector(s.izD, s.izp ?? 1); if (p.y < .3) p.y = .3; } }
       if (s.soft) { const q = cl(s.t / (s.soft === true ? 1.1 : s.soft), 0, 1), e = q * q * (3 - 2 * q); p.lerpVectors(this.s0.p, p, e); l.lerpVectors(this.s0.l, l, e); f = this.s0.f + (f - this.s0.f) * e; } this.pos.copy(p); this.look.copy(l); this.fov = f; const hh = s.hand ?? .35; c.position.copy(p); c.position.x += n1(this.t * 1.1, 1) * .03 * hh; c.position.y += n1(this.t * 1.3, 4) * .03 * hh; c.lookAt(l); c.rotateZ((s.roll || 0) + n1(this.t, 9) * .006 * hh + n1(T0, 7) * s2 * .05); c.rotateX(n1(T0, 3) * s2 * .06); c.rotateY(n1(T0, 5) * s2 * .06); c.position.addScaledVector(this.ix, .6); c.rotateZ(this.rl * .6); c.fov = f; c.updateProjectionMatrix(); const D = this.e.dof; D.f = s.foc ? (typeof s.foc === 'function' ? s.foc(k, s.t) : s.foc) : p.distanceTo(l); D.a = s.ap ?? cl((48 - f) / 26, 0, .8) * (D.f < 14 ? 1 : 0); return;
     }
     this.e.dof.a = 0;

@@ -1,0 +1,5 @@
+// Senaryodaki her anın oyunda çalındığını, oyunda istenen her anın da senaryoda olduğunu denetler
+import fs from 'fs'; const { SN } = await import('../js/senaryo.js'); const J = fs.readdirSync(new URL('../js/', import.meta.url)).filter(f => f.endsWith('.js') && f !== 'senaryo.js'); const src = Object.fromEntries(J.map(f => [f, fs.readFileSync(new URL('../js/' + f, import.meta.url), 'utf8')])); const all = Object.values(src).join('\n'); let n = 0;
+for (const f in src) for (const m of src[f].matchAll(/\b(?:oyna|soz|sozBek|soyle)\((?:G, ?s, ?)?'(s\d\d|yan)', ?'(\w+)'/g)) if (!(SN[m[1]] || []).some(l => l.an === m[2])) { n++; console.log('YOK', f, m[1], m[2]); }
+for (const sn in SN) { const A = [...new Set(SN[sn].map(l => l.an))]; for (const a of A) { const ok = sn === 'yan' ? all.includes(`'${a}'`) || all.includes(`'${a.split('_')[0]}'`) : [...Object.values(src)].some(t => t.includes(`'${sn}'`) && new RegExp(`['"\`]${a}['"\`]`).test(t)); if (!ok) { n++; console.log('ÇALINMIYOR', sn, a); } } }
+console.log(n ? n + ' sorun' : 'TEMİZ');

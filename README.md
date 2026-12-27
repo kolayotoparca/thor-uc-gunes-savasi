@@ -1,6 +1,6 @@
 # Thor: Üç Güneş Savaşı
 
-Tek kişilik, üç boyutlu aksiyon oyunu. Thor, Asgard'da Heimdall ve Tyr ile çay içerken dünyaları söndüren dev Sentineller belirir. Bifröst onu istila altındaki bir evrene indirir; yolun sonunda Viktor bekler. 34 bölüm, yaklaşık 75 dakika hikâye, sekiz yan hikâye. İngilizce seslendirme, Türkçe altyazı.
+Tek kişilik, üç boyutlu aksiyon oyunu. Thor, Asgard'da Heimdall ve Tyr ile çay içerken dünyaları söndüren dev Sentineller belirir. Bifröst onu istila altındaki bir evrene indirir; yolun sonunda Viktor bekler. 28 bölüm, yaklaşık 60 dakika hikâye, sekiz yan hikâye. İngilizce seslendirme, Türkçe altyazı.
 
 ## İndir ve oyna
 
@@ -28,6 +28,7 @@ Tek kişilik, üç boyutlu aksiyon oyunu. Thor, Asgard'da Heimdall ve Tyr ile ç
 | C | Uçarken alçal |
 | Tab | Düşmana kilitlen |
 | G | Thor'un gelişimi: seviye, güç ve zırh |
+| J | Hikâye akışı: açılan bölümler |
 | Esc | Duraklat |
 
 Gamepad de çalışır.
@@ -57,6 +58,7 @@ cd masaustu && npm ci && npm run baslat
 - [three.js](https://threejs.org) (MIT)
 - Beden ve yüz tabanı: MakeHuman (CC0), Anny, NAVER (Apache 2.0)
 - Yazı tipleri: Philosopher, Saira Semi Condensed (OFL 1.1)
-- Seslendirme ve ses efektleri: [ElevenLabs](https://elevenlabs.io)
+- Seslendirme: Kokoro-82M (Apache 2.0)
+- Ses efektleri ve haykırışlar: [ElevenLabs](https://elevenlabs.io)
 
 Hikâye, karakterler ve dünyalar özgündür. Thor, Odin, Freya, Tyr, Heimdall, Loki, Skadi, Sigrun ve Vidar kuzey söylencelerinden; Umay, Asena ve Ülgen Türk söylencelerinden esinlenir.

@@ -1,0 +1,116 @@
+{
+"s15": {
+ "amac": "Thor, silahını indiren komutanın külünü Freya'ya getirir, Kor'un yerini sorar; kırdığı makinelerin içinde kimlerin olduğunu öğrenir ve ilk kez çekici bırakır.",
+ "not": "Thor'un avucu s14'ten beri kapalı; 'Elindeki Sungur' sözünde kendiliğinden açılır. Kapının eşiğinde solgun ışıklar birikmiş, içeri giremiyorlar. 'Biri sabah oldu mu diye sormuştu' s05'teki küle döner: Thor özür değil, kendini yakalama anı yaşar. Heimdall yalnız sestir; 'Saymadım' oyundaki tek yalanıdır, ondan sonra bağlantıda yalnız rüzgâr duyulur. 'Yolu yapmaz' sözünden sonra Thor bir an durur, üstünde durmaz. Son sözde çekiç yere iner.",
+ "satirlar": [
+  {"an": "gelis", "k": "Umay", "tr": "Avucunu hâlâ açmadın.", "en": "You still haven't opened your hand.", "v": "[soft, close]", "d": "sefkat", "j": "yok", "kam": "nesne", "bekle": 0.6},
+  {"an": "gelis", "k": "Thor", "tr": "Adını sormadım. Hiçbirinin.", "en": "Never asked his name. Or any of theirs.", "v": "[low, weary]", "d": "yorgun", "j": "yok", "kam": "yakin", "bekle": 1.0},
+
+  {"an": "freya", "k": "Freya", "tr": "Kardeşin dün buradaydı. Hiç şaka yapmadı.", "en": "Your brother came by. Not one joke.", "v": "[gentle, weary]", "d": "notr", "j": "yok", "kam": "iki", "bekle": 0.8},
+  {"an": "freya", "k": "Thor", "tr": "O zaman o değildi.", "en": "Then it wasn't him.", "v": "[dry, weary]", "d": "notr", "j": "omuzSilk", "kam": "iki", "bekle": 0.6},
+  {"an": "freya", "k": "Freya", "tr": "Odin geçerken seni de bekledim.", "en": "I waited for you when Odin passed.", "v": "[gentle, direct]", "d": "huzun", "j": "yok", "kam": "dinleyen", "bekle": 1.1, "tepki": {"thor": "saskin"}},
+  {"an": "freya", "k": "Thor", "tr": "Kapın cereyan yapıyor, Freya.", "en": "There's a draught, Freya.", "v": "[flat, looking away]", "d": "notr", "j": "arkaDon", "kam": "omuz", "bekle": 0.5},
+  {"an": "freya", "k": "Freya", "tr": "Cereyan değil o. İçeri giremiyorlar.", "en": "That's no draught. They can't get in.", "v": "[quiet, plain]", "d": "huzun", "j": "isaret", "kam": "genis", "bekle": 1.2, "tepki": {"thor": "saskin"}},
+
+  {"an": "avuc", "k": "Freya", "tr": "Elindeki Sungur. Okulun kapısında dururdu.", "en": "That's Sungur. He minded the school gate.", "v": "[tender, matter-of-fact]", "d": "sefkat", "j": "elUzat", "kam": "nesne", "bekle": 0.7},
+  {"an": "avuc", "k": "Umay", "tr": "Sungur amca...", "en": "Old Sungur...", "v": "[breath caught, far away]", "d": "fisilti", "j": "yok", "kam": "dinleyen", "bekle": 1.2, "tepki": {"thor": "saskin"}},
+  {"an": "avuc", "k": "Freya", "tr": "Arkandaki sesin defterimde adı yok.", "en": "That voice behind you isn't in my book.", "v": "[measured, curious]", "d": "saskin", "j": "yok", "kam": "yakin", "bekle": 0.4},
+  {"an": "avuc", "k": "Umay", "tr": "Bu iyi bir şey mi?", "en": "Is that good?", "v": "[small, hesitant]", "d": "korku", "j": "yok", "kam": "dinleyen", "bekle": 0.7},
+  {"an": "avuc", "k": "Freya", "tr": "İlk kez oluyor.", "en": "That never happens.", "v": "[gentle, honest]", "d": "notr", "j": "yok", "kam": "yakin", "bekle": 0.8},
+  {"an": "avuc", "k": "Thor", "tr": "Freya. O bir makineydi.", "en": "Freya. He was a machine.", "v": "[insisting, suddenly afraid]", "d": "korku", "j": "yok", "kam": "yakin", "bekle": 0.5},
+  {"an": "avuc", "k": "Freya", "tr": "Zırhı öyleydi. Kendisi çoktan ölmüştü.", "en": "His armour was. He was long dead.", "v": "[slow, kind]", "d": "huzun", "j": "yok", "kam": "dinleyen", "bekle": 1.3, "tepki": {"thor": "aci"}},
+  {"an": "avuc", "k": "Thor", "tr": "Biri sabah oldu mu diye sormuştu.", "en": "One of them asked if it was morning.", "v": "[low, remembering]", "d": "huzun", "j": "yok", "kam": "cokyakin", "bekle": 1.1},
+  {"an": "avuc", "k": "Thor", "tr": "Bilmiyordum.", "en": "I didn't know.", "v": "[barely audible]", "d": "aci", "j": "basEg", "kam": "cokyakin", "bekle": 1.0},
+  {"an": "avuc", "k": "Freya", "tr": "Onları sen öldürmedin. Geç kaldın, o kadar.", "en": "You didn't kill them. You were only late.", "v": "[gentle, no blame]", "d": "sefkat", "j": "yok", "kam": "dinleyen", "bekle": 1.5, "tepki": {"thor": "aci"}},
+
+  {"an": "sayi", "k": "Thor", "tr": "Heimdall. Kaç kişiler?", "en": "Heimdall. How many?", "v": "[low, tight]", "d": "ofke", "j": "yok", "kam": "yakin", "bekle": 1.2},
+  {"an": "sayi", "k": "Heimdall", "tr": "Saymadım.", "en": "I did not count.", "v": "[inhales, guarded]", "d": "notr", "j": "yok", "kam": "dinleyen", "bekle": 0.9},
+  {"an": "sayi", "k": "Thor", "tr": "Sen attığım adımı bile sayarsın.", "en": "You count my footsteps.", "v": "[flat, quiet]", "d": "yorgun", "j": "yok", "kam": "cokyakin", "bekle": 1.5},
+
+  {"an": "yol", "k": "Thor", "tr": "Sana iki cadı yolladım. Üçüncüsü nerede?", "en": "I sent you two witches. Where's the third?", "v": "[hard, businesslike]", "d": "ofke", "j": "kalk", "kam": "iki", "bekle": 0.3},
+  {"an": "yol", "k": "Freya", "tr": "Bana tek bir kadın geldi. İki kez, ikisinde de yarım.", "en": "I got one woman. Twice. Half each time.", "v": "[calm, puzzled]", "d": "huzun", "j": "hayir", "kam": "yakin", "bekle": 0.5},
+  {"an": "yol", "k": "Thor", "tr": "Bunu kalan yarısı yaptı, Freya.", "en": "The rest of her did this, Freya.", "v": "[hard, certain]", "d": "ofke", "j": "yumruk", "kam": "omuz", "bekle": 0.3},
+  {"an": "yol", "k": "Freya", "tr": "Cadılar yolu gösterir, Thor. Yolu yapmaz.", "en": "Witches show the road, Thor. They don't build it.", "v": "[quiet, deliberate]", "d": "notr", "j": "yok", "kam": "yakin", "bekle": 0.9},
+  {"an": "yol", "k": "Thor", "tr": "Nerede?", "en": "Where?", "v": "[impatient, brushing past]", "d": "ofke", "j": "baltaOmuz", "kam": "iki", "bekle": 0.4},
+  {"an": "yol", "k": "Freya", "tr": "Önce bunlar. Kapıyı bulamıyorlar.", "en": "Them first. They can't find the door.", "v": "[firm, tired]", "d": "azim", "j": "isaret", "kam": "genis", "bekle": 1.0},
+  {"an": "yol", "k": "Freya", "tr": "Çekici bırak. İki elin de lazım.", "en": "Leave the hammer. You'll need both hands.", "v": "[gentle, final]", "d": "sefkat", "j": "yok", "kam": "nesne", "bekle": 1.4, "tepki": {"thor": "yorgun"}, "not": "Thor çekici yere bırakır."}
+ ]},
+
+"s16": {
+ "amac": "Vurmayı bilen adam taşımayı öğrenir; ölü bir çocuk ona geri götürülecek bir oyuncakla bir söz bırakır.",
+ "not": "golge: ilk ışık kucağa alınınca. kucuk_isik: kucağa alınan küçük ışık öbürlerinden alçakta durur. oyuncak: ışığın içinden tahta bir at düşer; Thor atı kuşağına takar, s30'a dek orada kalır. esik: küçük ışık kapının önünde durur, Thor söz verince geçer. titreme: Freya çekici Thor'a uzatır; Thor onu eskisinden ağır kaldırır, kimse bunu söylemez.",
+ "satirlar": [
+  {"an": "golge", "k": "Freya", "tr": "Gölge, sıkı tutulanı alamaz. Işığı göğsüne bastır, yürü.", "en": "Shadows can't take what's held tight. Walk.", "v": "[calm, guiding]", "d": "notr", "j": "gogseEl", "kam": "genis", "bekle": 0.3},
+
+  {"an": "kucuk_isik", "k": "Thor", "tr": "Bu daha hafif.", "en": "This one's lighter.", "v": "[puzzled, soft]", "d": "saskin", "j": "yok", "kam": "nesne", "bekle": 0.8},
+  {"an": "kucuk_isik", "k": "Umay", "tr": "Çocuk o. Yavaş yürü.", "en": "That's a child. Go slow.", "v": "[tender, close]", "d": "sefkat", "j": "yok", "kam": "dinleyen", "bekle": 1.2, "tepki": {"thor": "huzun"}},
+
+  {"an": "oyuncak", "k": "Thor", "tr": "Keçi mi bu?", "en": "Is it a goat?", "v": "[gentle, earnest]", "d": "sefkat", "j": "basEg", "kam": "nesne", "bekle": 0.6},
+  {"an": "oyuncak", "k": "Umay", "tr": "“Keçi değil, at. Arkadaşımın. Geri götürür müsün?” diyor.", "en": "'A horse,' he says. 'My friend's. Will you take it back?'", "v": "[warm, amused]", "d": "gulus", "j": "yok", "kam": "nesne", "bekle": 0.5},
+  {"an": "oyuncak", "k": "Thor", "tr": "Evi neredeymiş?", "en": "Where's the house?", "v": "[warm, low]", "d": "sefkat", "j": "yok", "kam": "yakin", "bekle": 0.3},
+  {"an": "oyuncak", "k": "Umay", "tr": "Penceresinde kırmızı bir çiçek varmış.", "en": "There's a red flower in the window.", "v": "[soft, relaying]", "d": "notr", "j": "yok", "kam": "dinleyen", "bekle": 1.0},
+  {"an": "oyuncak", "k": "Umay", "tr": "Her sabah su ister.", "en": "It needs water every morning.", "v": "[absent, tender]", "d": "duygulu", "j": "yok", "kam": "nesne", "bekle": 0.9},
+  {"an": "oyuncak", "k": "Thor", "tr": "Bunu çocuk mu söyledi?", "en": "Did he say that?", "v": "[quiet, careful]", "d": "saskin", "j": "yok", "kam": "yakin", "bekle": 1.1},
+  {"an": "oyuncak", "k": "Umay", "tr": "Kapı sağında kaldı.", "en": "The door's on your right.", "v": "[too quick, guarded]", "d": "korku", "j": "yok", "kam": "genis", "bekle": 0.3},
+
+  {"an": "esik", "k": "Umay", "tr": "Geçmiyor. Söz bekliyor.", "en": "He won't go in. He wants your word.", "v": "[hushed, close]", "d": "sefkat", "j": "yok", "kam": "nesne", "bekle": 1.2},
+  {"an": "esik", "k": "Thor", "tr": "Söz. Bulurum o evi.", "en": "You have my word. I'll find it.", "v": "[quiet, solemn]", "d": "duygulu", "j": "gogseEl", "kam": "cokyakin", "bekle": 1.6},
+
+  {"an": "titreme", "k": "Freya", "tr": "Kapım titriyor. Cam Krater'i kazıyorlar. O kadının kalanı da orada.", "en": "My door's shaking. They're digging the crater. The rest of her's there.", "v": "[alarmed, contained]", "d": "korku", "j": "isaret", "kam": "genis", "bekle": 0.5},
+  {"an": "titreme", "k": "Freya", "tr": "Çekicini al. Külünü sildim.", "en": "Take your hammer. I wiped the ash off.", "v": "[gentle, weary]", "d": "sefkat", "j": "elUzat", "kam": "nesne", "bekle": 1.2, "tepki": {"thor": "duygulu"}}
+ ]},
+
+"s17": {
+ "amac": "Thor kırdığı her zırhın içindekini sayarak dövüşür; toprak kurtulunca krater tahtaya döner ve biri ona geç kaldığını yazar.",
+ "not": "ilk_matkap: ilk matkapla birlikte ilk Sentinel de düşünce. bicerler: biçerler matkap savunmasına girince, tek kez. son_matkap: toz iner, uğultu kesilir; Thor sayıyı bitirir. camda_yazi: eriyik camın üstünde görünmeyen bir uç yazar, sonra öğretmenin gövdesi yansımadan doğrulur.",
+ "satirlar": [
+  {"an": "krater", "k": "Umay", "tr": "Son gemi kök salmış. Kalmaya gelmiş.", "en": "The last ship's taken root. To stay.", "v": "[uneasy, clear]", "d": "korku", "j": "yok", "kam": "genis", "bekle": 0.5},
+
+  {"an": "ilk_matkap", "k": "Thor", "tr": "Bir.", "en": "One.", "v": "[under his breath]", "d": "azim", "j": "yok", "kam": "omuz", "bekle": 0.6},
+  {"an": "ilk_matkap", "k": "Umay", "tr": "Matkap mı sayıyorsun?", "en": "Counting the drills?", "v": "[curious, close]", "d": "saskin", "j": "yok", "kam": "dinleyen", "bekle": 0.3},
+  {"an": "ilk_matkap", "k": "Thor", "tr": "Zırhların içindekileri. Biri saysın.", "en": "The people. Somebody should.", "v": "[low, plain]", "d": "azim", "j": "yok", "kam": "yakin", "bekle": 0.6},
+
+  {"an": "bicerler", "k": "Umay", "tr": "Arkan kalabalık.", "en": "Crowd behind you.", "v": "[quick, urgent]", "d": "korku", "j": "yok", "kam": "genis", "bekle": 0.2},
+
+  {"an": "ikinci_matkap", "k": "Umay", "tr": "Kapıyı buluyorlar, Thor.", "en": "They're finding the door.", "v": "[wondering, almost glad]", "d": "duygulu", "j": "yok", "kam": "nesne", "bekle": 0.4},
+
+  {"an": "son_matkap", "k": "Thor", "tr": "On dört. Hepsi çıktı.", "en": "Fourteen. All out.", "v": "[spent, quiet]", "d": "yorgun", "j": "baltaYere", "kam": "yakin", "bekle": 1.2},
+  {"an": "son_matkap", "k": "Umay", "tr": "Kulesi aynı, taşları aynı. Ama benim toprağım değilmiş.", "en": "Same tower, same stones. Not my soil.", "v": "[hesitant, lost]", "d": "huzun", "j": "yok", "kam": "dinleyen", "bekle": 0.7},
+  {"an": "son_matkap", "k": "Thor", "tr": "Neresi peki?", "en": "Then where?", "v": "[gentle, low]", "d": "sefkat", "j": "yok", "kam": "yakin", "bekle": 0.5},
+  {"an": "son_matkap", "k": "Umay", "tr": "Bilsem giderdim.", "en": "If I knew, I'd go.", "v": "[small, honest]", "d": "huzun", "j": "yok", "kam": "genis", "bekle": 1.4},
+
+  {"an": "camda_yazi", "k": "Umay", "tr": "Camda yazı beliriyor. “Geç kaldın. Otur.”", "en": "The glass is writing. 'You're late. Sit.'", "v": "[puzzled, reading slowly]", "d": "saskin", "j": "yok", "kam": "nesne", "bekle": 0.6},
+  {"an": "camda_yazi", "k": "Thor", "tr": "Sen bunu okuyabiliyor musun?", "en": "You can read that?", "v": "[wary, quiet]", "d": "saskin", "j": "yok", "kam": "yakin", "bekle": 0.8},
+  {"an": "camda_yazi", "k": "Umay", "tr": "Sana diyor.", "en": "It means you.", "v": "[deadpan, evasive]", "d": "notr", "j": "yok", "kam": "dinleyen", "bekle": 1.2, "tepki": {"thor": "saskin"}}
+ ]},
+
+"s18": {
+ "amac": "Sesi olmayan öğretmen camın üstüne ders yazar (yazıyı yalnız Umay okuyabilir); Thor onu yenerek değil, eksik öğrencinin yerine 'burada' diyerek dersi bitirir.",
+ "not": "ilk_engel: oyuncu aynı saldırıyı iki kez denediğinde. can_yarisi: öğretmen vururken yazar, Thor vuruşu karşılarken cevap verir. yoklama: öğretmen durur, sırtını döner, aynı kelimeyi yazıp siler, yeniden yazar; müzik kesilir. burada: Thor öğrenci gibi el kaldırır. son_vurus: tek, ağır, saygılı bir vuruş; ses yok, yalnız cam çatlar. kapanis: ayak altındaki cam kızarır; Thor çekici omzuna alır, söz söylemez.",
+ "satirlar": [
+  {"an": "giris", "k": "Umay", "tr": "Kılıcı tebeşir gibi tutuyor.", "en": "He holds that blade like chalk.", "v": "[puzzled, almost fond]", "d": "saskin", "j": "yok", "kam": "nesne", "bekle": 0.5},
+
+  {"an": "ilk_engel", "k": "Umay", "tr": "“Aynı cevap iki kez sayılmaz” yazdı.", "en": "He wrote, 'Never the same answer twice.'", "v": "[quick, reading aloud]", "d": "azim", "j": "yok", "kam": "genis", "bekle": 0.3},
+  {"an": "ilk_engel", "k": "Thor", "tr": "Önce çekiç, sonra yıldırım. Peki, hocam.", "en": "Hammer, then lightning. Yes, teacher.", "v": "[respectful, out of breath]", "d": "azim", "j": "basSalla", "kam": "omuz", "bekle": 0.3},
+
+  {"an": "can_yarisi", "k": "Umay", "tr": "Soru yazdı: “Yedi kere sekiz?”", "en": "He asks, 'Seven times eight?'", "v": "[quick, reading aloud]", "d": "saskin", "j": "yok", "kam": "nesne", "bekle": 0.5},
+  {"an": "can_yarisi", "k": "Thor", "tr": "Elli dört.", "en": "Fifty-four.", "v": "[straining, sure of it]", "d": "azim", "j": "yok", "kam": "omuz", "bekle": 0.8},
+  {"an": "can_yarisi", "k": "Umay", "tr": "Elli altı. O da hep yanlış söylerdi.", "en": "Fifty-six. She never got it either.", "v": "[fond, unguarded]", "d": "gulus", "j": "yok", "kam": "genis", "bekle": 0.8},
+  {"an": "can_yarisi", "k": "Thor", "tr": "O da mı elli dört derdi?", "en": "She said fifty-four, too?", "v": "[gentle, half smiling]", "d": "sefkat", "j": "yok", "kam": "yakin", "bekle": 0.9},
+  {"an": "can_yarisi", "k": "Umay", "tr": "Sesi aklımda. Yüzü yok.", "en": "I have the voice. Not the face.", "v": "[breath catching]", "d": "aci", "j": "yok", "kam": "genis", "bekle": 0.6},
+
+  {"an": "yoklama", "k": "Umay", "tr": "Yoklama yapıyor. Hep aynı adı yazıyor.", "en": "Roll call. He keeps writing one name.", "v": "[slow, very quiet]", "d": "huzun", "j": "yok", "kam": "nesne", "bekle": 0.8},
+  {"an": "yoklama", "k": "Thor", "tr": "Oku.", "en": "Read it.", "v": "[gentle, low]", "d": "sefkat", "j": "yok", "kam": "yakin", "bekle": 1.0},
+  {"an": "yoklama", "k": "Umay", "tr": "Okuyamıyorum.", "en": "I can't.", "v": "[barely a whisper]", "d": "korku", "j": "yok", "kam": "dinleyen", "bekle": 0.4},
+  {"an": "yoklama", "k": "Thor", "tr": "Silik mi?", "en": "Is it faded?", "v": "[careful, soft]", "d": "sefkat", "j": "yok", "kam": "yakin", "bekle": 0.8},
+  {"an": "yoklama", "k": "Umay", "tr": "Değil.", "en": "No.", "v": "[breaking]", "d": "aci", "j": "yok", "kam": "genis", "bekle": 1.8},
+
+  {"an": "burada", "k": "Thor", "tr": "Burada.", "en": "Here.", "v": "[clear, gentle]", "d": "duygulu", "j": "elKaldir", "kam": "nesne", "bekle": 2.0},
+  {"an": "burada", "k": "Umay", "tr": "Yanına “geldi” yazdı.", "en": "He's marked it. 'Present.'", "v": "[trembling, relieved]", "d": "duygulu", "j": "yok", "kam": "nesne", "bekle": 1.0},
+  {"an": "burada", "k": "Thor", "tr": "Ders bitti, hocam. Çocuklar eve gitti.", "en": "Class is over, teacher. The children went home.", "v": "[warm, quiet, respectful]", "d": "sefkat", "j": "basEg", "kam": "iki", "bekle": 1.4},
+
+  {"an": "son_vurus", "k": "Thor", "tr": "On beş.", "en": "Fifteen.", "v": "[hoarse, under his breath]", "d": "yorgun", "j": "yok", "kam": "cokyakin", "bekle": 1.6},
+
+  {"an": "kapanis", "k": "Umay", "tr": "Cam ısınıyor. Biri kızmış.", "en": "The glass is warming. Someone's angry.", "v": "[wary, low]", "d": "korku", "j": "yok", "kam": "nesne", "bekle": 1.4, "tepki": {"thor": "azim"}, "not": "Thor cevap vermez, çekici omzuna alır."}
+ ]}
+}

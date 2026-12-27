@@ -2,26 +2,31 @@
 
 Dosyada ücretli yayıncı imzası yok. Windows uyarı verirse "Ek bilgi", sonra "Yine de çalıştır"a bas.
 
-**Hikâye**
-- Baştan yazıldı: Thor, Heimdall ve Tyr'in Asgard'daki çay sofrasıyla başlar, Bifröst ile istila altındaki evrene uzanır, Asgard'da öğrenilen gerçekle Viktor'a varır. Loki de sofrada.
-- Yeni bölümler: Asgard sabahı, Kurt Geçidi, köyün savunması, Sessiz Kapı, Asgard kuşatması, Göğün Kıyısı. Viktor'un günlüğünden altı kayıp sayfa.
-- Asgard beyaz mermer ve altın desenli; evleri, bahçeleri ve hayvanlarıyla yaşayan bir yer.
-- Viktor'un son savaş sözleri yenilendi ve bütün replikleri yeni bir sesle kaydedildi.
-- Işın durdurma görevi altıdan ikiye indi: biri başta, biri finalde. İkisi de çok daha kısa.
+**Karakterler**
+- Thor sıfırdan yapıldı: kanatlı miğfer, uzun sarı saç, çıplak kollar, kırmızı pelerin ve yeni balta-çekiç.
+- Loki boynuzlu miğferi ve sarı peleriniyle, Viktor ağır zırhı ve yırtık peleriniyle yeniden tasarlandı.
+- Heimdall, Tyr, Freya, Asena ve Sentinel'ler daha ayrıntılı.
+- Thor baltayı artık tek biçimde tutmuyor: omza atıyor, yere dayıyor, iki eliyle kavrıyor. Yürüyüş, koşu, dönüş ve duruşta ağırlığı hissediliyor.
 
-**Yan hikâyeler ve gelişim**
-- Sekiz yan hikâye: Thor'un kaçan iki keçisi, yıldız çanları, kapının taşları, camdaki yolcular ve Loki'nin üç bahsi.
-- Gelişim sayfası (G tuşu): seviye, güç ve zırh puanı, beş dalda yükseltme, açılan güçler ve yolculuğun kaydı. Zırh yükseldikçe oymaları altına döner.
+**Hikâye ve diyaloglar**
+- Bütün konuşmalar baştan yazıldı: 32 sahne, 600'den fazla replik. Kamera konuşanın yüzünü izliyor, yüz ifadesi ve beden dili her replikle değişiyor.
+- Sentinelleri kimin gönderdiğini Thor da sen de hikâyenin ortasında, Heimdall ile Loki'den öğreniyorsun.
+- Her karakterin tek bir sesi var ve oyun boyunca değişmiyor.
+- Hikâye akışı ekranı (J tuşu): açtığın bölümler sırayla ve adlarıyla görünür, istediğini yeniden oynarsın.
 
-**Dövüş**
-- Dört yöne kaçış, takla, kusursuz kaçış ve karşı vuruş, havaya kaldırma, yere çakma, yük boşaltma ve bitirici vuruşlar.
-- Dört yeni düşman ve gelişmiş vuruş tepkileri. Robotların adı artık Sentinel.
-- Işık hasara göre: yalnız en güçlü yetenekler parlar, sıradan vuruşlarda ekran okunur kalır. Ayarlardan ışık yoğunluğu da seçilir.
-- Thor'un zırhı, pelerini, yüzü ve çekiç izi yenilendi.
-- Çekiç yere ve hedefe tam oturur, koşarken ayaklar kaymaz, tuşlar vuruş sırasında yutulmaz.
+**Yeni düşmanlar**
+- Viktor'un cadıları: Kül Cadısı, Örücü ve Çağırıcı. Her biri farklı büyüyle savaşır, birlikte daha tehlikelidir.
+- Üç yeni büyük dövüş: üç kız kardeş Sis, Ayna ve Kor. Yanlarında Kül Muhafızları var.
+- Tekrar eden dalgalar ve görevler kalktı. Her bölümün kendi işi var.
+- Uzun bölümlerde ara kayıt var, yenilince baştan başlamıyorsun.
 
-**Hız ve düzeltmeler**
-- Kalabalık savaşlardaki en uzun takılma ölçümde 35 milisaniyeden 6'ya indi.
-- Kamera artık dikilitaşların içine girmiyor.
-- Viktor'a yenilince konuşmalar baştan oynamıyor, savaş hemen açılıyor.
-- Telefon ve tablet yerleşimi, menüler ve kayıtlar elden geçti.
+**Dünya**
+- Asgard'ın çimi, ağaçları, evleri, sarayları ve hayvanları yeniden yapıldı.
+- Öbür haritaların kayası, dağı, zemini ve ışığı da yenilendi.
+
+**Düzeltmeler**
+- Alan sınırında ekranın yarısını kaplayan mavi yüzey kalktı.
+- Ateş ve patlamalar artık bembeyaz parlamıyor. Yıldırım ve büyüler birbirine karışmıyor.
+- Konuşmaları geçerken takılan bölümler, ölünce kalan görünmez engeller ve ara kayıt hataları giderildi.
+- Kare hızı yüksek ekranlarda kamera sarsıntısı ve Thor'un kayması düzeldi.
+- Viktor son dövüşte biraz daha dayanıklı ve sert.

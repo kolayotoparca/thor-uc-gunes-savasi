@@ -116,7 +116,7 @@ export function addStrands(out, p, bones, name, opt_ = {}) {
 const segd = (x, y, z, a, b) => cone(x, y, z, a[0], a[1], a[2], b[0], b[1], b[2], 0, 0);
 /* parts: {name,f,bb,h,mat(x,y,z,nx,ny,nz)->{c,m,r,e,d}, w: rigid bone | {bones:[..],k}, err, keep}
    bones: {name:{i,p:[x,y,z],q:[x,y,z] (uç)}} */
-const SCALE = { kahraman: .62, thor: .40, morvane: .40, 'çekiç': .42, 'gürz': .4, 'tepegöz': .55, zifir: .45, bazalt: .35, kaya0: .45, kaya1: .45, kaya2: .45, 'lale yaprağı': .5, 'lale gövdesi': .5, havan: .5, siper: .4, 'lale kilidi': .5, 'usturlap yayı': .7, 'kırık sütun': .6, 'dikilitaş': .5 };
+const SCALE = { kahraman: .62, thor: .36, morvane: .40, 'çekiç': .42, 'gürz': .4, 'tepegöz': .55, zifir: .45, bazalt: .35, kaya0: .45, kaya1: .45, kaya2: .45, 'lale yaprağı': .5, 'lale gövdesi': .5, havan: .5, siper: .4, 'lale kilidi': .5, 'usturlap yayı': .7, 'kırık sütun': .6, 'dikilitaş': .5 };
 export function buildMesh(name, parts, bones, opt = {}) {
   const all = parts.filter(p => p.f).map(p => ({ f: p.f, bb: p.bb })), aoD = opt.ao || .02, out = { P: [], N: [], C: [], M: [], U: [], J: [], W: [], I: [], L: [] }, FY = parts.find(p => p.yuzH)?.yuzH;
   if (FY) out.F = { id: [], n: 0, D: [], map: new Map(), row(key, d) { if (key === undefined || !d) return 0; let r = this.map.get(key); if (r === undefined) { r = ++this.n; this.map.set(key, r); for (let q = 0; q < 72; q++) this.D.push(d[q]); } return r; } };

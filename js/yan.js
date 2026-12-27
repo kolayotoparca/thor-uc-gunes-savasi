@@ -1,16 +1,17 @@
 // Yan hikâyeler: ana yolun yanında, isteyenin bitirdiği küçük işler. Keçiler, çanlar, taşlar, camdaki yolcular, Loki'nin bahisleri
-import * as T from 'three'; import { Suru } from './yasam.js'; import { CYAN, LC, DUST } from './fx.js'; import { xpVer, izYaz } from './gelisim.js'; import { uber } from './materials.js';
-const V = (x = 0, y = 0, z = 0) => new T.Vector3(x, y, z), S = Math.sin, C = Math.cos, R = Math.random, vr = f => (R() * 2 - 1) * f, cl = T.MathUtils.clamp, ALT = [1.6, 1.05, .42], H = 'Heimdall', L_ = 'Loki', F = 'Freya', W2 = [1.1, 1.35, 1.9];
+import * as T from 'three'; import { Suru } from './yasam.js'; import { CYAN, LC, DUST } from './fx.js'; import { xpVer, izYaz } from './gelisim.js'; import { uber } from './materials.js'; import { NO } from './bolumler.js';
+const V = (x = 0, y = 0, z = 0) => new T.Vector3(x, y, z), S = Math.sin, C = Math.cos, R = Math.random, vr = f => (R() * 2 - 1) * f, cl = T.MathUtils.clamp, ALT = [1.6, 1.05, .42], W2 = [1.1, 1.35, 1.9];
 export const YAN = [
-  { k: 'gicir', ad: 'Kayıp keçi: Diş Gıcırdatan', a: 0, b: [4, 9], t: 'keci', yer: [[24, 20], [-12, 33], [-31, -6]], xp: 120, gir: [H, 'Thor, küçük bir mesele. Keçilerinden biri oraya düştü.'], son: [H, 'Diş Gıcırdatan evde. Halıyı yemeye başladı bile.'] },
-  { k: 'bahis1', ad: 'Loki\'nin bahsi: iki Sentinel', a: 0, b: [4, 9], t: 'bahis', tur: 'sure', xp: 90, gir: [L_, 'Bahis zamanı abi! Kırk saniyede iki Sentinel. Yapamazsan çizmelerin benim.'], son: [L_, 'Kazandın. Hile yaptığına eminim, nasıl yaptığını bulacağım.'] },
-  { k: 'can', ad: 'Yıldız çanları', a: 1, b: [13, 16], t: 'can', yer: [[-17, 19, 5.4], [18, 25, 6.6], [5, -26, 5.0]], xp: 120, gir: [F, 'Rasathanenin üç çanı susmuş. Çekicini fırlat, yeniden çalsınlar.'], son: [F, 'Duyuyor musun? Eski yıldızlar çanları dinlermiş.'] },
-  { k: 'bahis2', ad: 'Loki\'nin bahsi: saçın bozulmasın', a: 1, b: [13, 16], t: 'bahis', tur: 'temiz', xp: 90, gir: [L_, 'Yeni bahis: otuz saniye boyunca hiç vurulma. Saçın bile bozulmasın.'], son: [L_, 'Peki. Kurabiyelerin yerini söylüyorum: yedim.'] },
-  { k: 'tas', ad: 'Kapının üç taşı', a: 5, b: [17, 18], t: 'tas', yer: [[-13, 22], [12, 30], [-2, 42]], xp: 120, gir: [H, 'Kapının üç taşı uyuyor. Yanan sırayla vur.'], son: null },
-  { k: 'bilek', ad: 'Kayıp keçi: Diş Bileyen', a: 2, b: [20, 24], t: 'keci', yer: [[-24, 20], [13, 32], [30, -8]], xp: 120, gir: [H, 'Öteki keçi de camların arasında. Bunu kasten yapıyorlar.'], son: [H, 'İkisi de tamam. Tyr ahırın kapısını bu kez kilitledi.'] },
-  { k: 'cam', ad: 'Camdaki yolcular', a: 2, b: [20, 24], t: 'cam', yer: [[25, 22], [-29, 6], [-9, -28]], xp: 150, gir: [H, 'Camın içinde yolcular var. Başka evrenlerden. Ağır vur, camı kır.'], son: [H, 'Kapıları hâlâ açık. Hepsini evine yolladım.'] },
-  { k: 'bahis3', ad: 'Loki\'nin bahsi: üç kusursuz an', a: 2, b: [20, 24], t: 'bahis', tur: 'usta', xp: 90, gir: [L_, 'Son bahis: üç kusursuz kalkan ya da kaçış. Gözüm üstünde.'], son: [L_, 'Tamam, tamam. İyi olan kardeş sensin. Kimseye söyleme.'] }];
-const KAYIP = [L_, 'Ah! Çizmelerin bana bol geliyor ama yakıştı.'];
+  { k: 'gicir', an: 'keci1', ad: 'Kayıp keçi: Diş Gıcırdatan', a: 0, b: [NO.mavi, NO.ana1], t: 'keci', yer: [[24, 20], [-12, 33], [-31, -6]], xp: 120 },
+  { k: 'bahis1', an: 'bahis1', ad: 'Loki\'nin bahsi: iki Sentinel', a: 0, b: [NO.mavi, NO.ana1], t: 'bahis', tur: 'sure', xp: 90 },
+  { k: 'can', an: 'can', ad: 'Yıldız çanları', a: 1, b: [NO.rasat, NO.boynuz], t: 'can', yer: [[-17, 19, 5.4], [18, 25, 6.6], [5, -26, 5.0]], xp: 120 },
+  { k: 'bahis2', an: 'bahis2', ad: 'Loki\'nin bahsi: saçın bozulmasın', a: 1, b: [NO.rasat, NO.boynuz], t: 'bahis', tur: 'temiz', xp: 90 },
+  { k: 'tas', an: 'tas', ad: 'Kapının üç taşı', a: 5, b: [NO.kapi, NO.ruh], t: 'tas', yer: [[-13, 22], [12, 30], [-2, 42]], xp: 120 },
+  { k: 'bilek', an: 'keci2', ad: 'Kayıp keçi: Diş Bileyen', a: 2, b: [NO.matkap, NO.kor], t: 'keci', yer: [[-24, 20], [13, 32], [30, -8]], xp: 120 },
+  { k: 'cam', an: 'cam', ad: 'Camdaki yolcular', a: 2, b: [NO.matkap, NO.kor], t: 'cam', yer: [[25, 22], [-29, 6], [-9, -28]], xp: 150 },
+  { k: 'bahis3', an: 'bahis3', ad: 'Loki\'nin bahsi: üç kusursuz an', a: 6, b: [NO.kusatma, NO.kusatma], t: 'bahis', tur: 'usta', xp: 90 }];
+// yan işin sözü senaryodan gelir; dönen değer sözlerin toplam süresi
+const soyle = (G, an) => { const s = G.story, n = s.sub.length; s.soz('yan', an); return s.sub.slice(n).reduce((a, x) => a + x[2], 0); };
 const bos = G => { const s = G.story; return !G.cine && !G.clash && !G.over && G.state === 'play' && !s.sub.length && s.st <= 0; }, dev = G => G.foes.filter(f => f.d?.sp && !f.dead).length, yok = G => { const g = G.gel; return y => !g.yan[y.k]; };
 const sirada = (G, y) => G.story.i >= y.b[0] && G.story.i <= y.b[1];
 // engelin içine düşen nokta en yakın boşluğa kayar
@@ -48,14 +49,14 @@ export function yanKur(G, a, i) {
   }
 }
 export const yanVar = (G, i) => (G.yan || []).some(o => o.y.t !== 'bahis' && !o.son && !G.gel.yan[o.y.k] && i <= o.y.b[1]);
-function bitti(G, o) { const y = o.y; if (G.gel.yan[y.k]) return; o.son = 1; G.gel.yan[y.k] = 1; if (y.t !== 'bahis') { G.gel.pt++; G.hero.heal(40); } G.audio.sting('win'); G.ui.toast(`Tamamlandı: ${y.ad}`, 3); izYaz(G, `Yan hikâye: ${y.ad}`); xpVer(G, y.xp); if (y.son && (y.k !== 'bilek' || G.gel.yan.gicir === 1)) G.story.say(...y.son); G.story.put(); }
+function bitti(G, o) { const y = o.y; if (G.gel.yan[y.k]) return; o.son = 1; G.gel.yan[y.k] = 1; if (y.t !== 'bahis') { G.gel.pt++; G.hero.heal(40); } G.audio.sting('win'); G.ui.toast(`Tamamlandı: ${y.ad}`, 3); izYaz(G, `Yan hikâye: ${y.ad}`); xpVer(G, y.xp); if (y.k !== 'bilek' || G.gel.yan.gicir === 1) soyle(G, y.an + '_bitti'); G.story.put(); }
 // ---------------- her adım
 export function yanTik(G, dt) {
   const Y = G.yan; if (!Y?.length || G.endless || !G.gel) { if (G.yanM) { G.yanM = null; G.ui.yan(); } return; } const h = G.hero, oyun = !G.cine && !G.clash && G.state === 'play' && !G.over; let hud = null, bh = null, M = null, en = 1e9, yk = null;
   for (const o of Y) {
     const y = o.y; if (o.g) { o.g.visible = !G.cine && G.state !== 'menu' && !o.gitti; if (o.g.visible) for (const l of o.li) { if (l.k > .5 && !G.fx.lights.includes(l)) G.fx.lights.push(l); } else for (const l of o.li) G.unlight(l); } if (!oyun || o.gitti) continue; if (!sirada(G, y) && !o.son) { if (o.su) { o.w.t += dt; o.su.tick(dt, V(0, 99, 0)); } continue; } o.t += dt;
     if (y.t === 'bahis') { const r = bahis(G, o, dt); if (r) bh = r; continue; }
-    if (!o.tan) { if (o.t > 9 && bos(G) && !Y.some(q => q !== o && q.tn > G.time - 14)) { o.tan = 1; o.tn = G.time; G.story.say(...y.gir); G.audio.play('ready', null, .5); G.ui.toast(`Yan hikâye: ${y.ad}`, 2.8); } }
+    if (!o.tan) { if (o.t > 9 && bos(G) && !Y.some(q => q !== o && q.tn > G.time - 14)) { o.tan = 1; o.tn = G.time; soyle(G, y.an + '_gir'); G.audio.play('ready', null, .5); G.ui.toast(`Yan hikâye: ${y.ad}`, 2.8); } }
     const r = TIK[y.t](G, o, dt, h); if (o.son || !o.tan || !r) continue; const d = (r[1] ? Math.hypot(r[1].x - h.pos.x, r[1].z - h.pos.z) : 0) - (o === G.yanO ? 6 : 0); if (d < en) { en = d; M = r[1]; yk = o; hud = [y.ad, r[0]]; }
   }
   G.yanO = yk; G.yanM = !bh && M && dev(G) < 2 ? M : null; G.ui.yan(...(bh || hud || []));
@@ -67,7 +68,7 @@ const TIK = {
     const q = o.su.L[0], m = o.su.m; o.w.t += dt; if (o.al === undefined) o.su.tick(dt, V(0, 99, 0)); const d = Math.hypot(h.pos.x - q.x, h.pos.z - q.z), P = V(q.x, 1, q.z); o.ses -= dt; if (o.ses < 0 && d < 55) { o.ses = 3 + R() * 4; G.audio.play('mee', P, .9); }
     if (o.al !== undefined) { const t = o.al += dt, k = cl(t / 2.4, 0, 1), Y = k * k * 26; q.el = null; q.m = false; q.k = 0; q.t = 99; q.yaw += dt * (.5 + k * 3.5); o.su.tick(dt, V(0, 99, 0)); m.position.y = Y; G.fx.light(V(q.x + S(t * 2) * 2.4, Y + 3.6, q.z + C(t * 2) * 2.4), [.7 + .3 * S(t * 3), .8, 1], 38, .08, 16); for (let j = 0; j < 3; j++) { const a = R() * 6.28, c = .5 + .5 * S(a * 2); G.fx.p(3, q.x + S(a) * 1.1, R() * 7, q.z + C(a) * 1.1, 0, 9, 0, .8, .06, .01, 0, 0, [.5 + c, 1.1, 1.9 - c]); } if (!o.r1 && t > .3) { o.r1 = 1; G.audio.play('mee', P); } if (t > 2.4) { o.gitti = 1; o.g.visible = false; bitti(G, o); } return null; }
     if (q.el) { if (Math.hypot(q.el.x - q.x, q.el.z - q.z) < 1.2 || (o.kt -= dt) < 0) { q.hx = q.x; q.hz = q.z; q.el = null; q.k = 0; } else if (R() < .4) G.fx.smoke(V(q.x, 0, q.z), 1, 2, DUST, { size: .6, life: .8 }); }
-    else if (o.n < 2 && d < 5.5 && h.pos.y < 4) { const p = o.p[++o.n]; q.el = { x: p.x, z: p.z, v: 10.5 }; o.kt = 12; G.audio.play('mee', P); if (!o.tan) { o.tan = 1; o.tn = G.time; G.story.say(...o.y.gir); } }
+    else if (o.n < 2 && d < 5.5 && h.pos.y < 4) { const p = o.p[++o.n]; q.el = { x: p.x, z: p.z, v: 10.5 }; o.kt = 12; G.audio.play('mee', P); if (!o.tan) { o.tan = 1; o.tn = G.time; soyle(G, o.y.an + '_gir'); } }
     else if (o.n >= 2 && d < 2.6 && h.pos.y < 3) { o.al = 0; q.v = 0; G.audio.play('rise', null, .5); G.fx.ring(V(q.x, 0, q.z), 4, [1.1, .9, 1.7], .8); return null; }
     return [o.n < 1 ? 'Meleme sesini izle, yanına yaklaş' : o.n < 2 ? 'Kaçtı! Peşinden git' : q.el ? 'Bir kez daha kaçıyor' : 'Yoruldu. Yanına git', P];
   },
@@ -89,16 +90,16 @@ const TIK = {
   }
 };
 // ağır darbe yere inince: camlar çatlar ya da kırılır
-export function yanSarsinti(G, p, r, big) { for (const o of G.yan || []) if (o.y.t === 'cam' && !o.son && o.g.visible && sirada(G, o.y)) o.o.forEach((c, i) => { if (c.ok) return; const q = o.p[i]; if (Math.hypot(q.x - p.x, q.z - p.z) > r + 1.6 || p.y > 3) return; c.can -= big >= 1.4 ? 2 : 1; c.s = 1; const m = V(q.x, 1.5, q.z); if (c.can > 0) { G.audio.play('crack', m); G.fx.chips(m, 10, 6, [.5, .8, .95], { size: .07 }); return; } c.ok = 1; c.t = 0; c.K.visible = false; engelSil(o, o.kc[i]); G.audio.play('break', m); G.audio.play('ready', m); G.fx.chips(m, 40, 11, [.5, .8, .95], { size: .13 }); G.fx.sparks(m, 26, 10, W2, { up: 4 }); G.fx.ring(V(q.x, .1, q.z), 5, [.4, .8, 1.1], .6); G.cam.shake(.3); }); }
+export function yanSarsinti(G, p, r, big) { for (const o of G.yan || []) if (o.y.t === 'cam' && !o.son && o.g.visible && sirada(G, o.y)) o.o.forEach((c, i) => { if (c.ok) return; const q = o.p[i]; if (Math.hypot(q.x - p.x, q.z - p.z) > r + 1.6 || p.y > 3) return; c.can -= big >= 1.4 ? 2 : 1; c.s = 1; const m = V(q.x, 1.5, q.z); if (c.can > 0) { G.audio.play('crack', m); G.fx.chips(m, 10, 6, [.5, .8, .95], { size: .07 }); return; } c.ok = 1; c.t = 0; c.K.visible = false; engelSil(o, o.kc[i]); if (o.o.filter(z => z.ok).length === 2) soyle(G, 'cam_ortasi'); G.audio.play('break', m); G.audio.play('ready', m); G.fx.chips(m, 40, 11, [.5, .8, .95], { size: .13 }); G.fx.sparks(m, 26, 10, W2, { up: 4 }); G.fx.ring(V(q.x, .1, q.z), 5, [.4, .8, 1.1], .6); G.cam.shake(.3); }); }
 // çekiç atışı: nişan çana yakınsa ona yönelir, taşa ise ancak doğrudan bakılıyorsa
 export function yanNisan(G, o, d) { let b = null, k = .93; for (const y of G.yan || []) if ((y.y.t === 'can' || y.y.t === 'tas') && !y.son && y.g.visible && sirada(G, y.y)) y.o.forEach((c, i) => { if (c.ok) return; const t = y.y.t === 'tas', p = y.p[i], a = V(p.x, t ? 1.6 : p.y + .8, p.z).sub(o), l = a.length(); if (l > 42) return; const n = a.normalize().dot(d); if (n > k && !(t && n < .97)) { k = n; b = a; } }); return b; }
 // ---------------- bahis: bir dalga boyunca
 export function yanDalga(G, L) { const n = L.filter(t => t !== 'kuz').length; for (const o of G.yan || []) if (o.y.t === 'bahis' && !o.son && !o.ac && o.hak > 0 && !G.gel.yan[o.y.k] && sirada(G, o.y) && n >= (o.y.tur === 'sure' ? 3 : 2)) { o.ac = 1; o.bt = -3.5; o.kal = n; } }
 export function yanDalgaSon(G) { for (const o of G.yan || []) if (o.ac && !o.son) { if (o.ac === 2 && o.y.tur === 'temiz') kazan(G, o); else if (o.ac === 2 && o.y.tur === 'sure') kaybet(G, o); else { if (o.ac === 2) G.ui.toast('Dalga bitti, bahis yarım kaldı', 2.2); o.ac = 0; } } }
-const kazan = (G, o) => { o.ac = 0; bitti(G, o); }, kaybet = (G, o) => { o.ac = 0; o.hak--; G.audio.play('no'); G.ui.toast('Bahsi kaybettin', 2); G.story.say(...KAYIP); if (!o.hak) { o.son = 1; G.gel.yan[o.y.k] = -1; } };
+const kazan = (G, o) => { o.ac = 0; bitti(G, o); }, kaybet = (G, o) => { o.ac = 0; o.hak--; G.audio.play('no'); G.ui.toast('Bahsi kaybettin', 2); soyle(G, 'bahis_kayip'); if (!o.hak) { o.son = 1; G.gel.yan[o.y.k] = -1; } };
 export const yanYikim = (G, e) => { if (e.d?.sp) for (const o of G.yan || []) if (o.ac) { o.kal--; if (o.ac === 2) o.n++; } };
 function bahis(G, o, dt) {
-  if (!o.ac || o.son) return null; const s = G.stat, T0 = { sure: 40, temiz: 30, usta: 60 }[o.y.tur]; if (o.ac === 1) { o.bt += dt; if (o.bt < 0 || !bos(G) || !dev(G)) return null; if (o.kal < 2) { o.ac = 0; return null; } const k = G.story.say(...o.y.gir); o.ac = 2; o.n = 0; o.bt = -Math.min(k, 3); o.v0 = s.vurul || 0; o.u0 = s.parry + (s.kac || 0); return null; }
+  if (!o.ac || o.son) return null; const s = G.stat, T0 = { sure: 40, temiz: 30, usta: 60 }[o.y.tur]; if (o.ac === 1) { o.bt += dt; if (o.bt < 0 || !bos(G) || !dev(G)) return null; if (o.kal < 2) { o.ac = 0; return null; } const k = soyle(G, o.y.an + '_gir'); o.ac = 2; o.n = 0; o.bt = -Math.min(k, 9); o.v0 = s.vurul || 0; o.u0 = s.parry + (s.kac || 0); return null; }
   o.bt += dt; if (o.bt < 0) { o.v0 = s.vurul || 0; return [o.y.ad, 'Hazırlan']; } const k = Math.max(0, Math.ceil(T0 - o.bt)); if (o.y.tur === 'sure') { if (o.n >= 2) { kazan(G, o); return null; } if (!k) { kaybet(G, o); return null; } return [o.y.ad, `Sentinel: ${o.n}/2   ${k} sn`]; }
   if (o.y.tur === 'temiz') { if ((s.vurul || 0) > o.v0) { kaybet(G, o); return null; } if (!k) { kazan(G, o); return null; } return [o.y.ad, `Hiç vurulma   ${k} sn`]; } const u = s.parry + (s.kac || 0) - o.u0; if (u >= 3) { kazan(G, o); return null; } if (!k) { kaybet(G, o); return null; } return [o.y.ad, `Kusursuz an: ${u}/3   ${k} sn`];
 }

@@ -1,30 +1,12 @@
 #!/usr/bin/env python3
-"""Ses paketi: İngilizce replikler, haykırışlar, savaş sesleri ve müzik ElevenLabs'ten üretilir, işlenir, data/ses.json ve data/muzik/*.mp3 olur.
-  python3 tools/ses.py kontrol            çevirisi eksik replikleri listeler (ağ gerekmez)
-  python3 tools/ses.py uret [v|b|f|m] [n] eksik kayıtları üretir; kaldığı yerden sürer (önbellek: /tmp/gok-ses)
-  python3 tools/ses.py dinle              konuşmaları yazıya çevirip metinle karşılaştırır, tutmayanı siler
+"""Ses paketi: haykırışlar, savaş sesleri ve müzik ElevenLabs'ten üretilir, işlenir, data/ses.json ve data/muzik/*.mp3 olur. Hikâyenin sözleri tools/seslendir.py ile kaydedilir; bu betik onlara dokunmaz.
+  python3 tools/ses.py uret [b|f|m] [n]   eksik kayıtları üretir; kaldığı yerden sürer (önbellek: /tmp/gok-ses)
   python3 tools/ses.py paketle            baştaki boşluğu keser, düzeyleri eşitler, Odin'e uzaklık verir, paketi yazar
 Anahtar bu dosyada tutulmaz; ortamın ağ katmanı api.elevenlabs.io isteklerine kendisi ekler."""
 import sys,os,re,json,hashlib,subprocess,base64,concurrent.futures as cf
 import numpy as np
 KOK=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));ON='/tmp/gok-ses';API='https://api.elevenlabs.io/v1';SR=44100
 SES={'Thor':('ljo9gAlSqKOvF6D8sOsX',.5),'Umay':('ksryVoNAGZT8GxWCTiVm',.5),'Viktor':('JBFqnCBsd6RMkjVDRZzb',.5),'Odin':('8JCUMl9Ev0c6NwL19LvI',.5),'Heimdall':('onwK4e9ZLuTAKqWW03F9',.5),'Tyr':('10NkTYmU7tSz3Kkl3Lex',.5),'Freya':('pFZP5JQG7iQjIQuC4Bku',.5),'Asena':('jpUA5miJyO2ygonZPVsO',.5),'Loki':('N2lVS1w4EtoT3dr4eOWO',.5)}
-# kitaplık sesine erişim yokken üretilen birkaç replik: en yakın hazır ses, perde katsayısı; paketlerken tınısı kişinin öbür kayıtlarına eşitlenir
-YEDEK={'Thor':('pqHfZKP75CvOlQylNhV4',.80),'Tyr':('pNInz6obpgDQGcFmaJgB',.76),'Odin':('pqHfZKP75CvOlQylNhV4',.73)}
-YEDEKLI=set(json.load(open(KOK+'/tools/yedek.json',encoding='utf8')))
-YON={'Thor':'','Umay':'','Viktor':'','Odin':'[elderly king, deep warm baritone, solemn and proud, measured] '}
-OZEL={ # repliğe özel yönetmen notu
-"Viktor|Odin'in gücü bile beni durdurmana yetmeyecek!":"[furious shout] ","Thor|O yetmezse ben yeterim.":"[defiant] ",
-"Odin|Sana babalarımızın ve Odin'in gücünü bahşediyorum!":"[king shouting triumphantly over thunder] ",
-"Loki|Şey... Bu Sentineller senin peşinden mi geldi, benim mi?":"[nervous, sheepish] ","Loki|Ağım düştü! Kıpırdayamıyor, vur!":"[excited, shouting] ","Loki|Arkana bak! Hayır, öbür arkana!":"[panicked, shouting] ","Loki|Bir tane daha ağda. Balık gibi!":"[delighted, shouting] ","Loki|Daha yeni oturmuştum!":"[indignant] ","Loki|Saçıma dikkat et! Yıldırım seninki, saç benimki.":"[indignant, shouting] ","Loki|Köy ayakta! Sana heykel dikecekler. Ben daha yakışıklısını istedim.":"[cheerful, teasing] ","Loki|Ama baktın.":"[smug, amused] ","Loki|Anlatmadım ki. Şarkısını yazdım.":"[mischievous] ","Loki|Aramıyorum abi. Yedi tane buldum, hangisi olsun diye düşünüyorum.":"[mischievous, teasing] ","Loki|Saçını saymıyoruz abi.":"[teasing] ","Loki|Kandıracak başka abim yok.":"[quiet, sincere] ","Loki|Çok geç.":"[slurps, then smug] ","Loki|Tavan da.":"[proud, amused] ","Loki|Hep arkandayım abi. Önün tehlikeli.":"[teasing] ","Loki|Sana gelinlik giydirdiğim günü de anlattım. Çekicin için yapmıştık hani.":"[gleeful] ","Loki|Çaydanlık da ayakta! Asıl zafer bu.":"[triumphant, cheerful] ","Heimdall|Viktor bizi de buldu. Sentineller kapıda!":"[urgent, shouting] ","Heimdall|Bifröst'ü Viktor'a çevirmem zaman alır. Meydanı tut, Thor!":"[urgent, commanding] ","Heimdall|Günaydın Thor. Tyr çayı demliyor. Ama sofrada üç şey eksik.":"[warm] ","Heimdall|Gördün mü? İkiniz de inatçısınız.":"[amused] ","Heimdall|Loki kapıda bilet kesmeye çalıştı. Freya onu kovaladı.":"[deadpan] ","Freya|Biri ninni söylüyor. Viktor'un kızına söylenen ninniymiş.":"[softly, moved] ","Freya|Son çocuk da geçti. Kapı artık onların.":"[moved, relieved] ",
-"Heimdall|Neyse ki çay taze.":"[warm, amused] ","Heimdall|O bardağı kıracağını dün gördüm. O yüzden seninki tahta.":"[deadpan] ","Heimdall|Kurabiyeleri de Loki aldı. Onu bilmek için kâhin olmaya gerek yok.":"[deadpan, amused] ","Heimdall|Kuzular doğdu, elmalar oldu, kuşlar döndü. Asgard uzun zamandır böyle sakin olmamıştı.":"[warm, content] ","Heimdall|Oldu bile. Göğe bakın.":"[suddenly grave] ","Heimdall|Sentineller. Dünyaları yok eden devler. Geçtikleri evrende tek bir ışık kalmıyor.":"[grave, urgent] ","Heimdall|Şimdi başka bir evrenin Dünya'sına indiler. Acele et Thor! Onlarla savaşmalısın.":"[urgent, raising his voice] ","Heimdall|Orada onları durduracak kimse yok. Seni hemen gönderiyorum!":"[urgent, shouting] ","Heimdall|Kıpırdama. Bifröst biraz gıdıklar.":"[quick, dry humor] ","Heimdall|Kuzeyde bir köy hâlâ ayakta. Bir de misafirin var. Önceden özür dilerim.":"[dry, resigned] ","Heimdall|Thor, dur! Ona gitmeden önce Asgard'a dön. Tyr yanımda. Bilmen gereken bir şey var.":"[urgent, grave] ","Heimdall|Hayır. Bunu bilmeden onunla savaşamazsın. Dinle.":"[grave] ","Heimdall|Viktor kendi evreninde bir bilgindi. Sönen yıldızını kurtarmak için bir deney yapıyordu. Karısı ve kızı yanındaydı.":"[somber, storytelling] ","Heimdall|O gece çoklu evrenlerde gezinen kahramanlar bir kapı açtı. Tam o deneyin üstüne.":"[somber] ","Heimdall|Deney patladı. Karısı ve kızı öldü. Kahramanlar arkalarına bile bakmadı.":"[quiet, sorrowful] ","Heimdall|Viktor artık çoklu evrenlere başıboş bir hastalık diyor. Hepsi yok edilmeli, diyor.":"[grave] ","Heimdall|Sen hiçbir şeye dokunma.":"[flat, stern] ","Loki|Sürpriz! Bifröst açıktı, arkandan süzüldüm. Kapı kapatmayı hiç öğrenemediniz.":"[mischievous, delighted] ","Loki|Kahramanca düştüler. Acı çekmediler.":"[mock solemn] ","Loki|Köylülere senin Thor olduğunu söyledim. İnanmadılar. Daha uzun birini bekliyorlarmış.":"[amused, teasing] ","Loki|Çorbaya geldim. Ama sen şu kurt kızı dinle. Sentinellerde bir koku almış. Bana yalnız hırlıyor.":"[casual, wry] ","Loki|Bir şey daha. Kimse bütün evrenleri sebepsiz yere söndürmez. Bu Viktor'un canı yanmış.":"[serious, quiet] ","Loki|Çayını ben içtim. Fark edemeyecek kadar ölüsündür sandım.":"[wry] ","Loki|O kapılardan kaç kez geçtim Thor. Bir kez bile arkama bakmadım.":"[quiet, ashamed] ","Loki|Sonunda bir işe yarayacağım. Kolu sağa mı çeviriyoruz, sola mı?":"[bright, playful] ","Loki|Geri dönmezsen odan benim.":"[smirking] ","Loki|Şaka yapıyorum. Geri dön.":"[quiet, sincere] ","Loki|Odanı çoktan boyamıştım. Neyse. Turuncu sana da yakışır.":"[amused, relieved] ","Thor|Kahramanlar... Bizim gibi.":"[shocked, quiet] ","Thor|Çayım?":"[baffled] ","Thor|Heimdall, Tyr, Loki. Beni Viktor'un yanına gönderin.":"[resolute] ","Tyr|Ben ısıtırım. Git!":"[shouting] ",
-"Viktor|Kızımın adı Lale'ydi. Sekiz yaşındaydı.":"[grieving] ","Viktor|Kızımın son resmi o zırhın içindeydi.":"[grieving] ","Viktor|Çoklu evren bir hastalık. Yok edilmesi gerekiyor!":"[furious] ","Viktor|Yeni evrenin tanrısı ben olacağım!":"[shouting] ","Viktor|Dokuz dünyanın tahtını da söndürürüm. Babanın gözünün önünde!":"[furious] ","Viktor|Neden düşmüyorsun! Hepsi düştü!":"[enraged] ","Viktor|Lale... kapıyı kapatma. Geliyorum.":"[dying whisper] ","Viktor|Karım dur derdi bana. Artık onu da duymuyorum.":"[bitter] ","Viktor|Benimki artık bakamıyor.":"[bitter] ","Umay|Yüzüme bakmanı istemedim.":"[quiet, ashamed] ","Umay|Her gece sayıyorum.":"[whispers] ","Umay|Tuzda tuttuğun ışık hâlâ elinde. Geri ver!":"[shouting] ","Umay|Şafaktan önce geri dön. Söz ver.":"[tender, pleading] ","Thor|Ben insanlara vurdum.":"[shocked, quiet] ","Freya|Otuz bin.":"[quiet, sorrowful] ","Freya|Duydun mu? Teşekkür ediyorlar.":"[softly, moved] ","Asena|Sentineller metal kokmalıydı. Ekmek kokuyorlar. Çocuk saçı kokuyorlar.":"[low, uneasy] ","Tyr|Geç kaldın. Çorba soğudu.":"[dry, warm] ",
-"Umay|Viktor bir zamanlar bana seslendi. Cevap vermedim.":"[quiet, ashamed] ","Umay|Korktum. Onun yıldızı sönüyordu, bizimki gençti.":"[quiet, confessing] ","Umay|Seni duydum, Viktor. Geç kaldım ama duydum.":"[softly, tearful] ","Thor|Neden?":"[quietly] ",
-"Thor|Bu... dağ gibi ağır.":"[straining under huge weight] ","Umay|Dayan. Göğü sana indiriyorum.":"[urgent] ","Umay|Rasathanenin taşları seninle!":"[shouting] ","Thor|Daha... bitmedi!":"[straining, defiant] ","Thor|Babamın selamı var!":"[roaring with power] ","Thor|Hiçbir şey... işlemiyor.":"[exhausted, breathless] ","Thor|O zaman göğü senden geri alırım.":"[growling, defiant] ","Umay|Thor... kuyudan... uzak...":"[distant, weak, struggling] ","Umay|Çatlıyor Thor! Sakın durma!":"[shouting, excited] ","Viktor|Bu ışık... Odin mi?":"[stunned] ","Viktor|Gökyüzü artık benim kalkanım!":"[shouting] ","Viktor|Hangisi benim, Thor?":"[mocking] ","Viktor|İki tanrı da yetmez Viktor'a!":"[furious] ","Umay|Üç laleden tuttuğun ateş hâlâ elinde. Geri ver!":"[shouting] ","Viktor|Senin gibi binlercesini söndürdüm!":"[wrathful] ",
-"Odin|Gücüm artık senin.":"[elderly king, deep warm baritone, solemn, rising in strength] ","Odin|Gök seni seçti. Kalk!":"[elderly king, deep booming baritone, thundering from the sky, commanding] ",
-"Thor|Baba... gücüm yetmiyor.":"[exhausted, broken, almost whispering] ","Thor|Bitti.":"[exhales] ","Umay|Thor!":"[desperate shout, calling his name] ","Umay|Yerine geç Thor!":"[urgent, shouting] ","Umay|Güneş kararıyor, Thor!":"[alarmed] ","Umay|Thor... arkanda! Göğün Gözü'nü içine çekiyor!":"[horrified, shouting] ",
-"Viktor|Kendi yıldızımın külüyle gömerim sizi!":"[furious] ","Viktor|Hayır... senin elinle... değil...":"[dying] ","Viktor|Zırhım... çatladı mı?":"[stunned] ","Viktor|Sıcaklığı... hatırlamak istemiştim.":"[dying] ","Viktor|Diz çökün.":"[cold] ",
-"Umay|Alçalıyor. Yağmurun içinden vur!":"[urgent] ","Umay|Son lale. Kökünü kopar!":"[shouting] ","Umay|Işığını geri yedi, yanıyor. Alçalıyor!":"[excited] ","Thor|Umay. Bütün göğü indir.":"[resolute] ","Thor|Viktor! Şimdi sıra bende.":"[roaring with power] ","Thor|Tuttum.":"[softly, relieved] ","Umay|Işığını tanıyorum...":"[whispers, moved] ","Umay|Geç kaldın.":"[tearful, smiling] ","Umay|Söz vermiştin.":"[tearful] "}
 BAG={'Thor':{'vur':['[short sharp effort grunt] Hah!','[short exertion] Hyah!','[quick effort grunt] Rrgh!','[sharp exhale, striking] Huh!','[grunts] Ngh!'],'agir':['[roaring with effort] Raaagh!','[war cry] Haaaah!','[straining, then shouting] Hnn-RAAH!'],'gok':['[shouting to the sky] Lightning, to me!','[roaring] Hear me, storm!','[war cry] Sky, answer me!'],'firlat':['[effort grunt while throwing] Hngh-HAH!','[shouting] Fly!'],'aci':['[pained grunt] Ugh!','[winded] Hngh!','[hurt] Agh!'],'aciB':['[cries out in pain] Aaargh!','[knocked down, groaning] Urgh...'],'olum':['[long dying groan] Aaah... no...'],'inis':['[roaring war cry] RAAAAAGH!']},
 'Viktor':{'saldir':['[snarling] Break!','[shouting] Fall!','[sneering] Pathetic.'],'buyu':['[dark] Burn!','[commanding] Kneel!','[cruel laugh] Ha ha ha...'],'aci':['[pained growl] Grrah!','[gasp] Agh!'],'ofke':['[furious roar] ENOUGH!','[enraged] You dare?!'],'olum':['[long scream] Aaaaaah...']}}
 EFEKT={ # ad: tarif, süre, çeşit, hedef düzey (dB, tepe rms), döngü
@@ -44,10 +26,7 @@ MUZIK={ # ad: (tarif, ms)
 'win':('Warm emotional orchestral finale in D major, gentle strings, solo violin, hopeful horns, soft choir, bittersweet reunion',75000),'son':('Dark majestic coronation of a tyrant god, slow processional in C minor, pipe organ, deep choir, funeral drums, cold and grand',90000)}
 def h(s): return hashlib.sha1(s.encode()).hexdigest()[:16]
 def isler(tur=None):
-    L=[];R=json.load(open(KOK+'/tools/replik.json',encoding='utf8'))
-    for k,en in R.items():
-        w=k.split('|')[0]
-        if w in SES: L.append(dict(t='v',k=k,y=f'/text-to-speech/{(YEDEK[w] if k in YEDEKLI else SES[w])[0]}?output_format=mp3_44100_128',g={'text':OZEL.get(k,YON.get(w,''))+en,'model_id':'eleven_v3','voice_settings':{'stability':SES[w][1]}},en=en))
+    L=[]
     for w in BAG:
         for k in BAG[w]:
             for x in BAG[w][k]: L.append(dict(t='b',k=w+'|'+k,y=f'/text-to-speech/{SES[w][0]}?output_format=mp3_44100_128',g={'text':x,'model_id':'eleven_v3','voice_settings':{'stability':0.0}}))
@@ -69,23 +48,6 @@ def uret(tur,n):
             if e: E.append(e)
     print('üretilen',len(L)-len(E),'/',len(L),'hata',len(E));[print('  ',e) for e in E[:5]]
 def sade(s): return re.sub(r'[^a-z ]','',re.sub(r'\[[^\]]*\]','',s.lower())).split()
-def dinle():
-    import difflib;D=ON+'/dinlendi.json';d=json.load(open(D)) if os.path.exists(D) else {}
-    def bir(j):
-        if not os.path.exists(j['o']) or d.get(j['o']): return None
-        r=subprocess.run(['curl','-s','-m','60','-X','POST',API+'/speech-to-text','--form-string','model_id=scribe_v1','--form-string','language_code=en','-F','file=@'+j['o']],capture_output=True).stdout
-        try: t=json.loads(r)['text']
-        except Exception: return (j,None,0)
-        a,b=sade(j['en']),sade(t);return (j,t,difflib.SequenceMatcher(None,' '.join(a),' '.join(b)).ratio())
-    K=0
-    with cf.ThreadPoolExecutor(4) as ex:
-        for x in ex.map(bir,isler('v')):
-            if not x: continue
-            j,t,s=x
-            if t is None: print('  dinlenemedi',j['k']);continue
-            if s<.80: K+=1;print(f"  {s:.2f} {j['k']} | istenen: {j['en']} | duyulan: {t}")
-            if s>=.80: d[j['o']]=round(s,2)
-    json.dump(d,open(D,'w'));print('tamam',len(d),'şüpheli',K)
 def oku(f,ch=1): b=subprocess.run(['ffmpeg','-v','error','-i',f,'-ac',str(ch),'-ar',str(SR),'-f','f32le','-'],capture_output=True).stdout;x=np.frombuffer(b,np.float32).copy();return x.reshape(-1,ch).T if ch>1 else x
 def yaz(x,br,f=None):
     ch=1 if x.ndim==1 else x.shape[0];d=(x if ch==1 else x.T).astype(np.float32).tobytes();a=['ffmpeg','-v','error','-y','-f','f32le','-ar',str(SR),'-ac',str(ch),'-i','-','-c:a','libmp3lame','-b:a',br,'-f','mp3',f or '-'];return subprocess.run(a,input=d,capture_output=True).stdout
@@ -135,19 +97,12 @@ def tini(x): # uzun dönem tayf zarfı (dB), yumuşatılmış
     if not S: return None
     d=10*np.log10(np.mean(S,0)+1e-9);f=np.fft.rfftfreq(TK,1/SR);g=np.geomspace(80,12000,40);return np.array([d[(f>a/1.25)&(f<a*1.25)].mean() for a in g])
 _tn={}
-def benzet(x,w): # yedek ses: perdeyi çek, tınıyı kişinin ortalamasına yaklaştır
-    k=YEDEK[w][1];r=subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(SR),'-ac','1','-i','-','-af',f'asetrate={int(SR*k)},aresample={SR},atempo={1/k:.5f}','-f','f32le','-ac','1','-ar',str(SR),'-'],input=x.astype(np.float32).tobytes(),capture_output=True).stdout;y=np.frombuffer(r,np.float32).copy();y=y/max(1e-6,np.abs(y).max())*.8
-    if w not in _tn: _tn[w]=np.mean([t for t in (tini(v/np.abs(v).max()*.8) for v in (oku(j['o']) for j in [j for j in isler('v') if j['k'].startswith(w+'|') and j['k'] not in YEDEKLI and os.path.exists(j['o'])][:14])) if t is not None],0)
-    t=tini(y)
-    if t is None: return y
-    d=_tn[w]-t;d=np.clip(np.convolve(np.pad(d-np.median(d),2,'edge'),np.ones(5)/5,'valid'),-9,9);F=np.fft.rfft(y);f=np.fft.rfftfreq(len(y),1/SR);return np.fft.irfft(F*10**(np.interp(np.log(np.maximum(f,20)),np.log(np.geomspace(80,12000,40)),d)/20),len(y)).astype(np.float32)
 def paketle():
-    P={'v':{},'b':{},'f':{}};n=0;os.makedirs(KOK+'/data/muzik',exist_ok=True)
+    F=KOK+'/data/ses.json';P={'v':json.load(open(F,encoding='utf8'))['v'] if os.path.exists(F) else {},'b':{},'f':{}};n=0;os.makedirs(KOK+'/data/muzik',exist_ok=True)
     def bir(j):
         if not os.path.exists(j['o']): return None
         if j['t']=='m': yaz(oku(j['o'],2)*.9,'96k',f"{KOK}/data/muzik/{j['k']}.mp3");return (j,None)
         x=oku(j['o'])
-        if j['k'] in YEDEKLI and j['t']=='v': x=benzet(x,j['k'].split('|')[0])
         if j['t']=='v': x=sikis(x)
         if j.get('lp'): y=duzey(x,j['db']);return (j,[base64.b64encode(yaz(y,'64k')).decode(),round(len(y)/SR,3)])
         if j['t']=='v' and j['k'].startswith('Odin'): y=gur(kirp(x));k=len(kirp(x))/SR;return (j,[base64.b64encode(yaz(y,'112k')).decode(),round(k,2)])
@@ -164,15 +119,6 @@ def paketle():
             if j['t']=='v': P['v'][j['k']]=e
             else: P[j['t']].setdefault(j['k'],[]).append(e)
     s=json.dumps(P,ensure_ascii=False,separators=(',',':')) if n else '{}';open(KOK+'/data/ses.json','w',encoding='utf8').write(s);print('kayıt',n,'v',len(P['v']),'b',sum(map(len,P['b'].values())),'f',sum(map(len,P['f'].values())),f'{len(s)/1e6:.2f} MB')
-def kontrol():
-    s='\n'.join(open(f'{KOK}/js/{f}.js',encoding='utf8').read() for f in('story','odin','ending','allies','ara'));AD={'U':'Umay','B':'Thor','Z':'Viktor','O':'Odin','H':'Heimdall','Y':'Tyr','L_':'Loki','F_':'Freya'};R=json.load(open(KOK+'/tools/replik.json',encoding='utf8'));L=[]
-    for m in re.finditer(r"(?:\[|say\(|talk\()\s*(?:[\d.]+\s*,\s*)?(U|B|Z|O|H|Y|L_|F_|N\.\w+|'[A-ZÇĞİÖŞÜ][^']*')\s*,\s*'((?:\\'|[^'])*)'",s):
-        w=AD.get(m[1]) or(m[1][2].upper()+m[1][3:] if m[1][1]=='.' else m[1][1:-1]);t=m[2].replace("\\'","'")
-        if w in SES and t[:1]!='!' and re.search(r'[.!?]$',t): L.append(w+'|'+t)
-    for m in re.findall(r"agci\(G, s, [\w.]+, \[(.*?)\], \d+\)",s): L+=['Loki|'+q.replace("\\'","'") for q in re.findall(r"'((?:\\'|[^'])*)'",m)]
-    T=re.search(r'const TEACH = \{.*',s)
-    if T: L+=['Umay|'+q.replace("\\'","'") for q in re.findall(r"'((?:\\'|[^'])*)'",T[0]) if re.search(r'[.!?]$',q) and ' ' in q]
-    y=[k for k in dict.fromkeys(L) if k not in R];f=[k for k in R if k not in L];print('replik',len(set(L)),'çevirisiz',len(y),'kullanılmayan',len(f));[print('  -',k) for k in y];[print('  +',k) for k in f]
 if __name__!='__main__': raise SystemExit
-a=sys.argv[1:] or ['kontrol']
-{'kontrol':kontrol,'dinle':dinle,'paketle':paketle,'uret':lambda:uret(a[1] if len(a)>1 else None,int(a[2]) if len(a)>2 else 10**6)}[a[0]]()
+a=sys.argv[1:] or ['paketle']
+{'paketle':paketle,'uret':lambda:uret(a[1] if len(a)>1 else None,int(a[2]) if len(a)>2 else 10**6)}[a[0]]()
