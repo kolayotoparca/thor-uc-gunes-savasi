@@ -11,6 +11,8 @@ Dosyada ücretli yayıncı imzası yok. Windows uyarı verirse "Ek bilgi", sonra
 - Görev 5: cadı boss'u iki aşamalı; yenilince Viktor'dan güç dilenir ve Mühür Kraliçesi olarak döner. Heimdall mührün izini laboratuvara dek sürer.
 - Görev 9: üç yeni düşman (Kale Şövalyesi ve Köprü Bekçisi, Gölge Suikastçı, Rün Gözcüsü).
 - Görev 10: Thor ile Viktor'un savaş öncesi yüzleşmesi yeniden yazıldı; Viktor'a "Çoklu evren bir hastalık. Yok edilmeli." repliği eklendi. Thor'un düşüşü yeniden canlandırıldı.
+- Odin Force sahnesi: Thor güçle dolup taşar (üç dalga), derisinin altında altın damarlar parlar, haykırır; Viktor kolunu siper eder. Odin hâlinde damar parıltısı kalır.
+- Kötü son: Viktor gerçek adımlarla döner ve tahtına kaymadan oturur; salona sütun süsleri, ateşlikler, sancaklar ve ocaklar eklendi.
 - Bitirici vuruşlar (X): muhafız, cadı ve dev Sentinel için yeni koreografi ve çekim.
 - Vuruşlarda basan ayak artık kaymaz.
 

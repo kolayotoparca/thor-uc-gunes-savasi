@@ -289,7 +289,7 @@ export function* g10(G, s) {
       // ---- dalga Thor'u yere düşürür; Mjölnir elinden uzaklaşır; Thor ağır yaralıdır
       s.again = false; s.cut(true); s.music('none'); isinKapa(); h.show(true); h.yaw = 0; h.gr = true; b.untouch = true; b.jest('guc', .4); b.cineTurn = 0;
       mj.firlat(V(H0.x - .4, 1.3, H0.z + 6.8), N.cekic); D.yat = 0; h.cc = 'look'; h.go('cine'); h.t = 0; h.cbd = .05; h.duygu = 'aci'; b.sunK = 2; h.pos.set(H0.x, .42, H0.z + 6.8); h.cineF = (fr, t) => dusPoz(h, fr, t); /* savrulma, sırtüstü çarpma, sekme, kayma: js/odinAnim.js */
-      s.shot({ p: [V(-4.6, .45, H0.z - 4.4), V(-5.4, .7, H0.z - 5.6)], l: () => V(h.pos.x * .6 + mj.m.position.x * .4, .8, h.pos.z), fov: [52, 46], d: 3 });
+      s.shot({ p: [V(-3.7, .45, H0.z + 2.9), V(-3.3, .52, H0.z + .9)], l: () => V(h.pos.x, .5 + h.pos.y * .6, h.pos.z), fov: [52, 45], d: 2.2, hand: 1.6 }); /* yandan, alçaktan: önünden savrulur, kameranın dibine çarpar, kayar */
       { let c1 = 0, c2 = 0; yield run(2.0, (t, dt) => { const y = dusYol(t); h.pos.set(H0.x, y.y, mix(H0.z + 6.8, H0.z, y.f)); if (s.sk) return; const p = V(h.pos.x, 0, h.pos.z - .5); if (t > .56 && !c1) { c1 = 1; fx.smoke(p, 12, 5, DUST, { size: 1.5, life: 1.6 }); fx.debris(p, 8, 6, .14); au.play('slam', p, .9); au.play('fall', p, 1); G.cam.shake(.7); } if (t > .86 && !c2) { c2 = 1; fx.smoke(p, 7, 4, DUST, { size: 1.2, life: 1.3 }); au.play('fall', p, .6); G.cam.shake(.3); } if (t > .86 && t < 1.6 && R() < dt * 30) fx.smoke(p, 1, 2, DUST, { size: .9, life: 1 }); }); }
       h.pos.copy(H0); mj.yatir(N.cekic); h.hp = Math.max(1, h.maxHp * .08); h.minHp = 0;
       // çekiç uzakta, yerde; Thor ona uzanamaz
@@ -307,16 +307,16 @@ export function* g10(G, s) {
         const K = s.sahne({ tut: false, kisi: {}, on: {
           'dua': function* () { D.yat = 0; h.bak = null; h.go('cine'); h.t = 0; h.cineF = (fr, t) => gokPoz(h, fr, t, ss(t, 0, 1.3)); /* sırtüstü, yüzü göğe döner */ h.duygu = 'aci'; s.shot({ p: [V(1.5, 1.7, H0.z - .2), V(1.15, 1.05, H0.z - .45)], l: () => h.rig.world('head'), fov: [40, 34], d: 3.6, ap: .5 }); yield 2.6; },
           // nefes almakta zorlanır: dizlerinin üstüne doğrulmaya çalışır
-          'dua#2': function* () { D.yat = 0; h.bak = null; h.go('cine'); h.t = 0; h.cineF = (fr, t) => kalkPoz(h, fr, t); /* doğrulur, ayaklarını altına çeker; sonra tek dizine çöker */ if (!s.sk) au.voice?.(B, '!aci'); s.shot({ p: [V(-1.9, .5, H0.z + 1.7), V(-1.6, .6, H0.z + 1.5)], l: () => h.rig.world('chest'), fov: [42, 38], d: 3.4, ap: .4 }); yield 1.45; h.cc = 'odin0'; h.go('cine'); h.cbd = 1.1; h.cineF = () => { if (h.t > 1.25) h.t = 1.25; }; yield 1.0;
-            h.cineF = fr => { if (h.t > 1.25) h.t = 1.25; fr[12] = .06; }; yuzCek(0, 8); K.sk = 'Thoryakin'; },
+          'dua#2': function* () { D.yat = 0; h.bak = null; h.go('cine'); h.t = 0; h.cineF = (fr, t) => kalkPoz(h, fr, t); /* doğrulur, ayaklarını altına çeker, dizlerine çöker */ if (!s.sk) au.voice?.(B, '!aci'); s.shot({ p: [V(-1.9, .5, H0.z + 1.7), V(-1.6, .6, H0.z + 1.5)], l: () => h.rig.world('chest'), fov: [42, 38], d: 3.4, ap: .4 }); yield 2.45;
+            h.cineF = (fr, t) => { kalkPoz(h, fr, t); fr[12] = .24; }; yuzCek(0, 8); K.sk = 'Thoryakin'; },
           // gözlerini kapatır
-          'dua#3': function* () { h.duygu = 'yorgun'; D.goz = 1; h.cineF = fr => { if (h.t > 1.25) h.t = 1.25; fr[12] = .16; }; yuzCek(1, 11); K.sk = 'Thorcokyakin'; yield .9; } } });
+          'dua#3': function* () { h.duygu = 'yorgun'; D.goz = 1; h.cineF = (fr, t) => { kalkPoz(h, fr, t); fr[12] = .32; }; yuzCek(1, 11); K.sk = 'Thorcokyakin'; yield .9; } } });
         K.kisi.Thor.o.goz = () => h.rig.world('head', V(0, .06, .03)); K.otY = .16; yield* s.oyna('g10', 'dua', K); s.bit(K); }
       // Viktor saldırısını hazırlamaya devam eder; bir anda gökyüzü aydınlanır
       s.shot({ p: [V(-1.25, .62, H0.z - 2.7), V(-1.1, .7, H0.z - 2.4)], l: [V(.1, 3.1, 6), V(0, 3.4, 7)], fov: [40, 37], d: 3, ap: .25 }); if (!s.sk) au.play('rise', null, .5);
       yield run(2.2, t => { b.sunK = 7 + 2.5 * ss(t, 0, 2); G.cam.shake(.01 + .02 * t); });
       if (!s.sk) { white(G, 1, .9, .6, .35); G.sky.flash?.(V(0, .9, .3).normalize(), 3, ODN); fx.light(V(0, 30, 4), ALT, 3000, 1.2, 160); au.play('kutsal', null, .9); au.play('thunder', null, .7); fx.glow?.(V(0, 44, 14), 30, ODN, 1.6, 1.4); s.shot({ p: [V(-1.25, .62, H0.z - 2.7), V(-1.2, .66, H0.z - 2.6)], l: [V(0, 6, 8), V(0, 21, 12)], fov: [44, 56], d: 1.3, ease: 'out', ap: 0 }); }
-      yield run(1.05, t => { if (!s.sk) { fx.light(V(0, 30, 4), ALT, 1400 + 1600 * ss(t, 0, .6), .06, 160); if (R() < .5) G.sky.flash?.(V(vr(.3), .9, .3 + vr(.2)).normalize(), 2, ODN); } }); D.goz = D.gk = 0; D.yat = 0; h.cineF = null; h.bak = null; G.expT = 1;
+      yield run(1.05, t => { if (!s.sk) { fx.light(V(0, 30, 4), ALT, 1400 + 1600 * ss(t, 0, .6), .06, 160); if (R() < .5) G.sky.flash?.(V(vr(.3), .9, .3 + vr(.2)).normalize(), 2, ODN); } }); D.goz = D.gk = 0; D.yat = 0; h.cineF = (fr, t) => kalkPoz(h, fr, t); /* Odin sahnesi kendi pozunu kurana dek dizlerinin üstünde kalır */ h.bak = null; G.expT = 1;
       // ---- odin: BOSS AŞAMASI 3 – ODIN FORCE
       // Odin sahnesi (js/odin.js) kendi saatini müziğe kilitler; uzaktaki Mjölnir aynı saate göre havalanıp ele döner
       { let n = -6.45; kap(G).tick = dt => { const c = au.cuT?.(); n = c != null && c > 0 ? c : n + dt; mj.odin(n, dt); if (n > 12.9) b.sunK = 0; }; }

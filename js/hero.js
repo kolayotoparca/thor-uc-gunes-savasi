@@ -29,7 +29,7 @@ export class Hero {
   get yk() { return 1 + .06 * (this.G.gel?.sv.yil || 0); }
   get K() { return (1 + this.up.dmg * .15) * (1 + .05 * (this.G.gel?.sv.guc || 0)) * (this.pow > 0 ? 1.3 : 1) * (this.god > 0 ? 1.5 : 1) * (this.odin ? 1.6 : 1); }
   // Odin'in gücü: yıldırım altına döner, güçler katlanır
-  setOdin(v) { v = v ? 1 : 0; this.odin = v; this.G.fx.tint(v); this.G.ui.odin(v); this.arm(v ? .24 : 0); }
+  setOdin(v) { v = v ? 1 : 0; this.odin = v; this.G.fx.tint(v); this.G.ui.odin(v); this.arm(v ? .24 : 0); this.mat.userData.u.uVn?.value.set(v ? .38 : 0, 2, 1, 0); /* Odin Force damarları: nabız gibi hafif parıltı */ }
   arm(k) { this.mat.userData.u.uArm.value.x = k; }
   get dR() { return 2.15 + this.up.dome * .3 + (this.odin ? .35 : 0); }
   arcP() { const b = ['handR', 'foreR', 'chest', 'handL', 'head', 'foreL', 'shinL', 'shinR', 'spine'][Math.floor(R() * 9)]; return this.rig.world(b, V(VAR(.15), VAR(.15), VAR(.15))); }
