@@ -1999,75 +1999,83 @@
 "d": "notr",
 "kayit": 0
 },
-"Thor|Baba...": {
+"Thor|Baba... Sesimi duyuyor musun?": {
 "k": "Thor",
-"tr": "Baba...",
-"en": "Father...",
+"tr": "Baba... Sesimi duyuyor musun?",
+"en": "Father... Can you hear me?",
 "v": "[barely a breath, broken]",
 "d": "fisilti",
 "kayit": 0
 },
-"Thor|Beni duyabiliyor musun?": {
+"Thor|Midgard'ı koruyamadım. Dostlarımı yitirdim.": {
 "k": "Thor",
-"tr": "Beni duyabiliyor musun?",
-"en": "Can you hear me?",
-"v": "[weak, searching the sky]",
+"tr": "Midgard'ı koruyamadım. Dostlarımı yitirdim.",
+"en": "I could not save Midgard. I have lost my friends.",
+"v": "[a broken whisper, ashamed, grieving]",
 "d": "huzun",
 "kayit": 0
 },
-"Thor|Bütün gücümle savaştım. Ama yetmiyor.": {
+"Thor|Tek başıma yetmiyorum. Bana yardım et.": {
 "k": "Thor",
-"tr": "Bütün gücümle savaştım. Ama yetmiyor.",
-"en": "I fought with all my strength. But it isn't enough.",
-"v": "[gasping, ashamed]",
+"tr": "Tek başıma yetmiyorum. Bana yardım et.",
+"en": "I am not enough alone. Help me.",
+"v": "[gasping, broken but honest]",
 "d": "aci",
 "kayit": 0
 },
-"Thor|Bana yardım et. Asgard için... Midgard için... Bu evrenlerde yaşayan herkes için.": {
+"Thor|Bana babalarımızın gücünü ver. Kendi gücünü ver.": {
 "k": "Thor",
-"tr": "Bana yardım et. Asgard için... Midgard için... Bu evrenlerde yaşayan herkes için.",
-"en": "Help me. For Asgard... For Midgard... For everyone who lives in these universes.",
-"v": "[eyes closed, a prayer]",
+"tr": "Bana babalarımızın gücünü ver. Kendi gücünü ver.",
+"en": "Give me the strength of our fathers. Give me your own.",
+"v": "[eyes closed, a prayer; steadier]",
 "d": "duygulu",
 "kayit": 0
 },
-"Odin|THOR!": {
-"k": "Odin",
-"tr": "THOR!",
-"en": "Thor!",
-"v": "[thundering from the sky]",
-"d": "haykiris",
+"Thor|Kendim için değil. Geride kalanlar için istiyorum.": {
+"k": "Thor",
+"tr": "Kendim için değil. Geride kalanlar için istiyorum.",
+"en": "Not for myself. I ask it for those who remain.",
+"v": "[eyes closed, humble, steady]",
+"d": "duygulu",
 "kayit": 0
 },
-"Odin|AYAĞA KALK, OĞLUM!": {
-"k": "Odin",
-"tr": "AYAĞA KALK, OĞLUM!",
-"en": "Rise, my son!",
-"v": "[commanding, vast]",
-"d": "haykiris",
+"Thor|Düşmanlarımı yenmem için. Kalanları korumam için.": {
+"k": "Thor",
+"tr": "Düşmanlarımı yenmem için. Kalanları korumam için.",
+"en": "So I may defeat my enemies. So I may protect what remains.",
+"v": "[broken but resolute, looking up]",
+"d": "duygulu",
 "kayit": 0
 },
-"Odin|SEN YALNIZCA BENİM OĞLUM DEĞİLSİN. ASGARD'IN VARİSİSİN! BU GÜCÜN AĞIRLIĞINI TAŞIYABİLECEK TEK SAVAŞÇISIN!": {
+"Odin|Thor. Oğlum.": {
 "k": "Odin",
-"tr": "SEN YALNIZCA BENİM OĞLUM DEĞİLSİN. ASGARD'IN VARİSİSİN! BU GÜCÜN AĞIRLIĞINI TAŞIYABİLECEK TEK SAVAŞÇISIN!",
-"en": "You are not only my son. You are the heir of Asgard! You are the one warrior who can bear the weight of this power!",
-"v": "[booming, proud, building]",
-"d": "haykiris",
+"tr": "Thor. Oğlum.",
+"en": "Thor. My son.",
+"v": "[very deep, slow, echoing; a god's voice filling the hall; heavy with love]",
+"d": "duygulu",
 "kayit": 0
 },
-"Odin|BUGÜN SANA BABANIN MİRASINI BAHŞEDİYORUM!": {
+"Odin|Odin Force'u hiç bu kadar hak etmemiştin.": {
 "k": "Odin",
-"tr": "BUGÜN SANA BABANIN MİRASINI BAHŞEDİYORUM!",
-"en": "Today I grant you your father's legacy!",
-"v": "[roaring, bestowing]",
-"d": "haykiris",
+"tr": "Odin Force'u hiç bu kadar hak etmemiştin.",
+"en": "Never have you been more worthy of the Odin Force.",
+"v": "[very deep, slow, echoing; proud, tender]",
+"d": "duygulu",
 "kayit": 0
 },
-"Odin|ODIN FORCE SENİNLE OLSUN!": {
+"Odin|Babalarımızın gücü ve benim gücüm artık senin.": {
 "k": "Odin",
-"tr": "ODIN FORCE SENİNLE OLSUN!",
-"en": "May the Odin Force be with you!",
-"v": "[roaring, the final blessing]",
+"tr": "Babalarımızın gücü ve benim gücüm artık senin.",
+"en": "The power of our fathers, and my own, is yours now.",
+"v": "[very deep, vast, bestowing; slow and echoing]",
+"d": "duygulu",
+"kayit": 0
+},
+"Odin|Kalk. Odin Force ile düşmanlarını yok et.": {
+"k": "Odin",
+"tr": "Kalk. Odin Force ile düşmanlarını yok et.",
+"en": "Rise. And with the Odin Force, destroy your enemies.",
+"v": "[commanding, deep, rising to a roar that shakes the hall]",
 "d": "haykiris",
 "kayit": 0
 },

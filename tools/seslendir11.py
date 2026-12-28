@@ -151,7 +151,10 @@ def duzle(y):  # yavaş düzey toplayıcı (350 ms): satır içinde kısılan s�
     e = np.sqrt(uniform_filter1d(y ** 2, int(.35 * SR)) + 1e-12); r = etkin(y); return y * np.clip((r / np.maximum(e, r * .18)) ** .3, 10 ** (-3 / 20), 10 ** (4 / 20))
 def r_oda(y, r): return salon(y, .32, .045, 4500)  # herkes: küçücük doğal oda; stüdyo kuruluğu kırılır, söz bulanmaz
 def r_odin(y, r):  # gökyüzünü dolduran ses: hafif alt oktav katmanı + dağ yankıları + uzun salon (eski seslendir.py tin() ile aynı tarif, biraz daha ölçülü)
-    al = kaydir(y, -12); b = topla(np.concatenate([y, np.zeros(int(1.2 * SR))]) * .9, sos(al, 'low', 420) * .40)
+    try: y = np.asarray(call(parselmouth.Sound(y.astype(np.float64), SR), 'Change gender', 60, 400, .91, 0, 1, 1).values[0], dtype=y.dtype)  # daha iri gövde: biçimlendiriciler %9 aşağı
+    except Exception: pass
+    y = kaydir(y, -2.2)  # daha kalın: perde 2,2 yarım ses aşağı
+    al = kaydir(y, -12); b = topla(np.concatenate([y, np.zeros(int(1.2 * SR))]) * .9, sos(al, 'low', 420) * .55); b = np.tanh(b * 1.5) / np.tanh(1.5)  # daha gür: alt oktav katmanı güçlü + hafif doyum
     z = topla(b, gecik(sos(b, 'low', 2400), 290, .21), gecik(sos(b, 'low', 1700), 550, .13), gecik(sos(b, 'low', 1100), 930, .08)); return salon(z, 3.6, .36, 2800, 7)
 def r_cadi(y, r): return salon(topla(y, gecik(kaydir(y, .35, 100, 600), 23, .22), gecik(kaydir(y, -.4, 100, 600), 41, .16)), 1.8, .17, 4600, 5)  # ürkütücü hafif çiftleme + salon
 def r_sentinel(y, r):  # makine: perde neredeyse düz, halka kipleme (taşıyıcı 52 Hz), metal tarak, dar bant; söz anlaşılır kalır

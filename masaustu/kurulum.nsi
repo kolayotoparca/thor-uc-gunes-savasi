@@ -1,7 +1,7 @@
 ; Kurulum dosyası. npm run exe: KAYNAK electron-builder'ın win-unpacked klasörü, CIKTI exe, SURUM x.y.z
 Unicode true
 !ifndef SURUM
-  !define SURUM "2.0.2"
+  !define SURUM "2.0.3"
 !endif
 !include "MUI2.nsh"
 !include "x64.nsh"
