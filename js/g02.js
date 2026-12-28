@@ -100,7 +100,7 @@ export function* g02(G, s) {
       h.duygu = 'saskin'; h.tutK = 'yer'; for (const [i, x] of hep.entries()) x.look = V(g.x + (i - 1) * 46, 9, g.z + 60); yield 1.4;
       s.shot({ p: (k, t) => V(g.x + S(.5 + t * .16) * 2.6, 1.64, g.z + C(.5 + t * .16) * 2.6), l: V(g.x, 1.64, g.z), fov: [32, 30], d: 5, ap: .7, hand: .7 }); h.bak = V(g.x - 50, 14, g.z + 40); yield 1.5; h.bak = V(g.x + 60, 20, g.z + 50); h.duygu = 'huzun'; yield 1.6; h.bak = V(g.x, 4, g.z + 80); yield .8;
       let gn = 0; const TP = V(BP.x + 2.3, 0, BP.z + 2.55), LP = V(BP.x + 2.8, 0, BP.z - 2.3), HP = V(BP.x + 4.7, 0, BP.z - .2), yz = x => yonu(x, BP);
-      const K = s.sahne({ kisi: kisi(), genis: () => gn ? { p: [V(BP.x - 2.6, 2.4, BP.z - 5.8), V(BP.x - 2.1, 2.2, BP.z - 4.8)], l: [V(u.x, 3, u.z), V(u.x, 3.6, u.z + 5)], fov: [40, 35], ap: 0 } : null,
+      const K = s.sahne({ kisi: kisi(), genis: () => gn ? { p: [V(BP.x - 3.0, 2.6, BP.z - 8.2), V(BP.x - 2.5, 2.45, BP.z - 7.2)], l: [V(u.x, 1.6, u.z), V(u.x, 2.0, u.z + 5)], fov: [42, 38], ap: 0 } : null,   /* ekip dizden yukarı kadrajda (eskiden alt kenarda belden kesiliyordu) */
         on: {
           // Thor yıkık bir binanın önünde durur
           'acilis#5': function* () {

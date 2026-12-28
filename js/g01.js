@@ -85,7 +85,7 @@ function* asgard(G, s) {
   h.duygu = 'sevinc'; ty.duy('gulus', .5); hd.duy('gulus', .7); s.shot({ p: [V(1.05, 1.44, 5.95), V(.95, 1.43, 5.8)], l: V(0, 1.36, 4.6), fov: [35, 32], d: 3, ease: 'lin', ap: .5, hand: .5 }); yield 1.7;
   // ---- 4) Loki terasa girer, masaya yaklaşır
   const K = s.sahne({ tut: false, kisi: { Heimdall: HD, Tyr: TY, Loki: lk, Thor: Th },
-    genis: K => K.an === 'loki_gelir' ? { p: [V(1.7, 1.55, 9.4), V(1.4, 1.5, 8.8)], l: [V(-1.2, 1.2, 0), V(-1.5, 1.3, 1.5)], fov: [44, 40], ap: .2 }
+    genis: K => K.an === 'loki_gelir' ? { p: [V(1.0, 1.55, 7.35), V(.95, 1.52, 7.1)], l: [V(-1.3, 1.3, 2.0), V(-1.5, 1.3, 3.0)], fov: [42, 39], ap: .06 }   /* Thor önde, Loki ardından girer: ön plan bulanık sırtlarla dolmaz */
       : gn > 1 ? { p: [V(-5.2, 1.05, -2.2), V(-4.6, 1.15, -1.4)], l: [V(-.4, 1.9, 5.2), V(-.4, 2.6, 5.4)], fov: [52, 47], ap: 0 } : { p: [V(5.4, 1.5, 1.2), V(4.9, 1.45, 1.7)], l: [V(-.4, 1.5, 5.6), V(-.2, 1.5, 5.8)], fov: [46, 43], ap: .1 },
     on: {
       'loki_gelir': () => { lokiVar = true; lk.vis = true; lk.at(-1.5, -7.5, 0, PO.dur); lk.duy('alay', .8); lkH = V(-2.0, 0, 1.0); lkY = .5; },

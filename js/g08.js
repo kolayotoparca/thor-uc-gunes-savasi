@@ -289,7 +289,7 @@ export function* g08(G, s) {
       if (hd) { hd.v = 0; hd.at(sy[2].x, sy[2].z, bakY(sy[2]), PO.dur, 0); hd.look = orta; } if (ty) { ty.v = 0; ty.at(sy[3].x, sy[3].z, bakY(sy[3]), PO.dur2); ty.look = null; }
       L.dur(V(sy[1].x, 0, sy[1].z), bakY(sy[1])); L.a.look = null;
       // salona giriş (sözsüz): kapıdan içeri, sönük haritaya doğru
-      s.shot({ p: [V(sg.x + dg.x * 9, 5.5, sg.z + dg.z * 9), V(sg.x - dg.x * 2, 2.3, sg.z - dg.z * 2)], l: [V(hm.x, 6, hm.z), V(hm.x, 2.4, hm.z)], fov: [54, 46], d: 4.5, ap: 0 }); G.fade(0, 1);
+      s.shot({ p: [V(sg.x - dg.x * 1.2, 3.3, sg.z - dg.z * 1.2), V(sg.x - dg.x * 5, 2.3, sg.z - dg.z * 5)], l: [V(hm.x, 5, hm.z), V(hm.x, 2.4, hm.z)], fov: [54, 46], d: 4.5, ap: 0 }); G.fade(0, 1);
       yield 3.6;
       const lp2 = V(sy[1].x - sy[0].x, 0, sy[1].z - sy[0].z).normalize().multiplyScalar(2.1).add(V(sy[0].x, 0, sy[0].z));   // Loki'nin ağabeyinin yanına geldiği yer
       const K2 = s.sahne({ kisi, nesne: { gorev_sonu_harita: { p: [V(sy[2].x + dg.x * 3.5, 2.2, sy[2].z + dg.z * 3.5), V(sy[2].x + dg.x * 2.4, 2.6, sy[2].z + dg.z * 2.4)], l: kr, fov: [44, 38], ap: .2 } },

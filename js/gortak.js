@@ -134,7 +134,7 @@ export function yoldas(G, k, x, z, o = {}) {
       if (e) { a.v = 0; don(Math.atan2(e.pos.x - a.pos.x, e.pos.z - a.pos.z), dt); a.look = e.aim(V()); } else pes(dt);
       G.world.collide(a.pos, .45);
     } };
-  G.yol.push(L); if (k === 'loki' && !a.sahte) try { seidr(G); } catch (e) { console.error('seidr', e); }   // büyü ağları görev başında kurulur (gölgelendiriciler ilk büyüde derlenmesin)
+  G.yol.push(L); if (k === 'loki' && !a.sahte) try { seidr(G).kumas(a); } catch (e) { console.error('seidr', e); }   // büyü ağları görev başında kurulur (gölgelendiriciler ilk büyüde derlenmesin)
   if (k === 'loki') try { lokiSavasKur(G, L); } catch (e) { console.error('lokiSavas', e); }   // dövüşte özerk davranış (lokiSavas.js): L.savas = false kapatır
   return L;
 }

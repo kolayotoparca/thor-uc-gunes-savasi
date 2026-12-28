@@ -218,7 +218,7 @@ export function* g07(G, s) {
       yield* s.oyna('g07', 'komuta_merkezi', K); kapat();
       yield* s.oyna('g07', 'heimdall_alarm', K); s.bit(K); G.haunt = null;
       // dönüş: Thor çekici kaldırır, Bifröst ikisini birden alır
-      h.cc = 'call'; if (!s.sk) { G.audio.play('thunder', null, .7); fx.bolt(V(h.pos.x, 30, h.pos.z), V(h.pos.x, 2.4, h.pos.z), { w: .12, k: 8, seg: 40, jag: .1, life: .3, br: 3 }); }
+      h.cc = 'call'; h.go('cine'); /* klip baştan oynar: toplanır, çekici göğe kaldırır (eskiden süre dolmuş olduğundan hiç kalkmıyordu) */ if (!s.sk) { G.audio.play('thunder', null, .7); fx.bolt(V(h.pos.x, 30, h.pos.z), V(h.pos.x, 2.4, h.pos.z), { w: .12, k: 8, seg: 40, jag: .1, life: .3, br: 3 }); }
       s.shot({ p: [at(3.6, 1.1, -3.2), at(3.0, 1.2, -2.6)], l: at(-1.2, 2.2, 0), fov: [42, 46], d: 2 }); yield 1.1;
       yield* bifrost(G, s, undefined, { kim: [L.a], p: h.pos.clone(), yaw: h.yaw, tunel: false, inis: false, bekle: 1 });
       s.cut(false, 0); G.fd = 1; G.fade(1, 9); G.ui.hud(false);

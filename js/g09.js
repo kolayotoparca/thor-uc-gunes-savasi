@@ -56,7 +56,7 @@ export function* g09(G, s) {
       hall = kap(G); hall.tick = dt => { k += cl(kT - k, -dt * kH, dt * kH); E.ayin?.(k); if (lokiBak) O.loki.look = V(h.pos.x, 1.7, h.pos.z); if (k < .02) return;
         if ((tz -= dt) < 0) { tz = .85; fx.ring(V(TS[1].x, .07, TS[1].z), 1.8 + R() * .6, KOR, .9); }                                   // Tyr'ın savaş mühürleri
         if (R() < dt * 24) { const el = O.loki.rig?.world ? O.loki.rig.world(R() < .5 ? 'handR' : 'handL', V(0, -.05, .04)) : yuk(O.loki.pos, 1.5); fx.p(3, el.x + vr(.1), el.y, el.z + vr(.1), vr(.5), .8 + R(), vr(.5), .7, .05, .01, .3, -.3, MAGE); }   // Loki'nin büyüsü
-        if (R() < dt * 18) { const g = O.heimdall.rig?.world ? O.heimdall.rig.world('head', V(0, .075, .1)) : yuk(O.heimdall.pos, 1.7); fx.glow(g, .15, ALT, .16, 1.2); } };   // Heimdall'ın görüşü
+        if (R() < dt * 5) { const g = O.heimdall.rig?.world ? O.heimdall.rig.world('head', V(0, .075, .1)) : yuk(O.heimdall.pos, 1.7); fx.glow(g, .08, ALT, .16, 1.2); } };   // Heimdall'ın görüşü
       const yuz = (q, d = 1.5, y = .55, yk = -.03) => { const e = yuk(q.pos, 1.7), f = V(S(q.yaw), 0, C(q.yaw)); return { p: [ek(e, f.x * d + f.z * y, yk, f.z * d - f.x * y), ek(e, f.x * d * .84 + f.z * y * .8, yk + .02, f.z * d * .84 - f.x * y * .8)], l: ek(e, 0, -.04) }; };
       s.cut(true); s.music('m_ayin'); karart(G, .42);
       h.pos.copy(GR); h.yaw = yon(GR, c); h.gr = true; h.cc = 'look'; h.bak = pc.clone();

@@ -93,7 +93,7 @@ function* acilis(G, s, St, L) {
   { const bas = V(a.pos.x, 1.62, a.pos.z);
     s.shot({ p: [V(bas.x + 1.5, 1.5, bas.z + 3.0), V(bas.x + .5, 1.6, bas.z + 2.7)], l: bas, fov: [36, 33], d: 4.6, ease: 'lin', ap: .5 });
     a.look = V(v0.x - 34, 9, v0.z + 30); h.bak = V(v0.x + 30, 14, v0.z + 46); yield 1.5; a.look = V(v0.x + 36, 16, v0.z + 44); yield 1.5; a.set(PO.bak, 1); a.look = V(v0.x + 4, 40, v0.z + 60); yield 1.4; a.set(PO.dur, .8); h.bak = null; }
-  { const K = s.sahne({ kisi: { Loki: a }, genis: { p: [V(v0.x - 3.4, 1.45, v0.z - 5.6), V(v0.x - 2.8, 1.7, v0.z - 4.6)], l: V(v0.x + 1, 2.6, v0.z + 22), fov: [48, 44] } }); yield* s.oyna('g05', 'acilis', K); s.bit(K); }
+  { const K = s.sahne({ kisi: { Loki: a }, genis: { p: [V(v0.x - 4.2, 2.0, v0.z - 8.0), V(v0.x - 3.6, 2.0, v0.z - 7.0)], l: V(v0.x + 1, 2.0, v0.z + 22), fov: [48, 44] } });   /* ikisi boydan kadrajda (Loki alt köşede kesiliyordu) */ yield* s.oyna('g05', 'acilis', K); s.bit(K); }
   // kuzeye, mühürlü kapıya yürürler
   s.shot({ p: [V(v0.x + 4.2, 1.1, v0.z - 3), V(v0.x + 3.2, 1.5, v0.z - 1)], l: V(v0.x, 1.5, v0.z + 9), fov: [44, 40], d: 3.2 });
   yield* yuruIkisi(G, L, V(v0.x - .6, 0, v0.z + 6), V(v0.x + 1.6, 0, v0.z + 8.5)); G.fade(1, 2.4); yield .5;
@@ -245,9 +245,10 @@ export function* g05(G, s) {
         s.as(7); }
       // bağ düğümleri: merkezi tutan dört kaburganın dibi
       { const DG = [0, 1, 2, 3].map(k => { const an = PI / 4 + k * PI / 2; return hedefKoy(G, V(mz.x + C(an) * 13.2, 0, mz.z + S(an) * 13.2), { hp: 250, rad: 1.9, y: 1.5, ad: 'Bağ Düğümü', c: PEM, isik: 70, isilti: 2.2, kivilcim: 1 }); }); D.push(...DG);
-        const yrd = lokiYardim(G, L, 9), tk = takilma(G), GP = V(); let son = -1, t = 0, bk = 3; G.maxTok = 2; s.music('m_savas'); if (!s.sk) { G.ui.toast('Büyü merkezi savunmasız', 2.8); s.ipucu('Merkezi tutan dört bağ düğümünü kır', 8); }
+        const yrd = lokiYardim(G, L, 9), tk = takilma(G), GP = V(); let son = -1, t = 0, bk = 3, kz = 0, kc = -1; G.maxTok = 2; s.music('m_savas'); if (!s.sk) { G.ui.toast('Büyü merkezi savunmasız', 2.8); s.ipucu('Merkezi tutan dört bağ düğümünü kır', 8); }
         const im = () => { const d = DG.filter(x => x.hp > 0).sort((p, q) => uz(p.pos, h.pos) - uz(q.pos, h.pos))[0]; return d && !canli(G).length && uz(d.pos, h.pos) > 7 ? rota(St, h.pos, GP.set(d.pos.x, 0, d.pos.z)) : null; };
         yield* bekle(G, s, dt => { t += dt; adlar(G); yrd(dt); tk(dt); if (!im()) G.goal = null; let n = 0;
+          /* takılma olmasın: düşman yokken 75 sn hiçbir düğüm hasar almadıysa Loki en yakın düğümü çözer (sonrakiler 25 sn arayla) */ { const c = DG.reduce((q, d) => q + Math.max(0, d.hp), 0); if (c !== kc || canli(G).length) { kc = c; if (kz < 50) kz = 0; } else if ((kz += dt) > 75) { kz = 50; const d = DG.filter(x => x.hp > 0).sort((p, q) => uz(p.pos, L.a.pos) - uz(q.pos, L.a.pos))[0]; if (d) { try { L.buyu(V(d.pos.x, d.pos.y, d.pos.z), 'ac'); } catch (er) { console.error(er); } d.hp = 0; if (!s.sk) G.ui.toast('Loki bağ düğümünü çözdü', 2.4); } } }
           for (const d of DG) if (d.hp <= 0) { n++; if (!d.bt) { d.bt = 1; const p = d.pos.clone(); d.sil(); fx.shock(p, .8); fx.bolt(p, V(mz.x, 13.5, mz.z), { w: .12, k: 8, c: PEM, seg: 40, jag: .1, br: 2, life: .5 }); G.drop(p.clone().setY(2.5), 2); } }
           if (n !== son) { son = n; H.say(`Bağ düğümü: ${n} / 4`); if (n && n < 4) { const an = PI / 4 + ((n + 1) % 4) * PI / 2 + .6, x = mz.x + C(an) * 17, z = mz.z + S(an) * 17; dus(G, 'muhafiz', x, z, { gor: n % 2 ? 'kilic' : 'kargi' }); dus(G, 'muhafiz', mz.x - C(an) * 17, mz.z - S(an) * 17, { del: .6 }); if (n === 2) dus(G, 'cadi_b', mz.x + C(an + 1.2) * 19, mz.z + S(an + 1.2) * 19, { del: 1 }); } }
           if (!n && (bk -= dt) < 0 && !canli(G).length) { bk = 1e9; dus(G, 'muhafiz', mz.x + 15, mz.z - 9, { gor: 'kargi' }); dus(G, 'muhafiz', mz.x - 15, mz.z - 9, { gor: 'kilic', del: .5 }); dus(G, 'cadi_b', mz.x + 4.5, mz.z - 20, { del: 1 }); }
@@ -342,11 +343,11 @@ export function* g05(G, s) {
       { const IZ = [.5, 2.7, 1.1], uc = V(hr.x + 30, hr.y + 34, hr.z + 52), gok = V(hr.x + 8, 10, hr.z + 20), ara = k => V().lerpVectors(hg, uc, k); let iz = 0, ck = 0;
         // izin kendisi: haritadan göğe uzanan ince, soluk yeşil hat (görev 6'nın açılışındaki izle aynı renk)
         const tk = G.cdE?.ekle({ d: 1e9, kal: 1, f: (q, dt) => { if (G.gorev !== 'g05' || !G.cine) return true; if (s.sk || !iz) return; if (R() < dt * 9 * iz) fx.bolt(V(hg.x + vr(.15), hg.y + vr(.1), hg.z + vr(.15)), V(uc.x + vr(1.5), uc.y + vr(1.5), uc.z + vr(1.5)), { w: .012 + .012 * iz, k: 1.6 + 1.6 * iz, c: IZ, seg: 46, jag: .012, life: .5 }); if (R() < dt * 14) { const p = ara(R() * .5); fx.p(3, p.x + vr(.2), p.y + vr(.2), p.z + vr(.2), 0, .2, 0, 1, .05, .012, .2, 0, IZ); } if (iz > 1 && R() < dt * 5) fx.glow(ara(.92 + R() * .08), 3 + R() * 3, IZ, .5, .5); } });
-        const CEK = [{ p: [V(hr.x - 3.0, 1.75, hr.z - 3.4), V(hr.x - 2.5, 1.85, hr.z - 3.0)], l: ara(.1), fov: [42, 38], ap: 0 }, { p: [V(hr.x - 5.2, 1.0, hr.z - 7.6), V(hr.x - 4.6, 1.1, hr.z - 6.8)], l: ara(.45), fov: [54, 50], ap: 0 }];
+        const CEK = [{ p: [V(hr.x - 3.0, 1.75, hr.z - 3.4), V(hr.x - 2.5, 1.85, hr.z - 3.0)], l: ara(.1), fov: [42, 38], ap: 0 }, { p: [V(hr.x - 2.6, 2.2, hr.z - 3.0), V(hr.x - 2.0, 2.6, hr.z - 2.2)], l: ara(.5), fov: [56, 52], ap: 0 }];   // yalnız iz ve gök: Thor'un miğferi alt köşeden kadraja girmesin
         const K2 = s.sahne({ kisi: { Loki: a2 }, nesne: { iz: () => CEK[ck] },
           on: { 'iz#0': () => { iz = 1; ck = 0; a2.look = ara(.08); h.bak = ara(.08); if (!s.sk) G.audio.play('tick', hg, .8); }, 'iz#1': () => { h.bak = gok; },
             'iz#2': () => { iz = 2; ck = 1; a2.look = ara(.4); h.bak = ara(.4); if (!s.sk) { G.audio.play('rise', hg, .6); fx.burst(hg, 2.2, IZ, .6, .7); } }, 'iz#4': () => { a2.look = V(h.pos.x, 1.7, h.pos.z); }, 'iz#5': () => { h.bak = gok; } } });
-        K2.ses = { Heimdall: () => gok.clone() }; yield* s.oyna('g05', 'iz', K2); s.bit(K2); iz = 1; uzak(G);
+        K2.ses = { Heimdall: () => gok.clone() }; K2.cesit = 1; yield* s.oyna('g05', 'iz', K2); s.bit(K2); iz = 1; uzak(G);
         // harita döner, kamera geri çekilir; görev tamamlanır
         a2.look = hg; h.bak = hg; s.shot({ p: [V(hr.x + 1.2, 2.2, hr.z - 9), V(hr.x + 3.4, 5.5, hr.z - 15)], l: [hg, V(hr.x, 3, hr.z)], fov: [42, 50], d: 6, ease: 'lin', ap: 0 }); yield 1.6;
         yield* gTamam(G, s, 'g05'); if (tk) tk.d = 0; St.harita.goster(false);

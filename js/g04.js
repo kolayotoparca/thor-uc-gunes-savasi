@@ -137,7 +137,7 @@ export function* g04(G, s) {
         for (let i = 0; i < 12; i++) { const g = i / 12 * 6.28 + vr(.2), l = 6 + R() * 7; fx.bolt(V(q.x, .12, q.z), V(q.x + S(g) * l, .1, q.z + C(g) * l), { w: .06, k: 9, seg: 40, jag: .18, life: .5, re: .05, br: 3 }); } G.audio.play('boomBig', null, 1.2); G.audio.play('thunder'); G.cam.shake(1); G.slow(.3, .5); }
       s.shot({ p: [V(q.x - 3.4, .7, q.z + 6.4), V(q.x - 2.6, 1.1, q.z + 5.2)], l: [V(q.x, .9, q.z), V(q.x, 1.5, q.z)], fov: [46, 40], d: 3.4, ease: 'out' }); fx.light(V(q.x - 2.2, 2.6, q.z + 3.4), LC, 240, 3.4, 26);
       yield 1.5; h.cbd = undefined; s.pose('look'); h.bak = V(ORT.x, 14, ORT.z); yield 1.2;
-      const K = s.sahne({ on: { 'acilis#2': () => { h.bak = V(KP[0].x, 5, KP[0].z); } } }); K.ses = { Heimdall: () => V(q.x - 2, 7, q.z + 14) };
+      const K = s.sahne({ on: { 'acilis#2': () => { h.bak = V(KP[0].x, 5, KP[0].z); } } }); K.ses = { Heimdall: () => V(q.x - 2, 7, q.z + 14) }; K.cesit = 1;
       yield* s.oyna('g04', 'acilis', K); s.bit(K); DV.sahne = 0; St.yarik(1); h.cbd = undefined; s.cut(false, .9);
     }
     if (a < 1) { yield* acilis(); s.as(1); }
@@ -283,13 +283,13 @@ export function* g04(G, s) {
     { const K = s.sahne({ genis: () => ({ p: [T(-1.64, .44, 1.32), T(-1.4, .36, 1.38)], l: V(TS.x, 1.72, TS.z), fov: [30, 26], ap: .12, hand: .5 }), on: {
         // "Uzaktan çok büyük bir enerji dalgası görülür.": Thor ufka döner
         'gorev_sonu#6': function* () { const y0 = h.yaw, e = Math.atan2(S(yd - y0), C(yd - y0)); if (!s.sk) G.audio.play('rumble', null, 1); h.duygu = 'korku'; h.tutK = 'el';
-          s.shot({ p: [T(-3.6, 1.05, 1.92), T(-2.9, .9, 1.84)], l: [T(60, 5, 7), T(60, 5, 10)], fov: [48, 41], d: 5, ease: 'lin', ap: 0 });
+          s.shot({ p: [T(-4.2, 1.15, 1.6), T(-3.5, 1.0, 1.55)], l: [T(60, 5, 4.4), T(60, 5, 6)], fov: [48, 41], d: 5, ease: 'lin', ap: 0 });   // omuz üstü ufuk: Thor dizden yukarı kadrajda (miğferi köşede kesiliyordu)
           yield run(3.9, t => { St.dalga(cl(t / 3.2, 0, 1)); const k = cl(t / 1.1, 0, 1); h.yaw = y0 + e * k * k * (3 - 2 * k); h.bak = T(80, 0, 14); G.cam.shake(.02 * cl(t / 3, 0, 1)); });
           St.dalga(1); h.yaw = yd; h.bak = T(80, 0, 14); },
         // "Thor son kez ufka bakar."
         'gorev_sonu#9': function* () { h.yaw = yd; h.bak = T(80, 0, 14); h.duygu = 'huzun'; s.shot({ p: [T(-6.6, -1.5, 2.5), T(-5.4, -1.2, 2.3)], l: [T(50, 0, 6.5), T(50, 0, 8.5)], fov: [46, 40], d: 3.4, ease: 'lin', ap: 0 }); yield 2.8;
           K.kisi.Thor.don(ys); h.bak = null; h.duygu = 'azim'; } } });
-      K.ses = { Heimdall: () => T(6, 3, 8), Tyr: () => T(6, 3, 8), Loki: () => T(6, -3, 8) };
+      K.ses = { Heimdall: () => T(6, 3, 8), Tyr: () => T(6, 3, 8), Loki: () => T(6, -3, 8) }; K.cesit = 1;   // bağlantı sözlerinde hep aynı yakın çekim yinelenmesin
       yield* s.oyna('g04', SL, K); s.bit(K); St.dalga(1); }
     // "Bifrost açılır."
     h.duygu = h.tutK = null; yield* bifrost(G, s, undefined, { tunel: false, inis: false, bekle: 1.3 });

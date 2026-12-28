@@ -6,7 +6,7 @@ const V = (x = 0, y = 0, z = 0) => new T.Vector3(x, y, z), rnd = (a = 1, b) => b
 const UP = V(0, 1, 0), _a = V(), _b = V(), _c = V(), _d = V(), _q = new T.Quaternion(), _m4 = new T.Matrix4(), _s = V();
 const SOFT = `uniform sampler2D tDepth;uniform vec2 uRes,uNF;uniform float uUseD;float sd(){if(uUseD<.5)return 1e5;float d=texture2D(tDepth,gl_FragCoord.xy/uRes).r;return uNF.x*uNF.y/(uNF.y-d*(uNF.y-uNF.x));}`;
 // CYAN: Thor'un mavi-beyaz yıldırımı, EMB: Sentinel ateşi, MAGE: Viktor'un yeşil büyüsü
-export const CYAN = [.50, 1.12, 2.55], EMB = [3.2, .78, .2], MAGE = [.42, 2.55, .74], DUST = [.20, .18, .16], LC = [.42, .68, 1], LM = [.22, 1, .40], ODN = [2.9, 1.52, .30], LO = [1, .60, .20];
+export const CYAN = [.50, 1.12, 2.55], EMB = [3.2, .78, .2], MAGE = [.42, 2.55, .74], DUST = [.27, .245, .215], LC = [.42, .68, 1], LM = [.22, 1, .40], ODN = [2.9, 1.52, .30], LO = [1, .60, .20];
 const BLU = [.50, 1.12, 2.55], LBL = [.42, .68, 1];
 const ADD = { transparent: true, depthWrite: false, side: T.DoubleSide, blending: T.CustomBlending, blendSrc: T.OneFactor, blendDst: T.OneFactor }, PRE = { ...ADD, blendDst: T.OneMinusSrcAlphaFactor };
 // kameraya dönük şerit: uA başlangıç, uB bitiş, uW yarıçap; vQ.x yarıçap biriminde, vL metre
@@ -25,7 +25,7 @@ export class FX {
         if(ty==1.||ty==5.){float w=ty==1.?1.:.35;p+=uWind*t*t*.5*w/(1.+t);p+=(vec3(vn(vec2(sd*90.,t*.6)),vn(vec2(sd*50.+9.,t*.6)),vn(vec2(sd*70.+3.,t*.6)))-.5)*t*1.3*w;}
         else if(ty==3.){p+=uWind*t*.8+(vec3(vn(vec2(sd*90.,t*1.6)),vn(vec2(sd*50.+9.,t*1.3)),vn(vec2(sd*70.+3.,t*1.6)))-.5)*2.2*min(t,2.);}
         else if(ty==0.||ty==4.){if(p.y<.04){float b=abs(p.y-.04);p.y=.04+b*.32;ve.y=abs(ve.y)*.4;}}
-        float s=mix(a2.x,a2.y,ty==1.||ty==5.?1.-pow(1.-k,2.4):k);if(ty==1.)p.y=max(p.y,s*.42);vQ=position.xy;vAg=k;vTy=ty;vSd=sd;vC=vec4(a3.rgb,1.);vSz=s;vec4 mv=viewMatrix*vec4(p,1.);
+        float s=mix(a2.x,a2.y,ty==1.||ty==5.?1.-pow(1.-k,2.4):k);if(ty==1.)p.y=max(p.y,s*.42);vQ=position.xy;vAg=k;vTy=ty;vSd=sd;vC=vec4(a3.rgb,1.);vSz=s;vec4 mv=viewMatrix*vec4(p,1.);if(ty==3.)s=max(s*1.7,-mv.z*.0011);
         if(ty==0.){vec3 vv=(viewMatrix*vec4(ve,0.)).xyz;float l=length(vv);vec2 d=l>.01?normalize(vv.xy+1e-4):vec2(0.,1.);float L=s+min(l*.022,1.6);float px=-mv.z*.0009;s=max(s,px);mv.xy+=d*position.y*L+vec2(-d.y,d.x)*position.x*s;}
         else{float a=ty==1.||ty==4.||ty==5.?sd*6.28+(sd-.5)*t*(ty==4.?9.:ty==5.?2.4:.7):0.;vec2 c=vec2(cos(a),sin(a));vec2 q=vec2(c.x*position.x-c.y*position.y,c.y*position.x+c.x*position.y);mv.xy+=q*s;vR=vec3(c.x,c.y,0.);vUp=vec3(-c.y,c.x,0.);}
         vP=p;vZ=-mv.z;gl_Position=projectionMatrix*mv;}`,
@@ -36,11 +36,11 @@ export class FX {
         else if(vTy==1.){float sf=clamp((z-vZ)/(vSz*.8+.05),0.,1.)*clamp((vZ-.5)*.55,0.,1.);if(sf<=0.)discard;vec4 t=puff(0.);float a=smoothstep(vAg*.75,vAg*.75+.5,t.b)*sf*smoothstep(0.,.06,vAg)*smoothstep(1.,.5,vAg)*.72;if(a<.004)discard;
           vec2 n2=t.xy*2.-1.;vec3 nv=vR*n2.x+vUp*n2.y;nv.z=sqrt(max(.05,1.-dot(nv.xy,nv.xy)));vec3 n=(vec4(nv,0.)*viewMatrix).xyz;vec3 V=normalize(vP-uCam);float th=1.-t.a*.7;
           vec3 li=uAmb*(1.1+.5*n.y)+uSunC*(max(dot(n,uSunD)*.5+.5,0.)*.5+.6*pow(max(dot(V,uSunD),0.),5.)*th);for(int i=0;i<6;i++){vec3 q=uVL[i].xyz-vP;float d2=dot(q,q);vec3 lc=uVLC[i]*4./(d2+2.+uVL[i].w);li+=lc*(max(dot(n,q)*inversesqrt(d2+.01)*.6+.5,0.)*.6+.3*th);}
-          li/=1.+max(li.r,max(li.g,li.b))*.42;gl_FragColor=vec4(c*li*a,a);}
+          li/=1.+max(li.r,max(li.g,li.b))*.30;gl_FragColor=vec4(c*li*a,a);}
         else if(vTy==2.){float sf=clamp((z-vZ+vSz*.4)/(vSz*.8),0.,1.);float a=(exp(-r*r*9.)*.8+exp(-r*3.4)*.35)*smoothstep(1.,.6,r)*fo*fo;gl_FragColor=vec4(c*a*sf,0.);}
-        else if(vTy==3.){float a=smoothstep(1.,.1,r);gl_FragColor=vec4(c*a*(.55+.45*sin(vSd*99.+vAg*50.))*fo,0.);}
-        else if(vTy==5.){float sf=clamp((z-vZ)/(vSz*.6+.05),0.,1.)*clamp((vZ-.7)*.42,0.,1.);if(sf<=0.)discard;vec4 t=puff(0.),t2=puff(.37);float d=t.b*.7+t2.b*.45;float e=smoothstep(vAg*.95,vAg*.95+.55,d)*sf;if(e<.004)discard;float mx=max(c.r,max(c.g,c.b));float heat=e*fo;vec3 em=mix(c,mix(c,vec3(mx),.42)*1.15,smoothstep(.45,.95,heat))*heat*heat*1.9+c*.32*e*fo;float sm=e*smoothstep(.15,.7,vAg)*fo*.45;gl_FragColor=vec4(em+(uAmb*.30+uSunC*.09)*sm,min(1.,sm+heat*.62));}
-        else{float a=step(r+.35*vn(vQ*2.+vSd*50.),.85)*step(1.3,vZ);if(a<.5)discard;vec2 fq=vQ*1.7+vSd*31.;vec3 fn=normalize(vec3(h22(floor(fq)+vSd*9.)*2.-1.+vQ*.7,1.1));fn=(vec4(vR*fn.x+vUp*fn.y+vec3(0.,0.,fn.z),0.)*viewMatrix).xyz;vec3 li=uAmb*(.8+.5*fn.y)+uSunC*(.06+.6*max(dot(fn,uSunD),0.));for(int i=0;i<6;i++){vec3 q=uVL[i].xyz-vP;li+=uVLC[i]*2./(dot(q,q)+2.);}gl_FragColor=vec4(vC.rgb*li,1.)*smoothstep(1.,.85,vAg);}}` });
+        else if(vTy==3.){float a=exp(-r*r*9.)*1.3+exp(-r*3.)*.2*smoothstep(1.,.55,r);gl_FragColor=vec4(c*a*(.55+.45*sin(vSd*99.+vAg*50.))*fo,0.);}
+        else if(vTy==5.){float sf=clamp((z-vZ)/(vSz*.6+.05),0.,1.)*clamp((vZ-.7)*.42,0.,1.);if(sf<=0.)discard;vec4 t=puff(0.),t2=puff(.37);float d=t.b*.7+t2.b*.45;float e=smoothstep(vAg*.95,vAg*.95+.55,d)*sf*smoothstep(1.,.6,r);if(e<.004)discard;float mx=max(c.r,max(c.g,c.b));float heat=e*fo*(.40+.60*smoothstep(.22,.92,d)*(1.-.5*r*r));vec3 em=mix(c,mix(c,vec3(mx),.42)*1.15,smoothstep(.45,.95,heat))*heat*heat*1.9+c*.32*e*fo;float sm=e*smoothstep(.15,.7,vAg)*fo*.45;gl_FragColor=vec4(em+(uAmb*.30+uSunC*.09)*sm,min(1.,sm+heat*.62));}
+        else{float a=smoothstep(.9,.8,r+.35*vn(vQ*2.+vSd*50.))*step(1.3,vZ);if(a<.02)discard;vec2 fq=vQ*1.7+vSd*31.;vec3 fn=normalize(vec3(h22(floor(fq)+vSd*9.)*2.-1.+vQ*.7,1.1));fn=(vec4(vR*fn.x+vUp*fn.y+vec3(0.,0.,fn.z),0.)*viewMatrix).xyz;vec3 li=uAmb*(.8+.5*fn.y)+uSunC*(.06+.6*max(dot(fn,uSunD),0.));for(int i=0;i<6;i++){vec3 q=uVL[i].xyz-vP;li+=uVLC[i]*2./(dot(q,q)+2.);}gl_FragColor=vec4(vC.rgb*li,1.)*(a*smoothstep(1.,.85,vAg));}}` });
     const pm = this.pmesh = new T.Mesh(q, this.pm); pm.frustumCulled = false; pm.renderOrder = 5; this.s.add(pm);
     // ---- yıldırım şeritleri: beyaz çekirdek + renkli hâle; noktalar havuzdan gelir, çöp üretmez
     this.bolts = []; this.arcs = []; this.pool = {}; this.ox = new Float32Array(130); this.oy = new Float32Array(130); this.LV = 15000; const lg = this.lg = new T.BufferGeometry(); this.ld = new Float32Array(this.LV * 11); this.lb = new T.InterleavedBuffer(this.ld, 11).setUsage(T.DynamicDrawUsage); lg.setAttribute('position', new T.InterleavedBufferAttribute(this.lb, 3, 0)); lg.setAttribute('aT', new T.InterleavedBufferAttribute(this.lb, 3, 3)); lg.setAttribute('aS', new T.InterleavedBufferAttribute(this.lb, 2, 6)); lg.setAttribute('aC', new T.InterleavedBufferAttribute(this.lb, 3, 8));

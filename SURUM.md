@@ -17,6 +17,11 @@ Dosyada ücretli yayıncı imzası yok. Windows uyarı verirse "Ek bilgi", sonra
 - Vuruş animasyonları yenilendi: zincirin bütün vuruşları, ağır vuruşlar, dönerek vuruş, iki elli kavrama; basan ayak kaymaz.
 - Bitiricilerde uçan birlik için havadan yere çakma; daha güçlü darbe, yıldırım ve dağılma efektleri.
 - Görev 9'a Kale Gargoyli eklendi; bölüm zorlaştırıldı (Gölge Suikastçı artık vurur, Köprü Bekçisi takviye çağırır).
+- Ara sahnelerde çekici çağırma ve zafer hareketleri yeniden canlandırıldı; isabet anında küçük kamera itmesi.
+- Muhafız, cadı ve Kale Şövalyesi bitiricilerinde yeni pozlar ve düşman tepkileri.
+- Loki boss dövüşlerinde de savaşır; paltosu ve pelerini büyüye tepki verir.
+- Kötü sonda Viktor'un son vuruşu yeniden çekildi.
+- Parlama, oyun kamerası, pelerin ve parçacık efektleri ayarlandı; görev 1, 2, 4, 5, 8, 9 ve 10'da kadraj düzeltmeleri.
 - Genel cila: fabrikada yüzey ayrıntısı ve ışık, iyi sonda daha çok ve daha parlak gökyüzü penceresi, taht salonunda dolgu ışığı, karanlık haritalarda daha açık pozlama, karakterlerde kenar ışığı, daha az kenar tırtığı ve titreme, görev yazılarında gölge.
 
 **2.0.1 düzeltmeleri**

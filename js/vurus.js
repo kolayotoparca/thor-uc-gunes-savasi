@@ -80,20 +80,37 @@ export const VUR = {
     [.47, { h: [0, -.38, .10, .55, .05, 0], R: [-.13, .26, .56], W: [-.04, .44, .90] }],
     [.68, { h: [0, -.30, .10, .45, .05, 0], n: [-.50, 0, 0], R: [-.13, .28, .56], W: [-.04, .50, .86] }],
     [1.05, { ...BASE }]], { d: -.26 }),
+  // göğü çağır (oyunda güç, ara sahnede çekici göğe kaldırma): sağa kurulur, bacaklardan yükselir, silah aşağıdan öne ve göğe çıkar, sol yumruk geri çekilir, duruş açılır
+  call: al('call', [[0, {}],
+    [.22, { h: [-.03, -.24, -.05, .22, -.55, 0], s: [.16, -.22, 0], c: [.14, -.30, 0], n: [.05, .75, 0], R: [-.40, -.32, .02], W: [-.30, -.80, -.52], L: [.30, -.02, .36], k: .6, FR: [-.24, .09, -.26, 0, -.9], FL: [.17, .09, .20, 0, .05] }],
+    [.34, { h: [0, -.10, .02, .04, -.25, 0], s: [.02, -.08, 0], c: [-.02, -.10, 0], n: [-.10, .3, 0], R: [-.30, .20, .34], W: [-.15, .45, .88], L: [.36, -.16, .14], FL: [.20, .14, .24, 0, .1] }],
+    [.44, { h: [.01, .06, .05, -.12, -.16, 0], s: [-.16, 0, 0], c: [-.16, .10, 0], n: [-.36, .05, 0], R: [-.19, .64, .10], W: [-.08, .97, .22], L: [.44, -.26, -.10], k: 1, FR: [-.23, .11, -.24, -.5, -.7], tR: .6, FL: [.22, .09, .26, 0, .15] }],
+    [.56, { h: [-.02, -.05, .03, -.08, -.18, -.02], s: [-.11, 0, .02], c: [-.12, .10, 0], n: [-.34, .05, 0], R: [-.19, .60, .07], W: [-.06, .99, .10], L: [.46, -.22, -.06], FR: [-.24, .09, -.24, -.1, -.75], tR: 0 }],
+    [1.05, { h: [-.02, -.06, .03, -.09, -.18, -.02], n: [-.38, .05, 0], L: [.47, -.20, -.04] }],
+    [1.22, { h: [0, -.14, .04, .10, -.1, 0], s: [.08, 0, 0], c: [.08, 0, 0], n: [-.12, 0, 0], R: [-.40, .04, .32], W: [-.5, .5, .7], L: [.42, -.14, .12], k: .55 }],
+    [1.45, { ...BASE }]], { kay: 0 }),
+  // zafer duruşu (ara sahne): önce çöküp toplanır, silahı göğe diker, yerleşir ve öyle kalır (nefes alır)
+  win: clip(3, [[0, {}],
+    [.24, { h: [-.02, -.16, -.03, .12, -.45, 0], s: [.10, -.14, 0], c: [.08, -.20, 0], n: [.05, .5, 0], R: [-.38, -.22, .10], W: [-.30, -.35, .88], L: [.32, -.10, .30], FR: [-.22, .09, -.22, 0, -.85], FL: [.15, .09, .20, 0, 0] }],
+    [.50, { h: [.01, .06, .05, -.12, -.18, 0], s: [-.15, 0, 0], c: [-.16, .10, 0], n: [-.40, .05, 0], R: [-.23, .63, .10], W: [-.16, .96, .22], L: [.42, -.30, -.06], k: 1, FR: [-.22, .11, -.22, -.45, -.7], tR: .5, FL: [.20, .13, .23, 0, .1] }],
+    [.72, { h: [-.02, -.05, .03, -.08, -.20, -.02], s: [-.10, 0, .02], c: [-.14, .10, 0], n: [-.38, .04, 0], R: [-.24, .59, .07], W: [-.16, .98, .08], L: [.40, -.34, -.02], FR: [-.22, .09, -.22, 0, -.75], tR: 0, FL: [.20, .09, .23, 0, .1] }],
+    [3, { c: [-.16, .10, 0] }]], { kay: 0, nefes: 1 }),
 };
-const GER = .60, LM = .862, AKTIF = new Set(['attack', 'charge', 'heavy', 'quake']);
+const GER = .60, LM = .862, AKTIF = new Set(['attack', 'charge', 'heavy', 'quake', 'call']), AG = [0, .2, .25, .6, .8, 1, .9, .4];
 export class Vurus {
   constructor(h) { this.h = h; this.A = null; this.cok = 0; this.tas = 0; this.on = 0; this.a = new Float32Array(PN); this.b = new Float32Array(PN); }
   // vuruş pozu (AYAR.klip kapalıyken false döner, eski klip oynar). zn: kinetik zincir gecikmesi: kalça ve ayaklar önde gider, silah bir an geriden gelir
   poz(ad, t, out, zn = .02) {
-    const c = AYAR.klip && VUR[ad]; if (!c) return false; sample(c, t, out); this.tas = 1; this.vs = 3; this.iki = out[27] > .5;
+    const c = AYAR.klip && VUR[ad]; if (!c) return false; sample(c, t, out); this.tas = 1; if (c.kay !== 0) { this.vs = 3; this.iki = out[27] > .5; } if (c.nefes) { const w = S(this.h.G.time * 1.7); out[9] += .018 * w; out[16] += .006 * w; out[1] += .004 * w; }
     if (zn) { sample(c, t + zn, this.a); sample(c, t - zn, this.b); for (let i = 0; i < 9; i++) out[i] = i < 6 ? this.a[i] : (this.a[i] + out[i]) / 2; for (let i = 30; i < 43; i++) out[i] = this.a[i]; for (let i = 18; i < 21; i++) out[i] = this.b[i]; }
     if (c.d !== undefined && out[27] > .01) { const g = Math.min(1, out[27]), l = Math.hypot(out[18], out[19], out[20]) || 1; for (let i = 0; i < 3; i++) out[21 + i] = mix(out[21 + i], out[15 + i] + out[18 + i] / l * c.d, g); } // sol el gerçekten sapın üstünde
     return true;
   }
   // dönen çekiç (Q): gövde dönen kütleye karşı salınır, dizler kırık, duruş geniş
   don(fr, a, t) { const k = Math.min(1, t / .16), s = S(a), c = C(a); fr[0] -= s * .035 * k; fr[2] -= c * .03 * k; fr[1] -= .05 * k; fr[4] += s * .12 * k; fr[5] += s * .03 * k; fr[7] += s * .07 * k; fr[9] -= c * .07 * k + .03 * k; fr[11] -= s * .06 * k; fr[13] -= s * .12 * k; fr[15] += s * .04 * k; fr[16] += .03 * k; fr[17] += c * .04 * k; fr[21] += .06 * k; fr[22] += .08 * k - c * .03 * k; fr[23] -= .06 * k; fr[30] -= .05 * k; fr[32] -= .04 * k; fr[35] += .05 * k; fr[37] += .03 * k; }
-  acik(h) { return AYAR.ayak && h.gr && !h.flying && h.pos.y < .05 && h.rig.root.visible && (h.G.cine ? h.st === 'cine' && h.cc === 'call' : AKTIF.has(h.st)); }
+  acik(h) { return AYAR.ayak && h.gr && !h.flying && h.pos.y < .05 && h.rig.root.visible && (h.G.cine ? h.st === 'cine' && (h.cc === 'call' || h.cc === 'win') && !!VUR[h.cc] && AYAR.klip : AKTIF.has(h.st)); }
+  // savuruşun ağırlığı kameraya geçer: isabet penceresi açılırken silahın gidiş yönüne hafif itme (G.set.shake ölçeğiyle)
+  tepki(cn, t, c) { const h = this.h; if (t > c.hit[0] && h.pmt && h.once('kt')) { _v.subVectors(h.maceTip(), h.pmt); if (_v.lengthSq() > 1e-4) h.G.cam.darbe(_v.normalize(), .06 + .10 * (AG[cn] || 0)); } }
   // vuruşta el sapın ucuna doğru kayar: tek elde erim uzar, sapın kuyruğu gövdeye girmez; iki elde az
   silah(M, dt) { const v = this.vs > 0; if (v) this.vs--; this.kv = damp(this.kv || 0, v ? this.iki ? -.06 : -.20 : 0, v ? 16 : 22, dt); if (Math.abs(this.kv) > .001) M.position.addScaledVector(_v.set(0, 0, 1).applyQuaternion(M.quaternion), -this.kv); }
   // yere basan ayaklar: basan ayak dünyada çakılı kalır (kaymaz); klip ayağı kaldırınca adım atılır, bacak yetmeyince ya da hedef uzaklaşınca ayak kalkıp yerini bulur

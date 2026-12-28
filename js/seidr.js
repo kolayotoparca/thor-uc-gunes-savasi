@@ -1,7 +1,7 @@
 // Loki'nin seiðr'i (yeşil-altın büyü): ellerde rün çemberi, elden hedefe kıvrılarak akan şeritler, hedefte kilit mührü (üç halka tek tek
 // yerine oturur), dikişler boyunca yürüyen rünler, salıverme ve Loki'nin büyü jesti (hazırlık → salış → tutma → toparlanma).
 // gortak.js buyu() çağırır: seidr(G).at(L, q, { tip, e, n, r, w, h, sure, kanal, bitir, renk }). Her şey havuzdan gelir: üç çizim, çöp yok.
-import * as T from 'three'; import { NOISE } from './glsl.js'; import { pose } from './rig.js'; import { MAGE, LM } from './fx.js';
+import * as T from 'three'; import { NOISE } from './glsl.js'; import { pose } from './rig.js'; import { MAGE, LM } from './fx.js'; import { kumasAdim } from './lokiKumas.js';
 const V = (x = 0, y = 0, z = 0) => new T.Vector3(x, y, z), S = Math.sin, C = Math.cos, PI = Math.PI, R = Math.random, vr = f => (R() * 2 - 1) * f, cl = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x;
 const ss = (a, b, x) => { x = cl((x - a) / (b - a)); return x * x * (3 - 2 * x); }, wrap = a => Math.atan2(S(a), C(a)), geri = x => { const k = x - 1; return 1 + 2.4 * k * k * k + 1.4 * k * k; };   // geri: hafif taşıp oturan açılış
 const UP = V(0, 1, 0), Z = V(0, 0, 1), _a = V(), _b = V(), _c = V(), _d = V(), _u = V(), _w = V(), _q = new T.Quaternion(), _m = new T.Matrix4(), _s = V();
@@ -30,7 +30,7 @@ const PZ = {
 export const seidr = G => G.sdr || (G.sdr = new Seidr(G));
 export class Seidr {
   constructor(G) {
-    this.G = G; this.l = []; this.pp = new Float32Array(44); const fx = G.fx, su = fx.su, g = this.g = new T.Group(); G.eng.fx.add(g);
+    this.G = G; this.l = []; this.kl = []; this.pp = new Float32Array(44); const fx = G.fx, su = fx.su, g = this.g = new T.Group(); G.eng.fx.add(g);
     // ---- rün çemberleri (el, yer, bağ halkası): tek çizimle basılır. aP: güç, dönüş, tohum, biçem (0 el, 1 yer, 2 bağ)
     const cg = new T.PlaneGeometry(2, 2), ia = n => new T.InstancedBufferAttribute(new Float32Array(NC * n), n).setUsage(T.DynamicDrawUsage); this.cP = ia(4); this.cC = ia(3); this.cE = ia(3); cg.setAttribute('aP', this.cP); cg.setAttribute('aC', this.cC); cg.setAttribute('aE', this.cE);
     const cm = this.cm = new T.InstancedMesh(cg, new T.ShaderMaterial({ ...ADD, uniforms: { ...su },
@@ -99,11 +99,21 @@ export class Seidr {
     try { const e = G.eng, ht = e.r.getRenderTarget(); e.r.setRenderTarget(e.rtM); try { e.r.compile(g, e.cam, e.fx); } finally { e.r.setRenderTarget(ht); } } catch { }
   }
   son(a) { for (let i = this.l.length; i--;) if (this.l[i].a === a) return this.l[i]; return null; }
+  // Loki'nin paltosu ve pelerini (lokiKumas.js): hazırlıkta içe çekilir, salışta savrulur, tutarken dalgalanır, sonra söner; yürürken hafif salınır
+  kumas(a) { if (a?.mat?.userData.u?.uKm && !this.kl.includes(a)) this.kl.push(a); return this; }
+  kumasTik(dt) {
+    for (let i = this.kl.length; i--;) { const a = this.kl[i]; if (!a.rig?.root?.parent) { this.kl.splice(i, 1); continue; } if (a.vis === false) continue; const c = this.son(a); let f = 0, s = 0, w = .04;
+      if (c) { const t = c.t, son = c.bit ? t - c.tB : 0, g = c.hiz ? .75 : 1;
+        if (c.bit === 2) w = .2; else if (c.bit === 1) { const k = 1 - ss(.08, .34, son); f = .85 * k * g; s = .7 * k * g; w = .1 + .5 * k; }
+        else if (t < c.tS && !c.sicak) { f = -.3; s = -.1; w = .1; } else if (t < c.tS + .32) { f = g; s = g; w = .6; } else { f = (.30 + .5 * c.rc) * g; s = .30 * g; w = 1; } }
+      else { const v = Math.min(1, (a.v || 0) / 8.4); s = v * .45; f = v * .08; w = .04 + Math.min(1, (a.v || 0) / 3) * .35; }
+      kumasAdim(a, dt, f, s, w); }
+  }
   // Loki bu büyüyle meşgul mü (yürümesin, yönünü büyü tutsun)
   mesgul(L) { for (const c of this.l) if (c.L === L && (!c.bit || c.bit === 1 && c.t - c.tB < .3)) return true; return false; }
   // ---- büyü başlat (ya da aynı hedefte süreni uzat). q: hedef nokta (kopya), o: { tip, e, n, r, w, h, taban, sure, tut, kanal, bitir, renk }
   at(L, q, o = {}) {
-    const G = this.G, fx = G.fx, a = L.a, e = o.e || null, tip = o.tip || 'ac', hiz = !!e, mev = this.l.filter(c => c.L === L && !c.bit);
+    const G = this.G, fx = G.fx, a = L.a, e = o.e || null, tip = o.tip || 'ac', hiz = !!e, mev = this.l.filter(c => c.L === L && !c.bit); this.kumas(a);
     for (const c of mev) if (e ? c.e === e : !c.e && c.q.distanceToSquared(q) < 9) {
       if (o.bitir) this.bitir(c, 1); else if (hiz) c.tB0 = Math.max(c.tB0, c.t + .5); else { c.uz = c.t + (o.tut ?? 2.3); if (o.kanal) c.kanal = o.kanal; else if (!c.kanal && !c.oto) { c.oto = true; c.cyc = [0, .29, .57, .85][c.kl.filter(Boolean).length] * 1.6; } c.tA = 1e9; }
       return c; }
@@ -151,7 +161,7 @@ export class Seidr {
   }
   // ---- her kare (gortak.js gTik)
   tik(dt) {
-    if (!this.l.length) { this.cm.count = 0; this.cm.visible = this.sm.visible = false; return; } this.cn = 0;
+    this.kumasTik(dt); if (!this.l.length) { this.cm.count = 0; this.cm.visible = this.sm.visible = false; return; } this.cn = 0;
     for (let i = this.l.length; i--;) { const c = this.l[i]; if (this.adim(c, dt)) { this.birak(c); this.l.splice(i, 1); } }
     const n = this.cn; this.cm.count = n; this.cm.visible = n > 0; if (n) { this.cm.instanceMatrix.needsUpdate = this.cP.needsUpdate = this.cC.needsUpdate = this.cE.needsUpdate = true; } this.sm.visible = this.rb.some(r => r.c);
   }

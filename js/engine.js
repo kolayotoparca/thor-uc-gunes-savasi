@@ -104,7 +104,7 @@ export class Engine {
         vec2 c=u-.5;float r2=dot(c,c);vec2 ab=c*(uAb*(1.+uHurt*3.)+r2*.0013)*1.6+off*.12;vec3 col=vec3(texture2D(tC,u+ab).r,texture2D(tC,u).g,texture2D(tC,u-ab).b);
         if(uRd.z>.0015){vec2 rd=(u-uRd.xy);float rl=length(rd*vec2(uAsp,1.));vec3 q=col;float j=ign(gl_FragCoord.xy);for(int i=1;i<=7;i++)q+=texture2D(tC,u-rd*uRd.z*(float(i)-.5+j*.9)/7.).rgb;col=mix(col,q/8.,smoothstep(.04,.30,rl));}
         vec2 e=1./uRes;vec3 bl=(texture2D(tC,u+vec2(e.x,0.)).rgb+texture2D(tC,u-vec2(e.x,0.)).rgb+texture2D(tC,u+vec2(0.,e.y)).rgb+texture2D(tC,u-vec2(0.,e.y)).rgb)*.25;vec3 dl=col-bl;float dk=max(abs(dl.r),max(abs(dl.g),abs(dl.b)))/(max(bl.r,max(bl.g,bl.b))+.03);col=max(col+clamp(dl*.35*(1.-smoothstep(.22,.8,dk)),-.12,.12),0.);
-        vec3 b=texture2D(tB,u).rgb,s=texture2D(tS,u).rgb;col=mix(col,b,.09*uBloom)+b*.085*uBloom+s*vec3(.62,.82,1.)*.05;vec2 g=.5-c*.62;vec3 gh=texture2D(tS,g).rgb*smoothstep(.75,.1,length(g-.5));col+=min(max(gh-.4,0.),vec3(4.))*vec3(.35,.55,.6)*.012;
+        vec3 b=texture2D(tB,u).rgb,s=texture2D(tS,u).rgb;b*=1.35/(1.+max(b.r,max(b.g,b.b))*.3);col=mix(col,b,.09*uBloom)+b*.085*uBloom+s*vec3(.62,.82,1.)*.05;vec2 g=.5-c*.62;vec3 gh=texture2D(tS,g).rgb*smoothstep(.75,.1,length(g-.5));col+=min(max(gh-.4,0.),vec3(4.))*vec3(.35,.55,.6)*.012;
         col*=uExp*texture2D(tE,vec2(.5)).r;col*=mix(1.,smoothstep(1.05,.22,length(c*vec2(1.05,1.15))),uVig*.50);
         col+=uWhite.rgb*uWhite.a*4.;col=aces(col*1.18);col=pow(col,vec3(1./2.2));float l=dot(col,vec3(.3,.59,.11));col=mix(vec3(l),col,uSat);col=(col-.5)*uCon+.5;col=col*uGain+uLift*(1.-col);
         float hv=smoothstep(.22,.62,length(c*vec2(.9,1.)))*uHurt;col=mix(col,col*vec3(1.1,.22,.18)+vec3(.12,0.,0.),hv*.8);
