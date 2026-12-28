@@ -3,7 +3,7 @@
 Dosyada ücretli yayıncı imzası yok. Windows uyarı verirse "Ek bilgi", sonra "Yine de çalıştır"a bas.
 
 **2.0.3 düzeltmeleri**
-- Odin Force sahnesi yeniden kuruldu: Thor'un düşüşü tek ve kesintisiz (kalkıp yeniden yatma hatası giderildi); balta elinden fırlayıp yere saplanır, güç gelince eline uçar; Thor Odin'e yakarır, Odin göklerden yanıt verir (sekiz yeni replik); sahne sonunda kamera sıfırlanır.
+- Odin Force sahnesi yeniden kuruldu: Thor'un düşüşü tek ve kesintisiz (kalkıp yeniden yatma hatası giderildi); balta elinden fırlayıp yere saplanır, güç gelince eline uçar; Thor Odin'e yakarır, Odin göklerden gürleyerek yanıt verir (sahnenin 23 repliği yeniden yazıldı); başlık "Odin Force Uyanıyor"; sahne sonunda kamera sıfırlanır.
 - Odin'in sesi daha kalın ve gür.
 - Ara sahnelerde yere düşen balta artık zeminin içinde kaybolmaz, saplanır.
 - Görev 10 açılışı: Viktor tahttan kalkarken bacakları ve pelerini tahtın içine girmez.

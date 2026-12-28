@@ -1991,116 +1991,188 @@
 "d": "haykiris",
 "kayit": 0
 },
-"Viktor|İşte böyle. Tanrıların sonu da diğerlerinin sonu gibi.": {
+"Viktor|İşte bu kadar mı, Thor? Asgard'ın en büyük savaşçısı… Babasının tahtına layık görülen oğul… Şimdi önümde diz çökmüş durumda.": {
 "k": "Viktor",
-"tr": "İşte böyle. Tanrıların sonu da diğerlerinin sonu gibi.",
-"en": "There it is. The end of the gods is like the end of all the others.",
-"v": "[cold, quiet, looking down at him]",
+"tr": "İşte bu kadar mı, Thor? Asgard'ın en büyük savaşçısı… Babasının tahtına layık görülen oğul… Şimdi önümde diz çökmüş durumda.",
+"en": "Is this all, Thor? Asgard's greatest warrior... the son deemed worthy of his father's throne... and now you kneel before me.",
+"v": "[cold, contemptuous, looking down at him]",
 "d": "notr",
 "kayit": 0
 },
-"Thor|Baba... Sesimi duyuyor musun?": {
+"Thor|Henüz… bitmedi.": {
 "k": "Thor",
-"tr": "Baba... Sesimi duyuyor musun?",
-"en": "Father... Can you hear me?",
+"tr": "Henüz… bitmedi.",
+"en": "It is not... over yet.",
+"v": "[broken, shaking, defiant]",
+"d": "aci",
+"kayit": 0
+},
+"Viktor|Hâlâ anlamıyorsun. Bu savaşta tanrılar bile kurtulamayacak.": {
+"k": "Viktor",
+"tr": "Hâlâ anlamıyorsun. Bu savaşta tanrılar bile kurtulamayacak.",
+"en": "You still do not understand. In this war, not even gods will be spared.",
+"v": "[cold, certain]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Baba…": {
+"k": "Thor",
+"tr": "Baba…",
+"en": "Father...",
 "v": "[barely a breath, broken]",
 "d": "fisilti",
 "kayit": 0
 },
-"Thor|Midgard'ı koruyamadım. Dostlarımı yitirdim.": {
+"Thor|Odin… Eğer beni duyabiliyorsan…": {
 "k": "Thor",
-"tr": "Midgard'ı koruyamadım. Dostlarımı yitirdim.",
-"en": "I could not save Midgard. I have lost my friends.",
-"v": "[a broken whisper, ashamed, grieving]",
+"tr": "Odin… Eğer beni duyabiliyorsan…",
+"en": "Odin... if you can hear me...",
+"v": "[weak, searching the sky]",
 "d": "huzun",
 "kayit": 0
 },
-"Thor|Tek başıma yetmiyorum. Bana yardım et.": {
+"Thor|Sana bir söz vermiştim. Asgard'ı koruyacağıma… Sevdiklerimi koruyacağıma…": {
 "k": "Thor",
-"tr": "Tek başıma yetmiyorum. Bana yardım et.",
-"en": "I am not enough alone. Help me.",
-"v": "[gasping, broken but honest]",
+"tr": "Sana bir söz vermiştim. Asgard'ı koruyacağıma… Sevdiklerimi koruyacağıma…",
+"en": "I made you a promise. To protect Asgard... to protect the ones I love...",
+"v": "[voice trembling]",
+"d": "huzun",
+"kayit": 0
+},
+"Thor|Ama şimdi… Hepsini kaybetmek üzereyim.": {
+"k": "Thor",
+"tr": "Ama şimdi… Hepsini kaybetmek üzereyim.",
+"en": "But now... I am about to lose them all.",
+"v": "[gasping, breaking]",
 "d": "aci",
 "kayit": 0
 },
-"Thor|Bana babalarımızın gücünü ver. Kendi gücünü ver.": {
+"Viktor|Ölülerin seni duyamaz, Thor.": {
+"k": "Viktor",
+"tr": "Ölülerin seni duyamaz, Thor.",
+"en": "The dead cannot hear you, Thor.",
+"v": "[cold, dismissive]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Beni bir kez daha yalnız bırakma, baba.": {
 "k": "Thor",
-"tr": "Bana babalarımızın gücünü ver. Kendi gücünü ver.",
-"en": "Give me the strength of our fathers. Give me your own.",
-"v": "[eyes closed, a prayer; steadier]",
+"tr": "Beni bir kez daha yalnız bırakma, baba.",
+"en": "Do not leave me alone again, Father.",
+"v": "[eyes closed, a whispered plea]",
 "d": "duygulu",
 "kayit": 0
 },
-"Thor|Kendim için değil. Geride kalanlar için istiyorum.": {
-"k": "Thor",
-"tr": "Kendim için değil. Geride kalanlar için istiyorum.",
-"en": "Not for myself. I ask it for those who remain.",
-"v": "[eyes closed, humble, steady]",
-"d": "duygulu",
-"kayit": 0
-},
-"Thor|Düşmanlarımı yenmem için. Kalanları korumam için.": {
-"k": "Thor",
-"tr": "Düşmanlarımı yenmem için. Kalanları korumam için.",
-"en": "So I may defeat my enemies. So I may protect what remains.",
-"v": "[broken but resolute, looking up]",
-"d": "duygulu",
-"kayit": 0
-},
-"Odin|Thor. Oğlum.": {
+"Odin|THOOOOOR!": {
 "k": "Odin",
-"tr": "Thor. Oğlum.",
-"en": "Thor. My son.",
-"v": "[very deep, slow, echoing; a god's voice filling the hall; heavy with love]",
-"d": "duygulu",
-"kayit": 0
-},
-"Odin|Odin Force'u hiç bu kadar hak etmemiştin.": {
-"k": "Odin",
-"tr": "Odin Force'u hiç bu kadar hak etmemiştin.",
-"en": "Never have you been more worthy of the Odin Force.",
-"v": "[very deep, slow, echoing; proud, tender]",
-"d": "duygulu",
-"kayit": 0
-},
-"Odin|Babalarımızın gücü ve benim gücüm artık senin.": {
-"k": "Odin",
-"tr": "Babalarımızın gücü ve benim gücüm artık senin.",
-"en": "The power of our fathers, and my own, is yours now.",
-"v": "[very deep, vast, bestowing; slow and echoing]",
-"d": "duygulu",
-"kayit": 0
-},
-"Odin|Kalk. Odin Force ile düşmanlarını yok et.": {
-"k": "Odin",
-"tr": "Kalk. Odin Force ile düşmanlarını yok et.",
-"en": "Rise. And with the Odin Force, destroy your enemies.",
-"v": "[commanding, deep, rising to a roar that shakes the hall]",
+"tr": "THOOOOOR!",
+"en": "THOOOOR!",
+"v": "[thundering from the heavens, roaring, vast echo]",
 "d": "haykiris",
 "kayit": 0
 },
-"Thor|Artık bitirelim.": {
-"k": "Thor",
-"tr": "Artık bitirelim.",
-"en": "Now let's finish this.",
-"v": "[calm, reborn, power humming]",
-"d": "azim",
+"Odin|AYAĞA KALK, OĞLUM!": {
+"k": "Odin",
+"tr": "AYAĞA KALK, OĞLUM!",
+"en": "RISE, MY SON!",
+"v": "[thundering from the heavens, roaring, vast echo]",
+"d": "haykiris",
 "kayit": 0
 },
-"Viktor|Bu... mümkün değil.": {
+"Odin|SENİN DAMARLARINDA YALNIZCA BİR TANRININ KANI AKMIYOR! SEN ASGARD'IN MİRASINI TAŞIYORSUN!": {
+"k": "Odin",
+"tr": "SENİN DAMARLARINDA YALNIZCA BİR TANRININ KANI AKMIYOR! SEN ASGARD'IN MİRASINI TAŞIYORSUN!",
+"en": "It is not only the blood of a god that runs in your veins! You carry the legacy of Asgard!",
+"v": "[thundering from the heavens, roaring, vast echo]",
+"d": "haykiris",
+"kayit": 0
+},
+"Odin|BEN SANA YALNIZCA BİR ÇEKİÇ VERMEDİM, THOR! SANA BİR SORUMLULUK VERDİM!": {
+"k": "Odin",
+"tr": "BEN SANA YALNIZCA BİR ÇEKİÇ VERMEDİM, THOR! SANA BİR SORUMLULUK VERDİM!",
+"en": "I did not give you only a hammer, Thor! I gave you a duty!",
+"v": "[thundering from the heavens, roaring, vast echo]",
+"d": "haykiris",
+"kayit": 0
+},
+"Odin|GÜÇLÜ OLDUĞUN İÇİN DEĞİL… KORUMAYI SEÇTİĞİN İÇİN!": {
+"k": "Odin",
+"tr": "GÜÇLÜ OLDUĞUN İÇİN DEĞİL… KORUMAYI SEÇTİĞİN İÇİN!",
+"en": "Not because you are strong... but because you chose to protect!",
+"v": "[thundering from the heavens, roaring, vast echo]",
+"d": "haykiris",
+"kayit": 0
+},
+"Thor|Baba…#2": {
+"k": "Thor",
+"tr": "Baba…",
+"en": "Father...",
+"v": "[second reading: with hope, almost a smile]",
+"d": "duygulu",
+"kayit": 0
+},
+"Odin|BUGÜN SANA BENİM GÜCÜMÜ, BABANIN GÜCÜNÜ BAHŞEDİYORUM!": {
+"k": "Odin",
+"tr": "BUGÜN SANA BENİM GÜCÜMÜ, BABANIN GÜCÜNÜ BAHŞEDİYORUM!",
+"en": "Today I grant you my power... the power of your father!",
+"v": "[rising higher, roaring, bestowing]",
+"d": "haykiris",
+"kayit": 0
+},
+"Odin|ODIN FORCE SENİNLE OLSUN!": {
+"k": "Odin",
+"tr": "ODIN FORCE SENİNLE OLSUN!",
+"en": "May the Odin Force be with you!",
+"v": "[roaring, the final blessing]",
+"d": "haykiris",
+"kayit": 0
+},
+"Odin|KALK, THOR ODINSON! KALK VE BÜTÜN EVRENLERE ASGARD'IN GÜCÜNÜ GÖSTER!": {
+"k": "Odin",
+"tr": "KALK, THOR ODINSON! KALK VE BÜTÜN EVRENLERE ASGARD'IN GÜCÜNÜ GÖSTER!",
+"en": "RISE, THOR ODINSON! RISE, AND SHOW EVERY UNIVERSE THE MIGHT OF ASGARD!",
+"v": "[the last great shout, shaking the heavens]",
+"d": "haykiris",
+"kayit": 0
+},
+"Viktor|Bu güç… Nereden geliyor?": {
 "k": "Viktor",
-"tr": "Bu... mümkün değil.",
-"en": "This... is not possible.",
+"tr": "Bu güç… Nereden geliyor?",
+"en": "This power... where does it come from?",
 "v": "[shaken for the first time]",
 "d": "saskin",
 "kayit": 0
 },
-"Thor|Babamın gücünü hafife alma.": {
+"Thor|Babamdan.": {
 "k": "Thor",
-"tr": "Babamın gücünü hafife alma.",
-"en": "Do not underestimate my father's power.",
-"v": "[low, steady]",
-"d": "gurur",
+"tr": "Babamdan.",
+"en": "From my father.",
+"v": "[calm, certain]",
+"d": "azim",
+"kayit": 0
+},
+"Thor|Ve şimdi… benimle.": {
+"k": "Thor",
+"tr": "Ve şimdi… benimle.",
+"en": "And now... it is with me.",
+"v": "[calm, certain, power humming]",
+"d": "azim",
+"kayit": 0
+},
+"Odin|HATIRLA OĞLUM… BİR TANRIYI TANRI YAPAN GÜCÜ DEĞİL, NEYİ KORUMAK İÇİN SAVAŞTIĞIDIR!": {
+"k": "Odin",
+"tr": "HATIRLA OĞLUM… BİR TANRIYI TANRI YAPAN GÜCÜ DEĞİL, NEYİ KORUMAK İÇİN SAVAŞTIĞIDIR!",
+"en": "Remember, my son... it is not power that makes a god. It is what he fights to protect!",
+"v": "[from the heavens, one last time; vast, echoing, proud and fading]",
+"d": "duygulu",
+"kayit": 0
+},
+"Thor|Şimdi benim sıram.": {
+"k": "Thor",
+"tr": "Şimdi benim sıram.",
+"en": "Now it is my turn.",
+"v": "[low, final]",
+"d": "azim",
 "kayit": 0
 },
 "Thor|Bütün bunları sona erdireceğim!": {

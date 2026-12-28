@@ -107,6 +107,12 @@
     "devam": 1
    },
    {
+    "an": "gok",
+    "tur": "sinematik",
+    "ne_zaman": "Thor'un duasının ardından: Odin göklerden seslenir, silueti gökyüzünde belirir.",
+    "devam": 1
+   },
+   {
     "an": "odin",
     "tur": "sinematik",
     "baslik": "BOSS AŞAMASI 3 – ODIN FORCE",
@@ -689,100 +695,130 @@
    },
    {
     "an": "dalga",
-    "olay": "Viktor devasa bir enerji dalgası oluşturur. Thor Mjölnir ile savunmaya çalışır. Ancak enerji dalgası Thor'u yere düşürür. Mjölnir elinden uzaklaşır. Thor ağır yaralıdır."
+    "olay": "Viktor devasa bir enerji dalgası oluşturur. Thor Mjölnir ile savunmaya çalışır; dalga onu yere serer, Mjölnir elinden fırlar ve uzakta taşa saplanır. Thor ağır yaralıdır. Viktor'un çevresindeki enerji büyür. Thor ayağa kalkmaya çalışır, ancak yeniden dizlerinin üstüne düşer."
    },
    {
     "an": "dalga",
     "k": "Viktor",
-    "tr": "İşte böyle. Tanrıların sonu da diğerlerinin sonu gibi.",
-    "en": "There it is. The end of the gods is like the end of all the others.",
-    "v": "[cold, quiet, looking down at him]",
+    "tr": "İşte bu kadar mı, Thor? Asgard'ın en büyük savaşçısı… Babasının tahtına layık görülen oğul… Şimdi önümde diz çökmüş durumda.",
+    "en": "Is this all, Thor? Asgard's greatest warrior... the son deemed worthy of his father's throne... and now you kneel before me.",
+    "v": "[cold, contemptuous, looking down at him]",
     "d": "notr",
     "j": "yok",
     "kam": "omuz",
-    "bekle": 1.0
+    "bekle": 0.8
    },
    {
     "an": "dalga",
-    "olay": "Viktor son saldırısını hazırlamaya başlar."
+    "olay": "Thor başını kaldırır."
    },
    {
-    "an": "dua",
-    "olay": "Thor yerde, sırtüstü yatar; gözleri gökyüzünü arar."
+    "an": "dalga",
+    "k": "Thor",
+    "tr": "Henüz… bitmedi.",
+    "en": "It is not... over yet.",
+    "v": "[broken, shaking, defiant]",
+    "d": "aci",
+    "j": "yok",
+    "kam": "cokyakin",
+    "bekle": 0.6
+   },
+   {
+    "an": "dalga",
+    "k": "Viktor",
+    "tr": "Hâlâ anlamıyorsun. Bu savaşta tanrılar bile kurtulamayacak.",
+    "en": "You still do not understand. In this war, not even gods will be spared.",
+    "v": "[cold, certain]",
+    "d": "notr",
+    "j": "yok",
+    "kam": "yakin",
+    "bekle": 0.8
+   },
+   {
+    "an": "dalga",
+    "olay": "Viktor elini kaldırır; devasa bir enerji küresi oluşur. Thor uzaktaki Mjölnir'e bakar, onu çağırmaya çalışır; Mjölnir kıpırdamaz. Thor gözlerini gökyüzüne çevirir."
    },
    {
     "an": "dua",
     "k": "Thor",
-    "tr": "Baba... Sesimi duyuyor musun?",
-    "en": "Father... Can you hear me?",
+    "tr": "Baba…",
+    "en": "Father...",
     "v": "[barely a breath, broken]",
     "d": "fisilti",
     "j": "yok",
     "kam": "cokyakin",
-    "bekle": 1.6
+    "bekle": 1.8
+   },
+   {
+    "an": "dua",
+    "olay": "Sessizlik."
    },
    {
     "an": "dua",
     "k": "Thor",
-    "tr": "Midgard'ı koruyamadım. Dostlarımı yitirdim.",
-    "en": "I could not save Midgard. I have lost my friends.",
-    "v": "[a broken whisper, ashamed, grieving]",
+    "tr": "Odin… Eğer beni duyabiliyorsan…",
+    "en": "Odin... if you can hear me...",
+    "v": "[weak, searching the sky]",
     "d": "huzun",
     "j": "yok",
     "kam": "cokyakin",
-    "bekle": 1.2
+    "bekle": 0.8
    },
    {
     "an": "dua",
-    "olay": "Thor güçlükle doğrulur; boş eli taş zemine dayanır, dizlerinin üstüne çöker."
+    "olay": "Thor'un sesi titrer."
    },
    {
     "an": "dua",
     "k": "Thor",
-    "tr": "Tek başıma yetmiyorum. Bana yardım et.",
-    "en": "I am not enough alone. Help me.",
-    "v": "[gasping, broken but honest]",
+    "tr": "Sana bir söz vermiştim. Asgard'ı koruyacağıma… Sevdiklerimi koruyacağıma…",
+    "en": "I made you a promise. To protect Asgard... to protect the ones I love...",
+    "v": "[voice trembling]",
+    "d": "huzun",
+    "j": "yok",
+    "kam": "cokyakin",
+    "bekle": 0.8
+   },
+   {
+    "an": "dua",
+    "olay": "Thor nefes almakta zorlanır."
+   },
+   {
+    "an": "dua",
+    "k": "Thor",
+    "tr": "Ama şimdi… Hepsini kaybetmek üzereyim.",
+    "en": "But now... I am about to lose them all.",
+    "v": "[gasping, breaking]",
     "d": "aci",
     "j": "yok",
+    "kam": "cokyakin",
+    "bekle": 1.0
+   },
+   {
+    "an": "dua",
+    "olay": "Viktor yaklaşır."
+   },
+   {
+    "an": "dua",
+    "k": "Viktor",
+    "tr": "Ölülerin seni duyamaz, Thor.",
+    "en": "The dead cannot hear you, Thor.",
+    "v": "[cold, dismissive]",
+    "d": "notr",
+    "j": "yok",
     "kam": "yakin",
-    "bekle": 1.0
+    "bekle": 0.8
    },
    {
     "an": "dua",
-    "olay": "Mjölnir uzakta, taşa saplı durur. Thor gözlerini kapatır."
-   },
-   {
-    "an": "dua",
-    "k": "Thor",
-    "tr": "Bana babalarımızın gücünü ver. Kendi gücünü ver.",
-    "en": "Give me the strength of our fathers. Give me your own.",
-    "v": "[eyes closed, a prayer; steadier]",
-    "d": "duygulu",
-    "j": "yok",
-    "kam": "cokyakin",
-    "bekle": 1.0
+    "olay": "Thor gözlerini kapatır."
    },
    {
     "an": "dua",
     "k": "Thor",
-    "tr": "Kendim için değil. Geride kalanlar için istiyorum.",
-    "en": "Not for myself. I ask it for those who remain.",
-    "v": "[eyes closed, humble, steady]",
-    "d": "duygulu",
-    "j": "yok",
-    "kam": "cokyakin",
-    "bekle": 1.0
-   },
-   {
-    "an": "dua",
-    "olay": "Thor başını göğe kaldırır."
-   },
-   {
-    "an": "dua",
-    "k": "Thor",
-    "tr": "Düşmanlarımı yenmem için. Kalanları korumam için.",
-    "en": "So I may defeat my enemies. So I may protect what remains.",
-    "v": "[broken but resolute, looking up]",
+    "tr": "Beni bir kez daha yalnız bırakma, baba.",
+    "en": "Do not leave me alone again, Father.",
+    "v": "[eyes closed, a whispered plea]",
     "d": "duygulu",
     "j": "yok",
     "kam": "cokyakin",
@@ -790,63 +826,111 @@
    },
    {
     "an": "dua",
-    "olay": "Viktor saldırısını hazırlamaya devam eder. Bir anda gökyüzü aydınlanır."
+    "olay": "Bir anda bütün ortam sessizleşir. Viktor'un elindeki enerji donar. Gökyüzünde küçük, altın bir ışık belirir; ardından devasa bir kozmik enerji dalgası yayılır."
    },
    {
-    "an": "odin",
-    "olay": "Salon kararır; tavandan altın bir ışık sütunu iner. Odin'in sesi duyulur."
-   },
-   {
-    "an": "odin",
+    "an": "gok",
     "k": "Odin",
-    "tr": "Thor. Oğlum.",
-    "en": "Thor. My son.",
-    "v": "[very deep, slow, echoing; a god's voice filling the hall; heavy with love]",
-    "d": "duygulu",
+    "tr": "THOOOOOR!",
+    "en": "THOOOOR!",
+    "v": "[thundering from the heavens, roaring, vast echo]",
+    "d": "haykiris",
+    "j": "yok",
+    "kam": "dinleyen",
+    "bekle": 1.4
+   },
+   {
+    "an": "gok",
+    "olay": "Gök gürültüsü bütün kaleyi sarsar. Thor başını kaldırır."
+   },
+   {
+    "an": "gok",
+    "k": "Odin",
+    "tr": "AYAĞA KALK, OĞLUM!",
+    "en": "RISE, MY SON!",
+    "v": "[thundering from the heavens, roaring, vast echo]",
+    "d": "haykiris",
     "j": "yok",
     "kam": "dinleyen",
     "bekle": 1.0
    },
    {
-    "an": "odin",
-    "olay": "Thor başını kaldırır. Odin'in kuzgunları iner."
+    "an": "gok",
+    "olay": "Altın ışık büyür. Odin'in silueti gökyüzünde belirir."
    },
    {
-    "an": "odin",
+    "an": "gok",
     "k": "Odin",
-    "tr": "Odin Force'u hiç bu kadar hak etmemiştin.",
-    "en": "Never have you been more worthy of the Odin Force.",
-    "v": "[very deep, slow, echoing; proud, tender]",
-    "d": "duygulu",
+    "tr": "SENİN DAMARLARINDA YALNIZCA BİR TANRININ KANI AKMIYOR! SEN ASGARD'IN MİRASINI TAŞIYORSUN!",
+    "en": "It is not only the blood of a god that runs in your veins! You carry the legacy of Asgard!",
+    "v": "[thundering from the heavens, roaring, vast echo]",
+    "d": "haykiris",
     "j": "yok",
     "kam": "dinleyen",
+    "bekle": 0.6
+   },
+   {
+    "an": "gok",
+    "olay": "Thor'un çevresinde küçük yıldırım kıvılcımları oluşur; damarları yanmaya başlar."
+   },
+   {
+    "an": "gok",
+    "k": "Odin",
+    "tr": "BEN SANA YALNIZCA BİR ÇEKİÇ VERMEDİM, THOR! SANA BİR SORUMLULUK VERDİM!",
+    "en": "I did not give you only a hammer, Thor! I gave you a duty!",
+    "v": "[thundering from the heavens, roaring, vast echo]",
+    "d": "haykiris",
+    "j": "yok",
+    "kam": "dinleyen",
+    "bekle": 0.5
+   },
+   {
+    "an": "gok",
+    "k": "Odin",
+    "tr": "GÜÇLÜ OLDUĞUN İÇİN DEĞİL… KORUMAYI SEÇTİĞİN İÇİN!",
+    "en": "Not because you are strong... but because you chose to protect!",
+    "v": "[thundering from the heavens, roaring, vast echo]",
+    "d": "haykiris",
+    "j": "yok",
+    "kam": "dinleyen",
+    "bekle": 0.9
+   },
+   {
+    "an": "gok",
+    "olay": "Thor gözlerini açar."
+   },
+   {
+    "an": "gok",
+    "k": "Thor",
+    "tr": "Baba…",
+    "en": "Father...",
+    "v": "[second reading: with hope, almost a smile]",
+    "d": "duygulu",
+    "j": "yok",
+    "kam": "cokyakin",
     "bekle": 0.8
    },
    {
     "an": "odin",
-    "olay": "Gökte, bulutların ve altın ışığın içinde Odin'in dev görüntüsü belirir; mızrağını oğluna indirir. Altın bir enerji akar."
+    "olay": "Odin'in sesi daha da yükselir. Gökyüzü altın renge dönüşür."
    },
    {
     "an": "odin",
     "k": "Odin",
-    "tr": "Babalarımızın gücü ve benim gücüm artık senin.",
-    "en": "The power of our fathers, and my own, is yours now.",
-    "v": "[very deep, vast, bestowing; slow and echoing]",
-    "d": "duygulu",
+    "tr": "BUGÜN SANA BENİM GÜCÜMÜ, BABANIN GÜCÜNÜ BAHŞEDİYORUM!",
+    "en": "Today I grant you my power... the power of your father!",
+    "v": "[rising higher, roaring, bestowing]",
+    "d": "haykiris",
     "j": "yok",
     "kam": "genis",
     "bekle": 0.8
    },
    {
     "an": "odin",
-    "olay": "Thor güçle dolup taşar. Mjölnir titrer, taştan kopar."
-   },
-   {
-    "an": "odin",
     "k": "Odin",
-    "tr": "Kalk. Odin Force ile düşmanlarını yok et.",
-    "en": "Rise. And with the Odin Force, destroy your enemies.",
-    "v": "[commanding, deep, rising to a roar that shakes the hall]",
+    "tr": "ODIN FORCE SENİNLE OLSUN!",
+    "en": "May the Odin Force be with you!",
+    "v": "[roaring, the final blessing]",
     "d": "haykiris",
     "j": "yok",
     "kam": "nesne",
@@ -854,28 +938,32 @@
    },
    {
     "an": "odin",
-    "olay": "Thor ayağa kalkar; Mjölnir eline uçar. Devasa bir enerji patlaması gerçekleşir. Zırhı altın ve mavi enerjiyle kaplanır. Gözlerinde kozmik ışık belirir."
+    "olay": "Devasa bir altın yıldırım Thor'un üzerine iner. Mjölnir havalanır ve Thor'un eline geri döner. Thor'un zırhı altın ve mavi enerjiyle kaplanır."
    },
    {
-    "an": "asama3_basi",
-    "k": "Thor",
-    "tr": "Artık bitirelim.",
-    "en": "Now let's finish this.",
-    "v": "[calm, reborn, power humming]",
-    "d": "azim",
+    "an": "odin",
+    "k": "Odin",
+    "tr": "KALK, THOR ODINSON! KALK VE BÜTÜN EVRENLERE ASGARD'IN GÜCÜNÜ GÖSTER!",
+    "en": "RISE, THOR ODINSON! RISE, AND SHOW EVERY UNIVERSE THE MIGHT OF ASGARD!",
+    "v": "[the last great shout, shaking the heavens]",
+    "d": "haykiris",
     "j": "yok",
-    "kam": "cokyakin",
-    "bekle": 0.8
+    "kam": "genis",
+    "bekle": 1.2
+   },
+   {
+    "an": "odin",
+    "olay": "Thor ayağa kalkar. Bir süre hiçbir şey söylemez."
    },
    {
     "an": "asama3_basi",
-    "olay": "Viktor geri çekilir."
+    "olay": "Viktor ilk kez geri adım atar."
    },
    {
     "an": "asama3_basi",
     "k": "Viktor",
-    "tr": "Bu... mümkün değil.",
-    "en": "This... is not possible.",
+    "tr": "Bu güç… Nereden geliyor?",
+    "en": "This power... where does it come from?",
     "v": "[shaken for the first time]",
     "d": "saskin",
     "j": "irkil",
@@ -884,14 +972,63 @@
    },
    {
     "an": "asama3_basi",
+    "olay": "Thor Mjölnir'i kaldırır."
+   },
+   {
+    "an": "asama3_basi",
     "k": "Thor",
-    "tr": "Babamın gücünü hafife alma.",
-    "en": "Do not underestimate my father's power.",
-    "v": "[low, steady]",
-    "d": "gurur",
+    "tr": "Babamdan.",
+    "en": "From my father.",
+    "v": "[calm, certain]",
+    "d": "azim",
     "j": "yok",
-    "kam": "omuz",
+    "kam": "cokyakin",
     "bekle": 0.6
+   },
+   {
+    "an": "asama3_basi",
+    "olay": "Thor'un gözlerinden altın ışık yayılır."
+   },
+   {
+    "an": "asama3_basi",
+    "k": "Thor",
+    "tr": "Ve şimdi… benimle.",
+    "en": "And now... it is with me.",
+    "v": "[calm, certain, power humming]",
+    "d": "azim",
+    "j": "yok",
+    "kam": "cokyakin",
+    "bekle": 0.8
+   },
+   {
+    "an": "asama3_basi",
+    "k": "Odin",
+    "tr": "HATIRLA OĞLUM… BİR TANRIYI TANRI YAPAN GÜCÜ DEĞİL, NEYİ KORUMAK İÇİN SAVAŞTIĞIDIR!",
+    "en": "Remember, my son... it is not power that makes a god. It is what he fights to protect!",
+    "v": "[from the heavens, one last time; vast, echoing, proud and fading]",
+    "d": "duygulu",
+    "j": "yok",
+    "kam": "dinleyen",
+    "bekle": 1.0
+   },
+   {
+    "an": "asama3_basi",
+    "olay": "Odin'in silueti yavaşça kaybolur. Thor, Viktor'a döner."
+   },
+   {
+    "an": "asama3_basi",
+    "k": "Thor",
+    "tr": "Şimdi benim sıram.",
+    "en": "Now it is my turn.",
+    "v": "[low, final]",
+    "d": "azim",
+    "j": "yok",
+    "kam": "yakin",
+    "bekle": 0.6
+   },
+   {
+    "an": "asama3_basi",
+    "olay": "Müzik yükselir. Son savaş başlar."
    },
    {
     "an": "asama3_dovus",
