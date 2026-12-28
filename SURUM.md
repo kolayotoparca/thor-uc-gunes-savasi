@@ -2,6 +2,11 @@
 
 Dosyada ücretli yayıncı imzası yok. Windows uyarı verirse "Ek bilgi", sonra "Yine de çalıştır"a bas.
 
+**2.0.1 düzeltmeleri**
+- Ara sahnelerin sözsüz giriş kısmında Enter'a tek basış bütün sahneyi, içindeki konuşmalarla birlikte atlıyordu; bu yüzden sesler ve altyazılar hiç çıkmayabiliyordu. Artık bir sahneyi geçmek için Enter basılı tutulur; kısa basış yalnız sıradaki söze geçer.
+- Geçilen bir sahnenin sözleri Duraklat menüsündeki Konuşmalar sayfasına yazılır.
+- Açılış hızlandı: başta yalnız Asgard kurulur, öbür haritalar ilk gidişte yüklenir; ilk görevin kahraman paketi oyun açılırken inmeye başlar.
+
 Bu sürümle oyun baştan kuruldu ve adı **Thor: Fractured Reality** oldu. Eski kayıtlar geçersizdir; oyun "Yeni oyun" ile başlar.
 
 **Yeni hikâye: on görev**

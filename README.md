@@ -43,6 +43,7 @@ Tek kişilik, üç boyutlu aksiyon oyunu. Thor, Asgard'da Heimdall, Tyr ve Loki 
 | G | Thor'un gelişimi: seviye, güç ve zırh |
 | J | Hikâye akışı: görevler ve yan görevler |
 | K | Keşifler |
+| Enter | Konuşmada sıradaki söz; basılı tut: sahneyi geç |
 | Esc | Duraklat |
 
 Gamepad de çalışır.
