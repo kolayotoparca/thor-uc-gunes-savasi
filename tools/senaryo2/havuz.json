@@ -1,0 +1,38 @@
+{
+ "havuz": {
+  "ad": "Karakterlerin Özel Diyalog Havuzu",
+  "baslik": "KARAKTERLERİN ÖZEL DİYALOG HAVUZU",
+  "ozet": "Görevler sırasında rastgele ya da belirli olaylarda tetiklenebilen beş kısa atışma.",
+  "not": "Bu konuşmalar görevler sırasında rastgele veya belirli olaylarda tetiklenebilir.",
+  "hedefler": [],
+  "anlar": [
+   {"an": "thor_loki", "tur": "tetik", "baslik": "THOR – LOKI", "ne_zaman": "Görevler sırasında rastgele veya belirli bir olayda (Thor ile Loki birlikteyken)."},
+   {"an": "tyr_thor", "tur": "tetik", "baslik": "TYR – THOR", "ne_zaman": "Görevler sırasında rastgele veya belirli bir olayda (Tyr ile Thor)."},
+   {"an": "heimdall_loki", "tur": "tetik", "baslik": "HEIMDALL – LOKI", "ne_zaman": "Görevler sırasında rastgele veya belirli bir olayda (Heimdall ile Loki)."},
+   {"an": "thor_heimdall", "tur": "tetik", "baslik": "THOR – HEIMDALL", "ne_zaman": "Görevler sırasında rastgele veya belirli bir olayda (Thor ile Heimdall)."},
+   {"an": "loki_tyr", "tur": "tetik", "baslik": "LOKI – TYR", "ne_zaman": "Görevler sırasında rastgele veya belirli bir olayda (Loki ile Tyr)."}
+  ],
+  "akis": [
+   {"an": "thor_loki", "k": "Thor", "tr": "Bir gün sana güvenebileceğimi düşünmek istiyorum.", "en": "I would like to think that one day I will be able to trust you.", "v": "[half joking, half not]", "d": "gulus", "j": "yok", "kam": "omuz", "bekle": 0.4},
+   {"an": "thor_loki", "k": "Loki", "tr": "Bu harika. Ben de bir gün senin düşünmeden hareket etmeyeceğini görmek istiyorum.", "en": "Wonderful. And I would like to see the day you do not act without thinking.", "v": "[bright, needling]", "d": "alay", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "thor_loki", "k": "Thor", "tr": "O gün geldiğinde ikimiz de çok şaşıracağız.", "en": "When that day comes, we will both be very surprised.", "v": "[amused]", "d": "gulus", "j": "yok", "kam": "omuz", "bekle": 0.3},
+   {"an": "thor_loki", "k": "Loki", "tr": "Kesinlikle.", "en": "Absolutely.", "v": "[dry agreement]", "d": "alay", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "tyr_thor", "k": "Tyr", "tr": "Her savaşı kazanamazsın.", "en": "You cannot win every battle.", "v": "[matter-of-fact, gruff]", "d": "notr", "j": "yok", "kam": "yakin", "bekle": 0.5},
+   {"an": "tyr_thor", "k": "Thor", "tr": "O halde kaybetmemem gereken savaşı seçerim.", "en": "Then I will choose the battle I must not lose.", "v": "[thoughtful, sure]", "d": "azim", "j": "yok", "kam": "omuz", "bekle": 0.5},
+   {"an": "tyr_thor", "k": "Tyr", "tr": "İşte bu yüzden lider olabilirsin.", "en": "And that is why you can be a leader.", "v": "[rare approval]", "d": "gurur", "j": "basSalla", "kam": "yakin", "bekle": 0.6},
+   {"an": "heimdall_loki", "k": "Heimdall", "tr": "Bazı şeyleri saklayabileceğini düşünüyorsun.", "en": "You think you can hide certain things.", "v": "[calm, all-seeing]", "d": "notr", "j": "yok", "kam": "yakin", "bekle": 0.5},
+   {"an": "heimdall_loki", "k": "Loki", "tr": "Ben birçok şeyi saklayabilirim.", "en": "I can hide a great many things.", "v": "[smug]", "d": "alay", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "heimdall_loki", "k": "Heimdall", "tr": "Benden değil.", "en": "Not from me.", "v": "[flat, certain]", "d": "notr", "j": "yok", "kam": "cokyakin", "bekle": 0.7},
+   {"an": "heimdall_loki", "k": "Loki", "tr": "İşte bu yüzden seninle konuşmayı sevmiyorum.", "en": "And that is why I do not like talking to you.", "v": "[sour]", "d": "alay", "j": "yok", "kam": "yakin", "bekle": 0.5},
+   {"an": "thor_heimdall", "k": "Thor", "tr": "Bütün bu dünyaları görebiliyor musun?", "en": "Can you see all of these worlds?", "v": "[curious, looking out]", "d": "notr", "j": "yok", "kam": "omuz", "bekle": 0.5},
+   {"an": "thor_heimdall", "k": "Heimdall", "tr": "Hayır.", "en": "No.", "v": "[quiet]", "d": "huzun", "j": "yok", "kam": "yakin", "bekle": 0.6},
+   {"an": "thor_heimdall", "k": "Thor", "tr": "Neden?", "en": "Why?", "v": "[surprised]", "d": "saskin", "j": "yok", "kam": "omuz", "bekle": 0.5},
+   {"an": "thor_heimdall", "k": "Heimdall", "tr": "Çünkü artık bazıları yok.", "en": "Because some of them no longer exist.", "v": "[low, mourning]", "d": "huzun", "j": "yok", "kam": "cokyakin", "bekle": 1.6, "tepki": {"thor": "huzun"}},
+   {"an": "thor_heimdall", "olay": "Thor sessiz kalır."},
+   {"an": "loki_tyr", "k": "Loki", "tr": "Sen hiç gülümsemeyi düşündün mü?", "en": "Have you ever thought of smiling?", "v": "[idly provoking]", "d": "alay", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "loki_tyr", "k": "Tyr", "tr": "Savaş kazanmayı düşündüğün kadar mı?", "en": "As much as you have thought of winning a battle?", "v": "[deadpan]", "d": "alay", "j": "yok", "kam": "yakin", "bekle": 0.5},
+   {"an": "loki_tyr", "k": "Loki", "tr": "Bu kişiseldi.", "en": "That was personal.", "v": "[wounded dignity]", "d": "saskin", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "loki_tyr", "k": "Tyr", "tr": "Öyle olması gerekiyordu.", "en": "It was meant to be.", "v": "[satisfied, flat]", "d": "gurur", "j": "yok", "kam": "yakin", "bekle": 0.5}
+  ]
+ }
+}

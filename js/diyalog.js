@@ -8,6 +8,8 @@ const HAL = { notr: [.05, .5, 1], gulus: [.03, .7, 1], alay: [.03, .8, 1], gurur
 // Thor'un silahı da duygusunu taşır
 const TUT = { gulus: 'omuz', alay: 'omuz', gurur: 'omuz', huzun: 'yer', aci: 'yer', yorgun: 'yer', duygulu: 'yer', sefkat: 'yer', ofke: 'kol', azim: 'kol', haykiris: 'hazir' };
 export const satirlar = (sn, an) => (SN[sn] || []).filter(l => !an || l.an === an);
+// ses kaydının anahtarı: aynı söz başka duyguyla ikinci kez kaydedildiyse (vk) "söz#2"; ses motoru ekli kayıt yoksa düz olana döner
+export const sesi = l => l.vk ? `${l.t}#${l.vk}` : l.t;
 export const anlar = sn => [...new Set((SN[sn] || []).map(l => l.an))];
 // ------------------------------------------------ sahnedeki kişi: dost, Thor ya da düşman (Viktor, cadı, komutan) aynı arayüzü verir
 class Kisi {
@@ -21,7 +23,7 @@ class Kisi {
   get boy() { return this.o.boy || (this.thor || this.dost ? 1 : cl(Math.max((this.goz.y - this.poz.y) / 1.7, this.a?.type === 'morvane' ? this.a.s * .96 : 0), .8, 4)); }
   duy(d, k = .95) { const y = YUZ[d] || d; if (this.thor) this.G.hero.duygu = y; else if (this.a?.duy) this.a.duy(y, k); else this.a?.yz?.duy(y, k); }
   bak(q, gec = 0) { this.bh = q; this.bt = gec; }
-  jest(j, d, g) { if (this.o.otur && ['elKaldir', 'omuzSilk', 'kolKavustur', 'yumruk', 'isaret', 'elUzat', 'gogseEl', 'dusun'].includes(j) && this.o.elDolu) g = (g || 1) * .0 + .55; const x = this.thor ? this.G.hero.jest : this.a?.jest; x?.oyna(j, { d, g, sag: !this.thor && this.ad.length % 2 === 0 }); }
+  jest(j, d, g) { if (this.o.otur && ['elKaldir', 'omuzSilk', 'kolKavustur', 'yumruk', 'isaret', 'elUzat', 'gogseEl', 'dusun'].includes(j) && this.o.elDolu) g = (g || 1) * .0 + .55; const x = this.thor ? this.G.hero.jest : this.a?.jest; x?.oyna?.(j, { d, g, sag: !this.thor && this.ad.length % 2 === 0 }); }
   don(y) { this.dn = y; }
   tik(dt) { if (this.bh && (this.bt -= dt) <= 0) { const q = typeof this.bh === 'function' ? this.bh() : this.bh; if (this.thor) this.G.hero.bak = q; else if (this.a && 'look' in this.a) this.a.look = q; if (typeof this.bh !== 'function') this.bh = null; } if (this.dn !== null) { const e = wrap(this.dn - this.yon), h = 3.4 * dt; if (Math.abs(e) <= h) { this.yon = this.dn; this.dn = null; } else this.yon += Math.sign(e) * h; if (this.dost) this.a.dond = this.dn === null ? 0 : .3; } }
 }
@@ -51,20 +53,20 @@ function cek(G, s, K, c, l, kam, hal, T0) {
 // o: kisi {Ad: dost/düşman ya da {a, otur, goz}}, nesne {an: V | çekim | işlev}, genis çekim, on {an ya da "an#sıra": işlev}, bitti: sonunda bakışları bırak
 export function sahneKur(G, s, o = {}) { const K = { kisi: {}, eksen: {}, nesne: o.nesne || {}, genis: o.genis, on: o.on || {}, otY: o.otY ?? (G.world.w.yasam ? .95 : .35), son: null, tut: o.tut !== false, tt: 0 }; for (const [ad, x] of Object.entries(o.kisi || {})) { const oz = x && (x.a !== undefined || x.goz || x.otur !== undefined) && !x.rig; K.kisi[ad] = new Kisi(G, ad, oz ? x.a || (ad === 'Thor' ? G.hero : { pos: V(), yaw: 0 }) : x, oz ? x : {}); } if (o.thor !== false && !K.kisi.Thor) K.kisi.Thor = new Kisi(G, 'Thor', G.hero, {}); for (const k of Object.values(K.kisi)) k.a?.hi?.(true); return K; }
 const kime = (K, L, i) => { const c = L[i].k; for (let j = i + 1; j < L.length && j < i + 4; j++) if (L[j].k !== c && K.kisi[L[j].k]) return K.kisi[L[j].k]; for (let j = i - 1; j >= 0; j--) if (L[j].k !== c && K.kisi[L[j].k]) return K.kisi[L[j].k]; if (K.sonK && K.sonK !== c && K.kisi[K.sonK]) return K.kisi[K.sonK]; return Object.values(K.kisi).find(k => k.ad !== c) || null; };
-export const sure = (G, w, t, d) => { const v = G.audio.vlen?.(w, t) || 0; return v ? v + .10 : (.85 + t.length * .058) * (d === 'haykiris' ? .85 : d === 'yorgun' || d === 'aci' || d === 'huzun' ? 1.12 : 1); };
+export const sure = (G, w, t, d) => { const v = G.audio.vlen?.(w, t) || 0; t = t.replace(/#\d+$/, ''); return v ? v + .10 : (.85 + t.length * .058) * (d === 'haykiris' ? .85 : d === 'yorgun' || d === 'aci' || d === 'huzun' ? 1.12 : 1); };
 export function* oyna(G, s, sn, an, K) {
   const L = typeof an === 'string' || !an ? satirlar(sn, an) : an; if (!L.length) return; const tik = dt => { for (const k in K.kisi) K.kisi[k].tik(dt); }, h = G.hero; K.an = typeof an === 'string' ? an : L[0].an; s.dlg = true;
   try {
     for (let i = 0; i < L.length; i++) {
-      const l = L[i], c = K.kisi[l.k] || null, on = K.on[`${l.an}#${i}`] || i === 0 && K.on[l.an]; K.an = l.an; if (on) { const w = on(K, l); if (w && w.next) yield* w; else if (w && !s.sk) yield w; } if (s.sk) continue;
-      const lis = kime(K, L, i), T0 = sure(G, l.k, l.t, l.d), hal = HAL[l.d] || HAL.notr, thor = K.kisi.Thor;
+      const l = L[i], c = K.kisi[l.k] || null, on = K.on[`${l.an}#${i}`] || i === 0 && K.on[l.an]; K.an = l.an; if (on) { const w = on(K, l); if (w && w.next) yield* w; else if (w && !s.sk) yield w; } if (s.sk || l.y) continue; /* y: oyundan çıkarılan satır. Sahne düzeni çalışır, söz söylenmez */
+      const lis = kime(K, L, i), T0 = sure(G, l.k, sesi(l), l.d), hal = HAL[l.d] || HAL.notr, thor = K.kisi.Thor;
       // oyuncu yönetimi
       if (c) { c.duy(l.d || 'notr'); if (l.j === 'arkaDon') { const e = lis ? lis.goz : c.goz, y = Math.atan2(e.x - c.poz.x, e.z - c.poz.z); if (!c.o.otur) { c.don(y + 2.3 * (c.ad.length % 2 ? 1 : -1)); c.sirt = 1; } const g = c.goz; c.bak(V(g.x + S(y + 2.4) * 4, g.y - .2, g.z + C(y + 2.4) * 4)); } else { if (c.sirt && !c.o.otur && lis) { c.don(Math.atan2(lis.poz.x - c.poz.x, lis.poz.z - c.poz.z)); c.sirt = 0; } if (lis) c.bak(() => lis.goz, .05); if (l.j === 'baltaOmuz' || l.j === 'baltaYere') { if (c.thor) { h.tutK = l.j === 'baltaOmuz' ? 'omuz' : 'yer'; K.tt = 7; } } else if (l.j && l.j !== 'yok' && l.j !== 'kalk') c.jest(l.j, Math.min(T0 + .5, 4)); } }
       if (thor && K.tut && !thor.o.otur && !K.elde && l.k === 'Thor' && !(K.tt > 0) && TUT[l.d]) { h.tutK = TUT[l.d]; K.tt = 7; } K.tt -= T0;
       for (const k of Object.values(K.kisi)) if (k !== c && !k.sirt) k.bak(c ? () => c.goz : l.k && K.ses?.[l.k] ? K.ses[l.k] : () => { const g = k.goz; return V(g.x + S(k.yon + .5) * 5, g.y + 2.2, g.z + C(k.yon + .5) * 5); }, .10 + R() * .35);
       // kadraj: aynı kişi aynı ölçekte sürüyorsa kesme, çekim akmaya devam eder
       const kam = l.c || 'yakin', ayni = K.sk === l.k + kam && G.cam.shot && G.cam.shot.t < 6 && kam !== 'nesne' && kam !== 'genis'; if (!ayni) cek(G, s, K, c, c ? lis : thor || lis, kam, hal, T0); K.sk = l.k + kam; K.sonK = l.k;
-      if (l.d === 'haykiris') G.cam.shake(.22); s.sub = []; s.st = T0 + Math.min(l.b ?? .25, .5); G.ui.say(l.ad || l.k, l.t, l.d); G.audio.voice?.(l.k, l.t); G.konus?.(l.k, l.t, T0); s.ileri = 0;
+      if (l.d === 'haykiris') G.cam.shake(.22); s.st = T0 + Math.min(l.b ?? .25, .5); G.ui.say(l.ad || l.k, l.t, l.d, l.k); G.audio.voice?.(l.k, sesi(l)); G.konus?.(l.k, l.t, T0); s.ileri = 0;
       let t = 0, tp = !l.r; const son = l.x ? Math.max(.5, T0 - .28) : T0; yield dt => { t += dt; tik(dt); if (!tp && t > T0 * .45) { tp = true; for (const k in l.r) { const q = Object.values(K.kisi).find(x => x.ad.toLocaleLowerCase('tr') === k || x.ad.toLowerCase() === k); if (q && q !== c) { q.duy(l.r[k]); const j = { saskin: 'irkil', korku: 'irkil', huzun: 'basEg', aci: 'basEg' }[l.r[k]]; if (j) q.jest(j, 1.8, .45); } } } if (s.ileri && t > .15) return true; return t >= son; };
       if (s.ileri || l.x) { G.audio.hushVoice?.(l.x ? .05 : .12); G.sus?.(); }
       if (!l.x && !s.sk) { let b = s.ileri ? .06 : l.b ?? .25; if (s.ileri) { s.st = .01; } t = 0; yield dt => { t += dt; tik(dt); return t >= b || s.ileri && t > .06; }; } s.ileri = 0;
@@ -74,5 +76,6 @@ export function* oyna(G, s, sn, an, K) {
 // sahneyi kapat: yüzler, bakışlar ve tutuş serbest
 export const sahneBit = (G, K) => { const h = G.hero; h.duygu = null; h.bak = null; h.tutK = null; h.jest?.sus(); for (const k of Object.values(K.kisi)) { k.bh = null; if (k.dost) { k.a.dond = 0; k.a.jest?.sus(); } } };
 // ------------------------------------------------ dövüş sürerken: aynı satırlar kamerasız, sırayla söylenir
-export function soz(G, s, sn, an) { const L = satirlar(sn, an); for (const l of L) { s.say(l.k, l.t, sure(G, l.k, l.t, l.d) + .15 + Math.min(l.b || 0, 1.2), undefined, l.d, l.ad); } return L.length; }
-export function* sozBek(G, s, sn, an) { if (soz(G, s, sn, an)) yield () => !s.sub.length && s.st <= 0; }
+// Sıra bozulmaz; ara sahnede bir satır söylenirken beklerler (story.js update), sahne atlanırken hiç sıraya girmezler
+export function soz(G, s, sn, an) { if (s.sk) return 0; const L = satirlar(sn, an).filter(l => !l.y); for (const l of L) { s.say(l.k, l.t, sure(G, l.k, sesi(l), l.d) + .15 + Math.min(l.b || 0, 1.2), l.vk ? sesi(l) : undefined, l.d, l.ad); } return L.length; }
+export function* sozBek(G, s, sn, an) { if (soz(G, s, sn, an)) yield () => !s.sub.length && s.st <= 0 && !s.dlg; }

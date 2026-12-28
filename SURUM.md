@@ -1,32 +1,28 @@
-**Kurulum:** Aşağıdaki `Thor-Uc-Gunes-Savasi-Kurulum.exe` dosyasını indir ve çift tıkla. Eski sürüm kuruluysa üzerine kurulur, kaydın korunur. Windows 10 ya da 11 (64 bit) gerekir.
+**Kurulum:** Aşağıdaki `Thor-Fractured-Reality-Kurulum.exe` dosyasını indir ve çift tıkla. Eski sürüm kuruluysa üzerine kurulur. Windows 10 ya da 11 (64 bit) gerekir.
 
 Dosyada ücretli yayıncı imzası yok. Windows uyarı verirse "Ek bilgi", sonra "Yine de çalıştır"a bas.
 
-**Karakterler**
-- Thor sıfırdan yapıldı: kanatlı miğfer, uzun sarı saç, çıplak kollar, kırmızı pelerin ve yeni balta-çekiç.
-- Loki boynuzlu miğferi ve sarı peleriniyle, Viktor ağır zırhı ve yırtık peleriniyle yeniden tasarlandı.
-- Heimdall, Tyr, Freya, Asena ve Sentinel'ler daha ayrıntılı.
-- Thor baltayı artık tek biçimde tutmuyor: omza atıyor, yere dayıyor, iki eliyle kavrıyor. Yürüyüş, koşu, dönüş ve duruşta ağırlığı hissediliyor.
+Bu sürümle oyun baştan kuruldu ve adı **Thor: Fractured Reality** oldu. Eski kayıtlar geçersizdir; oyun "Yeni oyun" ile başlar.
 
-**Hikâye ve diyaloglar**
-- Bütün konuşmalar baştan yazıldı: 32 sahne, 600'den fazla replik. Kamera konuşanın yüzünü izliyor, yüz ifadesi ve beden dili her replikle değişiyor.
-- Sentinelleri kimin gönderdiğini Thor da sen de hikâyenin ortasında, Heimdall ile Loki'den öğreniyorsun.
-- Her karakterin tek bir sesi var ve oyun boyunca değişmiyor.
-- Hikâye akışı ekranı (J tuşu): açtığın bölümler sırayla ve adlarıyla görünür, istediğini yeniden oynarsın.
+**Yeni hikâye: on görev**
+- Çayın Soğuduğu Gün, Sessiz Midgard, Yıldızlar Birer Birer Sönüyor, Son Nefesini Alan Dünya, Cadıların Mührü, Savaşın Ardındaki Adam, Kırılmış Köprü, Asgard Kuşatması, Son Gerçekliğe Yolculuk, Tanrıların Son Savaşı.
+- Her görevin numaralı hedefleri var; ölünce kaldığın hedeften devam edersin.
+- Loki birçok görevde Thor'un yanında yürür ve büyü yapar; Tyr ile Heimdall uzaktan konuşur.
+- Son dövüş üç aşamalıdır. İkinci ya da üçüncü aşamada yenilirsen kötü son oynar, sonra o aşamadan yeniden denersin.
+- İki son: iyi son ve kötü son.
 
-**Yeni düşmanlar**
-- Viktor'un cadıları: Kül Cadısı, Örücü ve Çağırıcı. Her biri farklı büyüyle savaşır, birlikte daha tehlikelidir.
-- Üç yeni büyük dövüş: üç kız kardeş Sis, Ayna ve Kor. Yanlarında Kül Muhafızları var.
-- Tekrar eden dalgalar ve görevler kalktı. Her bölümün kendi işi var.
-- Uzun bölümlerde ara kayıt var, yenilince baştan başlamıyorsun.
+**Yan görevler ve keşifler**
+- Yedi yan görev: Son Mesaj, Loki'nin Borcu, Savaşçının Yemini, Heimdall'ın Göremediği Yer, Babanın Mirası, Bir Ailenin Son Günü, Kırılmış Mjölnir.
+- 22 gizli keşif ve Keşifler sayfası (K tuşu). Hikâye akışı ekranı (J tuşu) görevleri ve yan görevleri gösterir.
 
-**Dünya**
-- Asgard'ın çimi, ağaçları, evleri, sarayları ve hayvanları yeniden yapıldı.
-- Öbür haritaların kayası, dağı, zemini ve ışığı da yenilendi.
+**Yeni mekânlar**
+- Yıkılmış Midgard şehri, Dünya 617, Gölge Boyutu, Viktor'un eski laboratuvarı, Sentinel üretim merkezi, Viktor'un kalesine giden yol ve taht salonu.
+- Asgard'a gözlem salonu ve evrenler haritası, eğitim alanı, Odin'in eski odası, eski savaş alanı, Bifrost kulesi ve geçit ayini eklendi.
 
-**Düzeltmeler**
-- Alan sınırında ekranın yarısını kaplayan mavi yüzey kalktı.
-- Ateş ve patlamalar artık bembeyaz parlamıyor. Yıldırım ve büyüler birbirine karışmıyor.
-- Konuşmaları geçerken takılan bölümler, ölünce kalan görünmez engeller ve ara kayıt hataları giderildi.
-- Kare hızı yüksek ekranlarda kamera sarsıntısı ve Thor'un kayması düzeldi.
-- Viktor son dövüşte biraz daha dayanıklı ve sert.
+**Karakterler ve düşmanlar**
+- Viktor yeniden tasarlandı: kukuletalı, maskeli, taçlı, siyah-altın zırhlı. İkinci aşamada zırhı ışıkla açılır.
+- Yeni düşmanlar: Devriye Sentineli, Savaş Makinesi, Sentinel Komutanı, Büyük Sentinel Komutanı, Kale Muhafızı ve Cadı Lideri.
+
+**Ses ve müzik**
+- Bütün replikler yeniden seslendirildi; her karakterin tek bir sesi var. Ses İngilizce, altyazı Türkçe.
+- 22 yeni müzik parçası. Odin Force müziği aynen duruyor.

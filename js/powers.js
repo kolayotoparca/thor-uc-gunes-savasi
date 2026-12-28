@@ -2,14 +2,14 @@
 import { NO } from './bolumler.js'; import * as T from 'three';
 import { CYAN, LC, DUST } from './fx.js'; import { NOISE } from './glsl.js';
 const V = (x = 0, y = 0, z = 0) => new T.Vector3(x, y, z), S = Math.sin, C = Math.cos, cl = T.MathUtils.clamp, R = Math.random, vr = f => (R() * 2 - 1) * f, ss = T.MathUtils.smoothstep, wrap = a => Math.atan2(S(a), C(a)), UP = V(0, 1, 0);
-// at: hikâyede açıldığı bölüm, c: fırtına bedeli, cd: bekleme (sn), a: girdi eylemi
+// at: hikâyede açıldığı görev (sıra numarası), c: fırtına bedeli, cd: bekleme (sn), a: girdi eylemi
 export const ABIL = {
-  call: { at: NO.mavi, c: 0, cd: 20, a: 'call', n: 'Göğü Çağır', d: 'Gökten yıldırım çek; Mjölnir ve gövden yıldırımla dolar, her vuruş şimşek saçar.', h: '[call] bas: göğü çağır, çekici yıldırımla doldur' },
-  quake: { at: NO.avci, c: 28, cd: 7, a: 'a1', n: 'Yer Yaran', d: 'Çekici yere indir; şimşek yarığı düşmana koşar.', h: '[a1] bas: Yer Yaran düşmana doğru koşar' },
-  blink: { at: NO.sis, c: 14, cd: 3.5, a: 'a3', n: 'Şimşek Adımı', d: 'Şimşek olup hedefin üstüne in.', h: '[a3] bas: şimşek olup hedefin yanında belir' },
-  beam: { at: NO.taslar, c: 12, cd: 0, a: 'cast', n: 'Yıldırım Işını', d: 'Çekiçten kesintisiz yıldırım akıt. Başka ışınlarla çarpışır.', h: '[cast] basılı tut: Yıldırım Işını' },
-  whirl: { at: NO.matkap, c: 34, cd: 14, a: 'a2', n: 'Kasırga', d: 'Düşmanları içine çekip savuran bir hortum kur.', h: '[a2] bas: Kasırga düşmanları içine çeker' },
-  god: { at: NO.ogretmen, c: 0, cd: 0, a: 'ult', n: 'Tanrı Hâli', d: 'Öfke dolunca on dört saniye fırtınanın kendisi olursun.', h: '[ult] bas: öfke doluyken Tanrı Hâli başlar' },
+  call: { at: NO.g01, c: 0, cd: 20, a: 'call', n: 'Göğü Çağır', d: 'Gökten yıldırım çek; Mjölnir ve gövden yıldırımla dolar, her vuruş şimşek saçar.', h: '[call] bas: göğü çağır, çekici yıldırımla doldur' },
+  quake: { at: NO.g02, c: 28, cd: 7, a: 'a1', n: 'Yer Yaran', d: 'Çekici yere indir; şimşek yarığı düşmana koşar.', h: '[a1] bas: Yer Yaran düşmana doğru koşar' },
+  blink: { at: NO.g04, c: 14, cd: 3.5, a: 'a3', n: 'Şimşek Adımı', d: 'Şimşek olup hedefin üstüne in.', h: '[a3] bas: şimşek olup hedefin yanında belir' },
+  beam: { at: NO.g05, c: 12, cd: 0, a: 'cast', n: 'Yıldırım Işını', d: 'Çekiçten kesintisiz yıldırım akıt. Başka ışınlarla çarpışır.', h: '[cast] basılı tut: Yıldırım Işını' },
+  whirl: { at: NO.g07, c: 34, cd: 14, a: 'a2', n: 'Kasırga', d: 'Düşmanları içine çekip savuran bir hortum kur.', h: '[a2] bas: Kasırga düşmanları içine çeker' },
+  god: { at: NO.g08, c: 0, cd: 0, a: 'ult', n: 'Tanrı Hâli', d: 'Öfke dolunca on dört saniye fırtınanın kendisi olursun.', h: '[ult] bas: öfke doluyken Tanrı Hâli başlar' },
 };
 export class Powers {
   constructor(G) { this.G = G; this.runs = []; this.tw = new Twister(G); this.ray = G.fx.ray(CYAN, 2); this.ray2 = G.fx.ray([.9, 1.5, 2.6], 2); }

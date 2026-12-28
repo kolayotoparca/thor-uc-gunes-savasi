@@ -34,7 +34,7 @@ jobs:
           Get-Item dist/*.exe | Select-Object Name, Length
       - name: Kur ve dene
         run: |
-          Start-Process -Wait dist/Thor-Uc-Gunes-Savasi-Kurulum.exe -ArgumentList '/S'
+          Start-Process -Wait dist/Thor-Fractured-Reality-Kurulum.exe -ArgumentList '/S'
           $k = "$env:LOCALAPPDATA\Programs\Thor Uc Gunes Savasi"
           if (-not (Test-Path "$k\Kaldir.exe")) { throw 'Kurulum tamamlanmadı' }
           node dene.mjs "$k\Thor Uc Gunes Savasi.exe"
@@ -49,14 +49,14 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: kurulum
-          path: masaustu/dist/Thor-Uc-Gunes-Savasi-Kurulum.exe
+          path: masaustu/dist/Thor-Fractured-Reality-Kurulum.exe
           compression-level: 0
       - name: Sürümü yayımla
         if: startsWith(github.ref, 'refs/tags/v')
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          $e = 'dist/Thor-Uc-Gunes-Savasi-Kurulum.exe'
+          $e = 'dist/Thor-Fractured-Reality-Kurulum.exe'
           gh release view "${{ github.ref_name }}" *> $null
           if ($LASTEXITCODE -eq 0) { gh release upload "${{ github.ref_name }}" $e --clobber }
-          else { gh release create "${{ github.ref_name }}" $e --title "Thor - Üç Güneş Savaşı ${{ github.ref_name }}" --notes-file ../SURUM.md }
+          else { gh release create "${{ github.ref_name }}" $e --title "Thor - Fractured Reality ${{ github.ref_name }}" --notes-file ../SURUM.md }

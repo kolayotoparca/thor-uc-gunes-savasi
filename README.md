@@ -1,14 +1,27 @@
-# Thor: Üç Güneş Savaşı
+# Thor: Fractured Reality
 
-Tek kişilik, üç boyutlu aksiyon oyunu. Thor, Asgard'da Heimdall ve Tyr ile çay içerken dünyaları söndüren dev Sentineller belirir. Bifröst onu istila altındaki bir evrene indirir; yolun sonunda Viktor bekler. 28 bölüm, yaklaşık 60 dakika hikâye, sekiz yan hikâye. İngilizce seslendirme, Türkçe altyazı.
+Tek kişilik, üç boyutlu aksiyon oyunu. Thor, Asgard'da Heimdall, Tyr ve Loki ile çay içerken Heimdall Midgard'ın göğünün karardığını görür. Bifrost onları yok edilmiş bir Dünya'ya indirir; aynı şey bütün evrenlerde olmaktadır. On görev boyunca Thor, dev Sentinel ordularının ve cadı birliklerinin ardındaki adamı, Viktor'u arar. Yaklaşık bir saatlik hikâye, yedi yan görev, iki son.
 
 ## İndir ve oyna
 
-**[Windows kurulum dosyasını indir](https://github.com/kolayotoparca/thor-uc-gunes-savasi/releases/latest/download/Thor-Uc-Gunes-Savasi-Kurulum.exe)** (Windows 10/11, 64 bit)
+**[Windows kurulum dosyasını indir](https://github.com/kolayotoparca/thor-uc-gunes-savasi/releases/latest/download/Thor-Fractured-Reality-Kurulum.exe)** (Windows 10 ya da 11, 64 bit)
 
-1. İndirdiğin dosyaya çift tıkla.
+1. İndirdiğin dosyaya çift tıkla. Oyunun eski sürümü kuruluysa üzerine kurulur.
 2. Windows uyarı verirse "Ek bilgi", sonra "Yine de çalıştır"a bas. Dosyada ücretli yayıncı imzası yok.
 3. Oyunu masaüstündeki kısayoldan aç. İnternet gerekmez. F11 tam ekranı açıp kapatır.
+
+## Görevler
+
+1. Çayın Soğuduğu Gün
+2. Sessiz Midgard
+3. Yıldızlar Birer Birer Sönüyor
+4. Son Nefesini Alan Dünya
+5. Cadıların Mührü
+6. Savaşın Ardındaki Adam
+7. Kırılmış Köprü
+8. Asgard Kuşatması
+9. Son Gerçekliğe Yolculuk
+10. Tanrıların Son Savaşı
 
 ## Tuşlar
 
@@ -28,7 +41,8 @@ Tek kişilik, üç boyutlu aksiyon oyunu. Thor, Asgard'da Heimdall ve Tyr ile ç
 | C | Uçarken alçal |
 | Tab | Düşmana kilitlen |
 | G | Thor'un gelişimi: seviye, güç ve zırh |
-| J | Hikâye akışı: açılan bölümler |
+| J | Hikâye akışı: görevler ve yan görevler |
+| K | Keşifler |
 | Esc | Duraklat |
 
 Gamepad de çalışır.
@@ -47,10 +61,11 @@ Masaüstü uygulaması olarak çalıştırmak için:
 cd masaustu && npm ci && npm run baslat
 ```
 
-**Yeni sürüm:** `masaustu/package.json` içindeki sürümü artır, `SURUM.md` dosyasını yaz, `v1.0.2` gibi bir etiket gönder. GitHub kurulum dosyasını Windows'ta derler, kurup dener, sorun yoksa sürüm olarak yayımlar.
+**Yeni sürüm:** `masaustu/package.json` içindeki sürümü artır, `SURUM.md` dosyasını yaz, `v2.0.0` gibi bir etiket gönder. GitHub kurulum dosyasını Windows'ta derler, kurup dener, sorun yoksa sürüm olarak yayımlar.
 
-- `js/` oyun kodu, `data/` modeller, sesler ve müzik
-- `tools/` modelleri ve sesleri üreten betikler
+- `js/` oyun kodu: `g01.js` … `g10.js` görevler, `gson.js` iki son, `gortak.js` görev çatısı, `sehir.js`, `golge.js`, `lab.js`, `fabrika.js`, `kale.js`, `asgardEk.js` mekânlar
+- `data/` modeller, sesler ve müzik
+- `tools/` modelleri, senaryoyu ve sesleri üreten betikler; `tools/senaryo2/` senaryonun veri hâli
 - `masaustu/` Windows uygulaması ve kurulum dosyası
 
 ## Kaynaklar
@@ -58,7 +73,6 @@ cd masaustu && npm ci && npm run baslat
 - [three.js](https://threejs.org) (MIT)
 - Beden ve yüz tabanı: MakeHuman (CC0), Anny, NAVER (Apache 2.0)
 - Yazı tipleri: Philosopher, Saira Semi Condensed (OFL 1.1)
-- Seslendirme: Kokoro-82M (Apache 2.0)
-- Ses efektleri ve haykırışlar: [ElevenLabs](https://elevenlabs.io)
+- Seslendirme, müzik, ses efektleri ve haykırışlar: [ElevenLabs](https://elevenlabs.io) (hazır sesler)
 
-Hikâye, karakterler ve dünyalar özgündür. Thor, Odin, Freya, Tyr, Heimdall, Loki, Skadi, Sigrun ve Vidar kuzey söylencelerinden; Umay, Asena ve Ülgen Türk söylencelerinden esinlenir.
+Karakter tasarımları ve dünyalar özgündür. Thor, Odin, Loki, Heimdall ve Tyr kuzey söylencelerinden esinlenir.

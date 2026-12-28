@@ -1,0 +1,39 @@
+{
+ "g09": {
+  "no": 9,
+  "ad": "Son Gerçekliğe Yolculuk",
+  "baslik": "GÖREV 9 – SON GERÇEKLİĞE YOLCULUK",
+  "konum": "Çoklu Evrenin Dışındaki Viktor Kalesi",
+  "liste": "Son Gerçekliğe Yolculuk – Viktor'un Kalesi",
+  "ozet": "Düşmanın merkezine giden kapıyı açmak için Heimdall'ın görüşü, Tyr'ın eski savaş mühürleri ve Loki'nin büyüsü birleştirilir. Thor, belki de dönüşü olmayan yolculuğa çıkmadan önce dostlarıyla vedalaşır.",
+  "hedefler": [],
+  "anlar": [
+   {"an": "acilis", "tur": "sinematik", "alt_baslik": ["AÇILIŞ DİYALOĞU"], "ne_zaman": "Görev başında: üç büyü enerjisi birleştirilirken kapının önünde konuşma."},
+   {"an": "heimdall", "tur": "sinematik", "ne_zaman": "Devamı: Heimdall yaklaşır, kapının ötesini göremediğini söyler.", "devam": 1},
+   {"an": "portal", "tur": "sinematik", "ne_zaman": "Devamı: portal açılır, Thor yürür; Loki ile veda; portal kapanır.", "devam": 1}
+  ],
+  "akis": [
+   {"an": "acilis", "olay": "Heimdall, Tyr ve Loki büyük bir hazırlık yapar. Viktor'un bulunduğu yere ulaşmak için üç farklı büyü enerjisinin birleştirilmesi gerekir. Heimdall'ın görüşü, Tyr'ın eski savaş mühürleri ve Loki'nin büyüsü kullanılır."},
+   {"an": "acilis", "k": "Tyr", "tr": "Bu kapı açıldığında başka hiçbir şey aynı kalmayabilir.", "en": "Once this gate opens, nothing else may stay the same.", "v": "[solemn]", "d": "notr", "j": "yok", "kam": "genis", "bekle": 0.6},
+   {"an": "acilis", "k": "Thor", "tr": "Bunu biliyorum.", "en": "I know.", "v": "[quiet, steady]", "d": "notr", "j": "yok", "kam": "yakin", "bekle": 0.5},
+   {"an": "acilis", "k": "Loki", "tr": "Dürüst olmak gerekirse başka planım yok.", "en": "To be honest, I have no other plan.", "v": "[wry admission]", "d": "alay", "j": "omuzSilk", "kam": "yakin", "bekle": 0.5},
+   {"an": "acilis", "k": "Thor", "tr": "Loki...", "en": "Loki...", "v": "[soft, turning to him]", "d": "sefkat", "j": "yok", "kam": "iki", "bekle": 0.5},
+   {"an": "acilis", "k": "Loki", "tr": "Ne?", "en": "What?", "v": "[guarded]", "d": "notr", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "acilis", "k": "Thor", "tr": "Bana güven.", "en": "Trust me.", "v": "[simple, warm]", "d": "sefkat", "j": "yok", "kam": "cokyakin", "bekle": 0.8},
+   {"an": "acilis", "k": "Loki", "tr": "Her zaman güvendim. Yalnızca bunu söylemeyi sevmiyorum.", "en": "I always have. I just don't like saying it.", "v": "[quiet, half a smile]", "d": "duygulu", "j": "yok", "kam": "cokyakin", "bekle": 1.2, "tepki": {"thor": "gulus"}},
+   {"an": "heimdall", "olay": "Heimdall yaklaşır."},
+   {"an": "heimdall", "k": "Heimdall", "tr": "Thor, Viktor'un bulunduğu yerin ötesinde hiçbir gerçeklik bağlantısı göremiyorum.", "en": "Thor, beyond the place where Viktor is, I can see no link to any reality.", "v": "[grave, troubled]", "d": "huzun", "j": "yok", "kam": "yakin", "bekle": 0.6},
+   {"an": "heimdall", "k": "Thor", "tr": "Bu savaş burada sona erecek.", "en": "This war will end here.", "v": "[certain]", "d": "azim", "j": "yok", "kam": "yakin", "bekle": 0.5},
+   {"an": "heimdall", "k": "Heimdall", "tr": "Umarım öyle olur.", "en": "I hope that it does.", "v": "[low, unsure]", "d": "huzun", "j": "basEg", "kam": "cokyakin", "bekle": 1.0},
+   {"an": "portal", "olay": "Büyük bir portal açılır. Thor Mjölnir'i kaldırır."},
+   {"an": "portal", "k": "Thor", "tr": "Viktor!", "en": "Viktor!", "v": "[roaring into the portal, a challenge]", "d": "haykiris", "j": "yok", "kam": "genis", "bekle": 0.8},
+   {"an": "portal", "olay": "Thor portala doğru ilerler."},
+   {"an": "portal", "k": "Loki", "tr": "Kardeşim...", "en": "Brother...", "v": "[it slips out, unguarded]", "d": "duygulu", "j": "elUzat", "kam": "yakin", "bekle": 0.8},
+   {"an": "portal", "olay": "Thor arkasına döner."},
+   {"an": "portal", "k": "Loki", "tr": "Bu kez geri dön.", "en": "This time, come back.", "v": "[quiet, almost pleading]", "d": "duygulu", "j": "yok", "kam": "cokyakin", "bekle": 1.4, "tepki": {"thor": "gulus"}},
+   {"an": "portal", "olay": "Thor gülümser."},
+   {"an": "portal", "k": "Thor", "tr": "Çayı soğutma.", "en": "Don't let the tea go cold.", "v": "[warm, smiling]", "d": "sefkat", "j": "yok", "kam": "cokyakin", "bekle": 1.6, "tepki": {"loki": "duygulu"}},
+   {"an": "portal", "olay": "Portal kapanır."}
+  ]
+ }
+}

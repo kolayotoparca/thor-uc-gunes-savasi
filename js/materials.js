@@ -168,6 +168,8 @@ export function uber(eng, o = {}) {
   m.customProgramCacheKey = () => o.yuz ? 'uberY' : 'uber'; return m;
 }
 // ================= zemin
+// yeni mekânlar kendi zemin dokusunu buraya yazar (setler.js): tür adı -> GLSL `vec4 F(vec2 u)` = (yükseklik, ıslak film, ton, ışıma)
+export const ZEMIN_EK = {};
 export function groundTextures(eng, kind) {
   const on = eng.zemin ||= {}; if (on[kind]) return on[kind]; // aynı türden zeminler dokuyu paylaşır
   const H = { // yükseklik + bölge fonksiyonları: x=yükseklik y=parlak film(ıslak) z=ton w=ışıma
@@ -175,7 +177,7 @@ export function groundTextures(eng, kind) {
     tas: `vec4 F(vec2 u){vec2 p=u*8.;float ro=floor(p.y);p.x+=mod(ro,2.)*.5;vec2 c=vec2(mod(floor(p.x),8.),mod(ro,8.)),f=abs(fract(p)-.5);float n=tf(u,8.,6),e=max(f.x,f.y)+(n-.5)*.10+.06*h21(c);float g=smoothstep(.43,.50,e);float br=step(.80,h21(c+3.));vec3 w=tw(u,24.);float h=(1.-g)*(.8+.35*h21(c+1.))-br*(.5+w.z*.5)+n*.32;h-=smoothstep(.05,0.,w.y)*br*.3;float wet=smoothstep(.62,.18,h+n*.35)*smoothstep(.42,.62,tf(u+.4,3.,4));return vec4(h*.045,wet,.36+.35*h21(c+5.)*(1.-g)+.25*(n-.5)-.12*g,0.);}`,
     cam: `vec4 F(vec2 u){vec3 w=tw(u,6.);vec3 w2=tw(u+.4,16.);float n=tf(u,8.,6),cr=smoothstep(.075,.0,w.y+(n-.5)*.09)*smoothstep(.35,.62,tf(u+.13,4.,4));float h=.55+w.z*.35+w2.z*.12*step(.03,w2.y)+n*.18-cr*.95;return vec4(h*.05,smoothstep(.2,.7,w.z)*(1.-cr),.10+.10*w.z+.1*(n-.5),smoothstep(.35,1.,cr));}`,
     han: `vec4 F(vec2 u){vec3 w=tw(u,10.);float n=tf(u,8.,6);float h=.5+w.z*.10-smoothstep(.03,0.,w.y)*.3+n*.05;return vec4(h*.03,.92-.5*smoothstep(.55,.75,n),.07+.03*w.z,smoothstep(.018,0.,w.y)*.35);}`
-  }[kind];
+  }[kind] || ZEMIN_EK[kind];
   const a = bakePass(eng, H + `void main(){float e=1./2048.;vec4 f=F(vUv);float b=F(vUv+vec2(e*1.5,0.)).x,c=F(vUv+vec2(0.,e*1.5)).x;vec3 n=normalize(vec3((f.x-b)*16.,(f.x-c)*16.,e*1.5*16.));gl_FragColor=vec4(n.xy*.5+.5,f.x*${kind==='tuz'?'36.':'12.'},f.y);}`, 2048);
   const b = bakePass(eng, H + `void main(){vec4 f=F(vUv);gl_FragColor=vec4(f.z,f.w,tf(vUv+.7,12.,5),1.);}`, 1024);
   return on[kind] = [a, b];

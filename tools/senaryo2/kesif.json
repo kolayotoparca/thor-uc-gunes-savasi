@@ -1,0 +1,10 @@
+[
+ {"id": "deney_notlari", "no": 1, "metin": "Viktor'un deney notları."},
+ {"id": "sentinel_semalari", "no": 2, "metin": "Sentinel üretim şemaları."},
+ {"id": "buyu_kitaplari", "no": 3, "metin": "Cadı ordularının büyü kitapları."},
+ {"id": "odin_kayitlari", "no": 4, "metin": "Odin'in eski savaş kayıtları."},
+ {"id": "evren_haritalari", "no": 5, "metin": "Çoklu evrenleri gösteren haritalar."},
+ {"id": "thor_varyantlari", "no": 6, "metin": "Thor'un alternatif evrenlerdeki farklı varyantlarına ait kısa kayıtlar."},
+ {"id": "aile_esyalari", "no": 7, "metin": "Viktor'un ailesine ait kişisel eşyalar."},
+ {"id": "acil_durum_kayitlari", "no": 8, "metin": "Yok edilmiş Dünya'dan kalan son acil durum kayıtları."}
+]

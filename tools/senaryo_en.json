@@ -1,2534 +1,2682 @@
 {
-"Heimdall|Thor. Çay hazır.": [
-"Thor. The tea is ready.",
-"[calm, measured, distant]"
-],
-"Thor|Geliyorum.": [
-"On my way.",
-"[lazy, warm]"
-],
-"Heimdall|Duruyorsun.": [
-"You are standing still.",
-"[flat, matter-of-fact]"
-],
-"Heimdall|Yüz on iki adım. Koşarsan doksan.": [
-"A hundred and twelve steps. Ninety, if you run.",
-"[calm, precise]"
-],
-"Thor|Çay kaçmıyor ya.": [
-"The tea's not running.",
-"[dry, amused]"
-],
-"Heimdall|Solundaki ağaç hâlâ tütüyor.": [
-"The tree on your left is still smoking.",
-"[dry, observing]"
-],
-"Thor|Yağmurdandır.": [
-"Must've been the rain.",
-"[too casual]"
-],
-"Heimdall|Yağmur sendin.": [
-"You were the rain.",
-"[deadpan]"
-],
-"Freya|Tören bu sabahtı, Thor.": [
-"The crowning was this morning, Thor.",
-"[gentle, weary]"
-],
-"Thor|Tören yarın. Dün de yarındı.": [
-"The crowning's tomorrow. It was tomorrow yesterday, too.",
-"[dry, breezy]"
-],
-"Freya|Çelenkleri keçilerin yedi. Üçüncü kez.": [
-"Your goats ate the garlands. For the third time.",
-"[patient, flat]"
-],
-"Thor|Demek bir gün daha lazım.": [
-"Then we'll need another day.",
-"[warm, slipping away]"
-],
-"Freya|Kapımda ölüler birikti, Thor. Hiçbiri bizden değil.": [
-"The dead are crowding my door, Thor. None of them are ours.",
-"[lower, steady]"
-],
-"Freya|Hepsi aynı şeyi soruyor: “Göğümüze ne oldu?”": [
-"They all ask me, 'What happened to our sky?'",
-"[quiet, troubled]"
-],
-"Thor|Yarın bakarım.": [
-"I'll look into it tomorrow.",
-"[light, then hollow]"
-],
-"Freya|Onlar da öyle demiş.": [
-"That's what they said.",
-"[plain, without reproach]"
-],
-"Loki|Abi! Ne tesadüf. Şurada bir kestirme varmış.": [
-"Ah, what luck! Apparently there's a shortcut.",
-"[silky, too delighted]"
-],
-"Thor|Son kestirmen göle çıkmıştı.": [
-"Your last one ended in the lake.",
-"[flat, dry]"
-],
-"Loki|Yaz günüydü. Terlemiştin.": [
-"It was summer. You looked warm.",
-"[breezy, innocent]"
-],
-"Thor|Yine beni kandırmak için yol mu arıyorsun?": [
-"Still looking for a way to trick me?",
-"[amused, suspicious]"
-],
-"Loki|Aramıyorum ki, abi. Hepsi ezberimde.": [
-"Looking? I know them all by heart.",
-"[quick, delighted]"
-],
-"Loki|Bu sabah tacı denedim. Bana büyük geldi.": [
-"I tried the crown on this morning. Too big for me.",
-"[light, smile fading]"
-],
-"Thor|Herkese büyük.": [
-"It's too big for anyone.",
-"[low, plain]"
-],
-"Loki|Tyr'e söyle, bana doldurmasın. Hep soğuyor.": [
-"Tell Tyr not to pour mine. It only goes cold.",
-"[breezy again, careful]"
-],
-"Thor|Gel, kendin söyle.": [
-"Come and tell him yourself.",
-"[warm, offhand]"
-],
-"Loki|Yürü sen, abi. Hemen arkandayım.": [
-"Go on, then. I'm right behind you.",
-"[smooth, too easy]"
-],
-"Thor|Göl çıkmadı. Aferin, Loki.": [
-"No lake this time. Well done, Loki.",
-"[pleased, over shoulder]"
-],
-"Heimdall|Arkanda kimse yok, Thor.": [
-"There is no one behind you, Thor.",
-"[calm, almost kind]"
-],
-"Thor|Geç mi kaldım?": [
-"Am I late?",
-"[casual, bracing]"
-],
-"Heimdall|Üç demlik kadar.": [
-"By three pots of tea.",
-"[calm, dry]"
-],
-"Tyr|Geldi ya. Dördüncüyü demledim, otur.": [
-"He came. The fourth's just brewed. Sit.",
-"[gravelly, warm]"
-],
-"Thor|Loki'ye doldurma. Hep soğuyormuş.": [
-"Not Loki's. He says it only goes cold.",
-"[easy, passing it on]"
-],
-"Heimdall|İşi varmış. Veda etmedi.": [
-"He had 'a thing.' He did not say goodbye.",
-"[measured, quoting, dry]"
-],
-"Tyr|Soğusun. Gelmeyene de konur.": [
-"Let it. You pour for the ones who don't come, too.",
-"[gentle, unhurried]"
-],
-"Tyr|Sandalyen ters, Heimdall. Bardağın da dolu.": [
-"Your chair's backwards, Heimdall. And your cup's full.",
-"[mild, noticing]"
-],
-"Heimdall|Bugün böyle oturacağım.": [
-"Today I will sit this way.",
-"[inhales, guarded]"
-],
-"Thor|Göğe küsmüş.": [
-"He's not speaking to the sky.",
-"[mock whisper]"
-],
-"Heimdall|Şaka mıydı bu? Baharda ben de bir tane yaptım.": [
-"Was that a joke? I made one too. In the spring.",
-"[utterly serious]"
-],
-"Tyr|O şaka mıydı?": [
-"That was a joke?",
-"[genuinely surprised]"
-],
-"Tyr|Babanın odasını havalandırdım.": [
-"I aired out your father's room.",
-"[soft, careful]"
-],
-"Thor|Şeker nerede?": [
-"Where's the sugar?",
-"[too quick, bright]"
-],
-"Tyr|Onun odasında.": [
-"In his room.",
-"[quiet, plain]"
-],
-"Thor|Şekersiz severim.": [
-"I like it plain.",
-"[stiff, light]"
-],
-"Heimdall|Üç şeker atarsın.": [
-"You take three.",
-"[flat, precise]"
-],
-"Heimdall|Gözün yaşardı.": [
-"Your eyes are watering.",
-"[observing, softer]"
-],
-"Tyr|Acı çaydandır.": [
-"That'll be the tea.",
-"[tender, covering for him]"
-],
-"Thor|Kurdun aldığı el hâlâ acıyor mu, Tyr?": [
-"The hand the wolf took. Does it still hurt, Tyr?",
-"[gentle, changing the subject]"
-],
-"Tyr|Yağmurda.": [
-"When it rains.",
-"[simple, wry]"
-],
-"Thor|Dikkat ederim.": [
-"I'll watch the weather.",
-"[warm, sheepish]"
-],
-"Thor|Size o avı anlattım mı?": [
-"Did I ever tell you about the hunt?",
-"[brightening]"
-],
-"Heimdall|On dört kez.": [
-"Fourteen times.",
-"[quiet, clipped]"
-],
-"Thor|On beş olsun. Evde durulacak gece değildi.": [
-"Fifteen, then. It was no night to stay home.",
-"[storyteller, one shadow]"
-],
-"Thor|Canavar gökten göğe kaçıyor. Herkes arkada, ben önde.": [
-"A beast, running sky to sky. The others behind. Me in front.",
-"[relishing, building]"
-],
-"Thor|Tek yıldırım attım. Bir tane! Gece gündüze döndü.": [
-"I threw one bolt. Just one! Night turned to day.",
-"[loud, proud, laughing]"
-],
-"Tyr|Nereye düştü?": [
-"Where did it land?",
-"[idle, pouring tea]"
-],
-"Thor|Bilmem. Aşağı bakmadım.": [
-"No idea. I never looked down.",
-"[easy, amused]"
-],
-"Thor|Kapıyı Heimdall açmıştı. Güzel atıştı, değil mi?": [
-"Heimdall opened the gate. Good throw, wasn't it?",
-"[boyish, wanting praise]"
-],
-"Heimdall|Kapı on bir nefes açık kaldı.": [
-"The gate held for eleven breaths.",
-"[inhales, carefully even]"
-],
-"Thor|Gördün mü, Tyr? Nefes nefes saymış.": [
-"See that, Tyr? He counted every breath.",
-"[chuckling, flattered]"
-],
-"Thor|Şurada bir yıldız vardı.": [
-"There was a star up there.",
-"[puzzled, smile fading]"
-],
-"Heimdall|Çayın soğuyor.": [
-"Your tea is getting cold.",
-"[inhales, guarded]"
-],
-"Thor|Dönüp bakmadın bile.": [
-"You didn't even look.",
-"[slow, realizing]"
-],
-"Thor|Kaç tane söndü?": [
-"How many have gone out?",
-"[low, tight]"
-],
-"Heimdall|Bu sabah mı?": [
-"This morning?",
-"[barely audible]"
-],
-"Thor|Heimdall. Ne zamandır?": [
-"Heimdall. How long?",
-"[very quiet, dangerous]"
-],
-"Heimdall|Üç sabahtır. Krala söyleyecektim.": [
-"Three mornings. I was waiting to tell the king.",
-"[level, ashamed]"
-],
-"Thor|Tören yarın, ben...": [
-"The crowning's tomorrow, I'll—",
-"[quick, excuse dying]"
-],
-"Tyr|Thor! Göğe bak!": [
-"Thor! The sky!",
-"[sharp, alarmed shout]"
-],
-"Thor|Heimdall. Dön de bak.": [
-"Heimdall. Turn round and look.",
-"[stunned, hard]"
-],
-"Heimdall|Ana Sentineller.": [
-"Mother Sentinels.",
-"[flat, not turning round]"
-],
-"Heimdall|Açıldıkları gökte ışık kalmıyor.": [
-"Where they open, no light is left.",
-"[grave, slow]"
-],
-"Heimdall|Bunlar gölge. Asılları başka bir evrenin Dünya'sında.": [
-"This is only their shadow. They stand over another Earth. In another universe.",
-"[suddenly fast, urgent]"
-],
-"Tyr|Altlarında insan var mı?": [
-"Are there people under them?",
-"[sharp, alarmed]"
-],
-"Heimdall|Her nefeste azalıyorlar.": [
-"Fewer with every breath.",
-"[fast, grim]"
-],
-"Thor|Freya'nın kapısındakiler...": [
-"The ones at Freya's door...",
-"[slow, sinking in]"
-],
-"Thor|Gönder, vurayım.": [
-"Send me. I'll hit them.",
-"[hard, certain]"
-],
-"Heimdall|Acele et, Thor! Savaşmazsan o gök de sönecek!": [
-"Hurry, Thor! Fight them, or that sky goes dark too!",
-"[urgent, loud over wind]"
-],
-"Tyr|Sofra bende. Git!": [
-"I'll mind the table. Go!",
-"[gruff, over the wind]"
-],
-"Thor|Soğumadan dönerim. Söz.": [
-"I'll be back before it's cold. I promise.",
-"[quick, half smiling]"
-],
-"Tyr|Söz verme. Dön.": [
-"Don't promise. Come back.",
-"[gravelly, dead serious]"
-],
-"Heimdall|On bir nefes açık kalır. Boşa harcama.": [
-"It holds for eleven breaths. Do not waste one.",
-"[firm, over wind]"
-],
-"Thor|Dönünce konuşacağız, Heimdall.": [
-"When I'm back, Heimdall, we talk.",
-"[low, a warning]"
-],
-"Tyr|Sandalyen hâlâ ters.": [
-"Your chair's still backwards.",
-"[quiet, not asking]"
-],
-"Thor|Çayım yarım kaldı.": [
-"I hadn't finished my tea.",
-"[dry, unhurried]"
-],
-"Heimdall|Seni oradaki en güçlü sese gönderiyorum. Onu dinle.": [
-"I am sending you to the strongest voice there. Listen to it.",
-"[calm, measured, distant]"
-],
-"Umay|Aşağı bak.": [
-"Look down.",
-"[soft, close]"
-],
-"Thor|Arkamda konuşan kadın kim?": [
-"Who's the woman behind me?",
-"[startled, wary]"
-],
-"Heimdall|Kapı kapanıyor.": [
-"The gate is closing.",
-"[inhales, guarded]"
-],
-"Umay|Yer yaklaşıyor. Bak!": [
-"The ground's close. Look!",
-"[urgent, over the wind]"
-],
-"Thor|Gerek yok. Zaten oraya gidiyorum.": [
-"No need. I'm on my way there.",
-"[dry, weary]"
-],
-"Umay|Burası göğün aynasıydı. Kırdın.": [
-"The sky used this for a mirror. You broke it.",
-"[soft, almost amused]"
-],
-"Thor|Söyleseydin.": [
-"You could've said.",
-"[dry, catching breath]"
-],
-"Umay|Söyledim.": [
-"I did.",
-"[soft, plain]"
-],
-"Thor|Heimdall en güçlü ses dedi. Sen fısıldıyorsun.": [
-"He said the strongest voice. You're whispering.",
-"[amused, looking around]"
-],
-"Umay|Ötekiler sustu.": [
-"The others stopped.",
-"[quiet, very close]"
-],
-"Thor|Sen kimsin?": [
-"Who are you?",
-"[low, joke gone]"
-],
-"Umay|Umay. Elimde bir tek o kaldı.": [
-"Umay. It's all I have left.",
-"[hesitant, soft]"
-],
-"Thor|Adını değil, kim olduğunu sordum.": [
-"That's a name. I asked who.",
-"[gentle, pressing]"
-],
-"Umay|Önce biri gelir. Ardından hepsi. Kalk.": [
-"One comes first. Then all of them. Get up.",
-"[brisk, evasive]"
-],
-"Thor|Bir tane mi? Kalkmaya değmez.": [
-"Just the one? Hardly worth standing up.",
-"[grunting, dry]"
-],
-"Umay|Önce yürü. Dizlerin gıcırdıyor.": [
-"Walk first. Your knees are creaking.",
-"[soft, teasing]"
-],
-"Thor|Dizim değil, tuz o.": [
-"That's the salt. Not my knees.",
-"[sulky, short]"
-],
-"Umay|Şimdi atıl. Düşünme.": [
-"Now, leap. Don't think.",
-"[soft, quick]"
-],
-"Umay|Kapıyı üç kez çal, dördüncüde kır.": [
-"Knock three times. Then break the door.",
-"[close, steady]"
-],
-"Thor|Kapı üstüme yürüyor.": [
-"The door's walking at me.",
-"[grunting, amused]"
-],
-"Umay|Kaldır, tut. Titriyorsun. Kaç yıl oldu?": [
-"Lift. Hold. You're shaking. How many years?",
-"[gentle, curious]"
-],
-"Thor|Kış uzun sürdü.": [
-"It was a long winter.",
-"[dry, weary]"
-],
-"Umay|Gök seni hâlâ tanır mı? Seslen.": [
-"Would the sky still know you? Call it.",
-"[soft, daring him]"
-],
-"Thor|Biz küsüz.": [
-"We're not speaking.",
-"[gruff, short]"
-],
-"Umay|Bir dahakine haber ver. Şimdi fırlat, döner.": [
-"Warn me next time. Now throw it. It comes back.",
-"[shaken, then steady]"
-],
-"Thor|Hep döner. Bana çekmemiş.": [
-"Always does. Doesn't get it from me.",
-"[offhand, then quiet]"
-],
-"Umay|Sıra onda. Kaçma, karşıla.": [
-"Now it swings. Don't run. Meet it.",
-"[close, firm]"
-],
-"Thor|Kaçan kim?": [
-"Who's running?",
-"[stung, short]"
-],
-"Umay|Diz çöktü. Bitir. Çabuk olsun.": [
-"It's kneeling. Finish it. Make it quick.",
-"[quiet, uneasy]"
-],
-"Thor|Kuşlar da mı? Başım dönerse tut beni.": [
-"Birds, too? Catch me if I get dizzy.",
-"[amused, breathless]"
-],
-"Umay|Neyle?": [
-"With what?",
-"[soft, honestly asking]"
-],
-"Umay|Yukarı çık. Oradan her şey görünür.": [
-"Go up. You can see everything from there.",
-"[soft, lifting]"
-],
-"Thor|Oradan her şey küçük görünür.": [
-"Everything looks small from up there.",
-"[warm, careless]"
-],
-"Thor|Ufukta mavi ışıklar var. Şehir mi?": [
-"Blue lights out there. A town?",
-"[easy, curious]"
-],
-"Umay|Artık kimse ışık yakmıyor. Onlar göz. Düşeni duydular.": [
-"Nobody shows a light anymore. Those are eyes. They heard it fall.",
-"[flat, matter-of-fact]"
-],
-"Thor|Şimdi kalktığıma değdi.": [
-"Now that's worth standing up for.",
-"[dry, settling in]"
-],
-"Umay|Göğsüne vurma. Gözüne vur.": [
-"Not the chest. The eye.",
-"[sharp whisper]"
-],
-"Thor|Ne fark eder?": [
-"What's the difference?",
-"[mid-fight, breathless]"
-],
-"Thor|Kül bu. Kim külden asker yapar?": [
-"That's ash. Who makes a soldier out of ash?",
-"[puzzled, uneasy]"
-],
-"Umay|Külün içinde bir ses var.": [
-"There's a voice in the ash.",
-"[hesitant, listening]"
-],
-"Thor|Ne diyor?": [
-"What's it saying?",
-"[quiet, unsure]"
-],
-"Umay|Sabah oldu mu diye soruyor.": [
-"It's asking if it's morning.",
-"[barely a whisper]"
-],
-"Thor|Heimdall. Kim gönderiyor bunları?": [
-"Heimdall. Who's sending these?",
-"[calling up, demanding]"
-],
-"Heimdall|Solunda üç tane daha var.": [
-"Three more. On your left.",
-"[inhales, guarded]"
-],
-"Thor|Onu sormadım.": [
-"That's not what I asked.",
-"[very quiet, flat]"
-],
-"Umay|Üçü de geri çekiliyor. Yer açıyorlar.": [
-"They're backing off, all three. They're making room.",
-"[fast, thinking aloud]"
-],
-"Thor|Neye?": [
-"For what?",
-"[short, alert]"
-],
-"Heimdall|Ana Sentinel'e. Önünde parlayan, dünyanın damarı. Işın oraya inecek.": [
-"A Mother Sentinel. That glow is the world's vein. The beam will strike there.",
-"[calm, faster than usual]"
-],
-"Thor|Vurursa?": [
-"And if it hits?",
-"[short, tense]"
-],
-"Heimdall|On iki bin ocak söner. Damarın üstüne geç.": [
-"Twelve thousand hearths go out. Stand on the vein.",
-"[grave, steady]"
-],
-"Thor|Neden çiçek gibi açılıyor bunlar?": [
-"Why do they open like flowers?",
-"[quiet, drawn in]"
-],
-"Umay|Sen bak. Ne gördüğünü bana anlatma.": [
-"You look. Don't tell me what you see.",
-"[strained, barely holding]"
-],
-"Thor|Umay?": [
-"Umay?",
-"[soft, concerned]"
-],
-"Umay|Kolların titriyor.": [
-"Your arms are shaking.",
-"[close, frightened]"
-],
-"Thor|Titresinler!": [
-"Let them!",
-"[through gritted teeth, loud]"
-],
-"Heimdall|O gözün yerden kalktığını hiç görmemiştim.": [
-"I have never seen one look up from the ground.",
-"[hushed, disbelieving]"
-],
-"Thor|Şimdi gördün.": [
-"You have now.",
-"[winded, breath held]"
-],
-"Umay|Neye bakıyor?": [
-"What's it looking at?",
-"[small, not looking]"
-],
-"Thor|Bana.": [
-"Me.",
-"[barely audible]"
-],
-"Umay|Bir şey söyle, Thor.": [
-"Say something, Thor.",
-"[soft, frightened]"
-],
-"Heimdall|Thor. Saklan!": [
-"Thor. Hide!",
-"[sudden, urgent]"
-],
-"Thor|Ben saklanmam, Heimdall.": [
-"I don't hide, Heimdall.",
-"[dry, stubborn]"
-],
-"Umay|Bir adım at. Dur. Bak, gölgeler de durdu.": [
-"Step. Now stop. So did the shadows.",
-"[slow, testing, precise]"
-],
-"Thor|Daha atmadan kaçtı!": [
-"It moved before I threw!",
-"[startled, breathless]"
-],
-"Umay|Seni ezberlemişler. Bir tek seni.": [
-"They know you by heart. Only you.",
-"[fast, alarmed]"
-],
-"Umay|Bırak dalsın. Son anda çekil.": [
-"Let it dive. Don't be there.",
-"[calm, quick]"
-],
-"Thor|Saklanmıyorum.": [
-"I'm not hiding.",
-"[whispering, out of breath]"
-],
-"Umay|Kimse öyle demedi.": [
-"Nobody said so.",
-"[gentle, amused]"
-],
-"Thor|Geyik buna nasıl dayanıyor?": [
-"How do deer stand this?",
-"[whispering, honest]"
-],
-"Umay|Dayanmıyor. Dinliyor.": [
-"They don't. They listen.",
-"[soft, close]"
-],
-"Thor|Avcı avına bakar, başka yere bakmaz. Bilirim.": [
-"A hunter only sees his prey. I'd know.",
-"[quiet, realizing]"
-],
-"Thor|Çıkıyorum. Bu kez yem benim.": [
-"Right. I'm the deer.",
-"[dry, resolved]"
-],
-"Umay|O gemi durdukça yenisi iner.": [
-"That ship will send more.",
-"[plain, grave]"
-],
-"Thor|Çekiçte güç kalmadı. Beni oraya çıkarmaz.": [
-"Hammer's empty. Can't get up there.",
-"[winded, embarrassed]"
-],
-"Umay|Fırtınan gökte kalmış. Parça parça.": [
-"Your storm's up there. In pieces.",
-"[soft, inviting]"
-],
-"Thor|İlk adımı ben atmam.": [
-"I'm not going first.",
-"[gruff, stubborn]"
-],
-"Umay|O gök, Thor. İnemez. Sen çık.": [
-"It's the sky, Thor. It can't come down.",
-"[soft, patient, amused]"
-],
-"Thor|Geç kaldım! Ama geldim!": [
-"I'm late! But I'm here!",
-"[roaring, joyful]"
-],
-"Umay|Üç kilidi var. Sesinden sayıyorum.": [
-"Three locks. I can hear them.",
-"[concentrating, tense]"
-],
-"Thor|Bakmıyor musun?": [
-"Aren't you looking?",
-"[curious, breathless]"
-],
-"Umay|Soldaki gevşek.": [
-"The left one's loose.",
-"[quick, evasive]"
-],
-"Umay|Altına gir. Aşağı bakmayı bıraktı.": [
-"Get under. It forgot to look down.",
-"[fast, urgent]"
-],
-"Umay|Açıldı. Thor, içeride bir ses...": [
-"Open. Thor, a voice—",
-"[alarmed, cut off]"
-],
-"Thor|Heimdall! Gördün mü bunu?": [
-"Heimdall! Did you see that?",
-"[laughing, breathless, loud]"
-],
-"Sis|Uyu, sabah geliyor karlı dağlardan...": [
-"Sleep, the morning's coming, slow across the snow...",
-"[singing softly, slow lullaby]"
-],
-"Thor|Sen miydin?": [
-"Was that you?",
-"[quiet, smile fading]"
-],
-"Umay|Hayır. Sanmıyorum.": [
-"No. I don't think so.",
-"[hesitant, frightened]"
-],
-"Thor|O susuşu bilirim.": [
-"I know that quiet.",
-"[low, gentle]"
-],
-"Thor|Heimdall. Ninniyi duydun mu?": [
-"Heimdall. Did you hear it?",
-"[calling up, serious]"
-],
-"Heimdall|Düştüğünü gördüm.": [
-"I saw it fall.",
-"[inhales, guarded]"
-],
-"Thor|Duydun mu, dedim.": [
-"I said hear.",
-"[clipped, losing patience]"
-],
-"Umay|Gemi düştü. Şarkı düşmedi. Kuzeye yürüyor.": [
-"The ship fell. The song's walking north.",
-"[clear, tracking the sound]"
-],
-"Heimdall|Kuzeyde bir köy var. On dokuz ocak.": [
-"A village, north. Nineteen hearths.",
-"[calm, measured]"
-],
-"Asena|Ahırımıza yarım gemi düştü. Senin mi?": [
-"Half a ship hit our barn. Yours?",
-"[blunt, curious]"
-],
-"Thor|Öbür yarısı da. Yaralanan var mı?": [
-"Both halves. Anyone hurt?",
-"[dry, then worried]"
-],
-"Asena|Bir inek. Çok kızgın. Bir dahakine aşağı bak.": [
-"One cow. Furious. Look down next time.",
-"[blunt, unimpressed]"
-],
-"Thor|Bakarım. Ben Thor.": [
-"I will. I'm Thor.",
-"[warm, amused]"
-],
-"Asena|Thor içeride. Çorba içiyor.": [
-"Thor's inside. Having soup.",
-"[flat, suspicious]"
-],
-"Thor|Loki.": [
-"Loki.",
-"[long-suffering sigh]"
-],
-"Asena|Memnun oldum, Loki. Odun taşı.": [
-"Hello, Loki. Carry wood.",
-"[brisk, businesslike]"
-],
-"Loki|Beni sen sanmışlar, abi. Hiç bu kadar sevilmemiştin.": [
-"Apparently I'm you. You've never been so loved.",
-"[silky, delighted]"
-],
-"Thor|Beni de sen sandılar. Odun taşıyorum.": [
-"And I'm you. Carrying wood.",
-"[flat, unamused]"
-],
-"Loki|Düzgün taşı, abi. Adım çıkmasın.": [
-"Carry it nicely. I've a reputation.",
-"[silky, wounded dignity]"
-],
-"Thor|Neredeydin?": [
-"Where were you?",
-"[blunt, unamused]"
-],
-"Loki|İşim vardı. Sıkıcı, tamamen yasal bir iş.": [
-"I had a thing. Dull. Entirely legal.",
-"[silky, too innocent]"
-],
-"Thor|Doğruyu söyle, Loki.": [
-"The truth, Loki.",
-"[weary, plain]"
-],
-"Loki|Bir kez söyledim. Güldün.": [
-"I told you once. You laughed.",
-"[light, then flat]"
-],
-"Thor|Ne zaman?": [
-"When?",
-"[quiet, caught off guard]"
-],
-"Loki|Çorban soğuyordu, içtim.": [
-"Your soup was going cold. I drank it.",
-"[bright, evasive]"
-],
-"Asena|İki Thor da sussun. Çocuklar yeni daldı.": [
-"Hush, both Thors. The children are asleep.",
-"[whispering, stern]"
-],
-"Asena|Siz savaş diyorsunuz. Biz gece diyoruz.": [
-"You call this war. We call it night.",
-"[flat, tired]"
-],
-"Asena|Bir kadın geliyor. İz bırakmıyor, kül bırakıyor.": [
-"A woman comes. No tracks, only ash.",
-"[low, matter-of-fact]"
-],
-"Thor|Şarkısını duydum. Umay da duydu.": [
-"I heard her. So did Umay.",
-"[steady, certain]"
-],
-"Asena|Umay mı? Bizde o ad beşik başında söylenir.": [
-"Umay? We say that name over cradles.",
-"[curious, softer]"
-],
-"Asena|Ötekine Cadı Sis diyoruz. Şarkısı hep aynı yerde susuyor.": [
-"This one's the Mist Witch. Always stops at the same word.",
-"[low, wary]"
-],
-"Asena|Tek gözlüler ardından yürüyor. Kuzu gibi.": [
-"The one-eyes follow her like lambs.",
-"[hard, grim]"
-],
-"Asena|Annem bir gece yüzünü görmeye çıktı.": [
-"My mother went to see her face.",
-"[flat, holding it in]"
-],
-"Thor|Adı neydi?": [
-"What was her name?",
-"[quiet, careful]"
-],
-"Asena|“Neydi” deme. Ocağını hiç söndürmedim.": [
-"Don't say 'was.' Her fire's still lit.",
-"[sharp, then small]"
-],
-"Thor|Demek başlarında o var.": [
-"So she leads them.",
-"[relieved, seizing on it]"
-],
-"Thor|Heimdall. Bunları o mu gönderiyor?": [
-"Heimdall. Is she sending them?",
-"[eager, wanting a yes]"
-],
-"Heimdall|On dokuz ocak yanıyor. Köy sağlam.": [
-"Nineteen hearths. All is well.",
-"[inhales, guarded]"
-],
-"Thor|Bunu evet sayıyorum.": [
-"That's a yes.",
-"[grim, satisfied]"
-],
-"Asena|Kapıyı kim açık bıraktı?": [
-"Who left that door open?",
-"[sharp, alert]"
-],
-"Thor|Loki...": [
-"Loki...",
-"[sinking]"
-],
-"Asena|Thor! Oğlanın yatağı boş!": [
-"Thor! The boy's bed is empty!",
-"[shouting, panicked]"
-],
-"Sis|Uyu... Uyu...": [
-"Sleep... Sleep...",
-"[half-spoken lullaby, distant]"
-],
-"Thor|Ocağı söndürme. Getiririm.": [
-"Keep the fire lit. I'll bring him.",
-"[gentle, already moving]"
-],
-"Thor|İzler burada bitiyor.": [
-"The tracks stop here.",
-"[full voice, uneasy]"
-],
-"Umay|Biri onu kucağına almış.": [
-"Someone picked him up.",
-"[flat with dread]"
-],
-"Sis|Yavaş, yavaş. Uyuyan var.": [
-"Softly, softly. Someone's sleeping.",
-"[whispering, singsong]"
-],
-"Umay|Sesi her yerde. Benimki gibi.": [
-"She's everywhere. Like me.",
-"[hesitant, afraid]"
-],
-"Thor|Çocuğu ver!": [
-"Give me the boy!",
-"[loud, sharp, into fog]"
-],
-"Sis|Şşş. Uyuttum onu. Sonunda birini uyuttum.": [
-"Shh. I sang one to sleep. At last.",
-"[scolding whisper, then proud]"
-],
-"Umay|Bakma, dinle. Sahteler şarkı söyleyemez.": [
-"Don't look. Listen. The false ones can't sing.",
-"[fast, urgent]"
-],
-"Sis|Sus. Şarkı bende kalsın.": [
-"Hush. Let me keep the song.",
-"[whispering, pleading]"
-],
-"Sis|Karlı dağlardan... Sonra? Sonra?": [
-"Slow across the snow... And then? And then?",
-"[half-spoken lullaby, then lost]"
-],
-"Sis|O ben değilim. Ben de ben değilim.": [
-"Not me. I'm not me, either.",
-"[whispering, childlike]"
-],
-"Sis|Kalkın, kalkın. Çocuğu uyandıracak.": [
-"Up, up. He'll wake the boy.",
-"[hissing, panicked, fast]"
-],
-"Sis|Bu ışığı tanıyorum.": [
-"I know that light.",
-"[whispering, frozen]"
-],
-"Thor|Herkes tanır.": [
-"Everyone does.",
-"[loud, proud, winded]"
-],
-"Sis|Bir gece üstümüzden geçmişti. Evdeydik.": [
-"It passed over us one night. We were home.",
-"[whispering, remembering]"
-],
-"Sis|Eve dönmek istiyorum.": [
-"I want to go home.",
-"[whispering, near tears]"
-],
-"Sis|Ninninin sonunu unuttum.": [
-"I forgot how the song ends.",
-"[faint, ashamed]"
-],
-"Sis|Sen biliyor musun?": [
-"Do you know it?",
-"[faint, hopeful]"
-],
-"Thor|Hayır.": [
-"No.",
-"[quiet, breaking]"
-],
-"Thor|Kaç kişisiniz?": [
-"How many of you?",
-"[rough, retreating to duty]"
-],
-"Sis|Üç kız kardeş, üç. Hepimiz eksik uyandık.": [
-"Three sisters, three. None of us woke whole.",
-"[faint, drifting]"
-],
-"Sis|Yavaş git, yavaş. Uyanmasın.": [
-"Softly, now. Don't wake him.",
-"[whispering, tender, fading]"
-],
-"Umay|Sabah geliyor karlı dağlardan... Sonra?": [
-"[shaky breath] Slow across the snow... And then?",
-"[half-spoken lullaby, then lost]"
-],
-"Asena|Uyuyor. Cadı üstünü örtmüş.": [
-"He's asleep. The witch tucked him in.",
-"[whispering, bewildered]"
-],
-"Asena|Başka kimse var mı?": [
-"Anyone else?",
-"[whispering, afraid to hope]"
-],
-"Thor|Yok, Asena.": [
-"No, Asena.",
-"[whispering, gentle]"
-],
-"Asena|Tek gözlüler döndü. Yıkık kuleye gidiyorlar.": [
-"The one-eyes turned. To the old tower.",
-"[whispering, hardening]"
-],
-"Thor|Kardeşi oradadır. İki kaldı, sonra biter.": [
-"Her sister's there. Two left, then it's over.",
-"[whispering, needing it true]"
-],
-"Thor|Burası boş. Hani kardeşi buradaydı?": [
-"It's empty. Where's the sister?",
-"[loud, impatient]"
-],
-"Umay|Üçüncü basamağa basma. Gevşektir.": [
-"Mind the third step. It's loose.",
-"[soft, absent-minded]"
-],
-"Thor|Daha önce gelmişsin.": [
-"You've been here before.",
-"[quiet, curious]"
-],
-"Umay|Gelmedim. Ayaklarım biliyor.": [
-"I haven't. My feet just know.",
-"[hesitant, puzzled]"
-],
-"Thor|Ayakların.": [
-"Your feet.",
-"[flat, gentle]"
-],
-"Umay|Sonra konuşuruz. Etrafın doldu.": [
-"Later. You're surrounded.",
-"[quick, closing up]"
-],
-"Umay|Önleri duvar. Arkadan dolan.": [
-"All wall in front. Go round.",
-"[brisk, clear]"
-],
-"Umay|Burada biriyle konuşurdum. Taş, elimin altında ısınırdı.": [
-"I used to talk to someone here. The stone warmed under my hand.",
-"[soft, surprised at herself]"
-],
-"Thor|Kiminle?": [
-"Who?",
-"[quiet]"
-],
-"Umay|Taşlar biliyor. Ben bilmiyorum.": [
-"The stones know. I don't.",
-"[hesitant, small]"
-],
-"Umay|Kalk hadi. Gemi alçalıyor.": [
-"Come on, up. The ship's getting lower.",
-"[brisk, hiding]"
-],
-"Thor|Bir dakika.": [
-"One minute.",
-"[calm, staying put]"
-],
-"Umay|Öyle deme!": [
-"Don't say that!",
-"[sharp, breathless]"
-],
-"Thor|Ne dedim ki?": [
-"What did I say?",
-"[soft, thrown]"
-],
-"Umay|Bilmiyorum. Bir daha deme.": [
-"I don't know. Just don't.",
-"[small, shaken]"
-],
-"Thor|Acele etme. Gelir.": [
-"Don't rush it. It'll come back.",
-"[warm, low]"
-],
-"Umay|Sustun. Senin aklına ne geldi?": [
-"You've gone quiet. What came back to you?",
-"[gentle, very close]"
-],
-"Thor|Cadılar üç taşın önüne siper koymuş. Demek korkuyorlar.": [
-"Shields round three old rocks. The witches are scared.",
-"[brisk, changing the subject]"
-],
-"Umay|Uyandırmayı biliyorum. Nereden bildiğimi sorma.": [
-"I know how to wake them. Don't ask me how.",
-"[steady, uneasy]"
-],
-"Umay|Bunlara vurulmaz. Seslenilir, beklenir.": [
-"You don't hit these. You call, then you wait.",
-"[gentle, firm]"
-],
-"Thor|Vurulanı yok mu bunun?": [
-"Got one I can hit?",
-"[dry, weary]"
-],
-"Umay|Halkada dur. Yıldırımı atma, iste.": [
-"Stand in the ring. Don't throw it. Ask for it.",
-"[close, patient]"
-],
-"Umay|Bu taş inatçıdır. Kibar ol.": [
-"This one's stubborn. Be polite.",
-"[soft, amused]"
-],
-"Thor|Lütfen.": [
-"Please.",
-"[through gritted teeth]"
-],
-"Loki|Vurursun diye kendimle bahse girmiştim. İkimiz de şaşkınız.": [
-"I bet myself you'd hit it. We're both stunned.",
-"[silky, quick, delighted]"
-],
-"Thor|İkiniz de ödeyin.": [
-"Then you both pay.",
-"[deadpan]"
-],
-"Loki|İki taş daha var. Sabrın tükenirse çizmelerin benim.": [
-"Two to go. Lose patience, and I get your boots.",
-"[gleeful, sly]"
-],
-"Umay|Ben burada çok beklerdim.": [
-"I did a lot of waiting here.",
-"[soft, drifting]"
-],
-"Thor|Ben beklemem. Bekletirim.": [
-"I don't wait. I get waited for.",
-"[wry, honest]"
-],
-"Umay|Taşa “yemek hazır” derdim. Taş iletirdi.": [
-"I'd tell it, 'Supper's ready.' The stone passed it on.",
-"[tender, half smiling]"
-],
-"Thor|Yetişir miydi?": [
-"Did they ever make it?",
-"[gentle]"
-],
-"Umay|Üçüncü taş seni bekliyor.": [
-"The third stone's waiting.",
-"[steady, shutting a door]"
-],
-"Umay|Tuttular! Bırak, onlar çeksin.": [
-"They've got it! Let go. Let them pull.",
-"[breathless, thrilled]"
-],
-"Thor|Elimi bile sürmedim. Loki! Çizmeler bende kaldı.": [
-"Never laid a hand on it. Loki! The boots stay mine.",
-"[warm, loud, calling up]"
-],
-"Umay|Gemi düştü, Thor. Çekicin niye hâlâ havada?": [
-"It's down, Thor. Why's your hammer still up?",
-"[light, then stopping cold]"
-],
-"Thor|İndirdim ben onu.": [
-"I put it down.",
-"[slow, wary]"
-],
-"Ayna|İndirdim ben onu.": [
-"I put it down.",
-"[cold, flat, mimicking]"
-],
-"Thor|O lafı ben söyledim.": [
-"I said that.",
-"[short, wary]"
-],
-"Ayna|Kış uzun sürdü. Bunu da sen söyledin. Kaç kış?": [
-"It was a long winter. You said that as well. How many?",
-"[cold, precise, even]"
-],
-"Umay|Sen nasıl vurursan öyle vuruyor.": [
-"It hits the way you hit.",
-"[quick, urgent]"
-],
-"Thor|O zaman beklerim.": [
-"Then I'll wait.",
-"[steady, breathing hard]"
-],
-"Ayna|Acele etme. Gelir.": [
-"Don't rush it. It'll come back.",
-"[mimicking his warmth, hollow]"
-],
-"Ayna|Senin aklına bir kapı geldi. Önünde durdun. Ona söylemedin.": [
-"You remembered a door. You stood outside. You did not tell her.",
-"[cold, precise]"
-],
-"Umay|Hangi kapı, Thor?": [
-"What door, Thor?",
-"[quiet, hurt]"
-],
-"Ayna|Çatlak yanıma bakma.": [
-"[gasps] Do not look at this side.",
-"[first breath, exposed]"
-],
-"Thor|Bu yüze bir kez vurdum ben.": [
-"I've hit that face before.",
-"[hoarse, shaken]"
-],
-"Ayna|Üç kez geldik bu yüzle. Herkes başkasını aradı.": [
-"Three times we came with this face. Everyone sought another.",
-"[proud, wounded, even]"
-],
-"Umay|Thor, çatlağı büyüyor, şimdi...": [
-"Thor, the crack's growing, now—",
-"[close, urgent]"
-],
-"Ayna|Sen konuşma!": [
-"You do not speak!",
-"[sudden shriek, voice splitting]"
-],
-"Ayna|Gözler bende, eller bende. Ses nerede?": [
-"I have the eyes. I have the hands. Where is the voice?",
-"[ragged breaths, lost]"
-],
-"Umay|Thor... Bana bakıyor.": [
-"Thor... she's looking at me.",
-"[whispering, terrified]"
-],
-"Ayna|Sesimi geri ver.": [
-"Give me back my voice.",
-"[pleading, almost a child]"
-],
-"Umay|Pelerinin kırmızıymış. Kimse söylemedi.": [
-"Your cape is red. Nobody told me.",
-"[breathless, wondering]"
-],
-"Thor|Hiç sormadın.": [
-"You never asked.",
-"[warm, tired]"
-],
-"Umay|Yüzünü de görüyorum artık. Kötü saklıyorsun.": [
-"I can see your face now. You hide badly.",
-"[tender, seeing him]"
-],
-"Thor|Bir kaldı.": [
-"One left.",
-"[tight, turning away]"
-],
-"Heimdall|Bir cadı kaldı.": [
-"One witch is left.",
-"[inhales, guarded]"
-],
-"Loki|İşim uzadı. Çizmeler hâlâ senin mi?": [
-"My thing ran long. Still got your boots?",
-"[short breath, plain, tired]"
-],
-"Thor|Benim. Sesin yorgun geliyor.": [
-"Still mine. You sound tired.",
-"[dry, then noticing]"
-],
-"Umay|Gitmiş.": [
-"He's gone.",
-"[soft]"
-],
-"Thor|Hep gider.": [
-"He always is.",
-"[fond, resigned]"
-],
-"Thor|Bu avcı değil. Nöbetçi.": [
-"That's no hunter. That's a guard.",
-"[low, respectful]"
-],
-"Umay|Sıçrarsa altında durma.": [
-"When he jumps, don't be under him.",
-"[dry, quick]"
-],
-"Thor|Arkası boş. Neyi koruyor bu?": [
-"Nothing behind him. What's he guarding?",
-"[breathless, puzzled]"
-],
-"Umay|Önünden çekil, Thor. Bana geliyor.": [
-"Out of his way, Thor. He's coming to me.",
-"[hushed, urgent]"
-],
-"Thor|Çekilmem!": [
-"I won't!",
-"[straining, stubborn]"
-],
-"Umay|Yeter. Geç oldu, eve git.": [
-"That's enough. It's late. Go home.",
-"[tender, tired, certain]"
-],
-"Thor|Silahını indirmişti.": [
-"He'd put it down.",
-"[very low, tight]"
-],
-"Umay|Beni tanıdı, indirdi. Ben onu tanımadım.": [
-"He knew me, so he put it down. I didn't know him.",
-"[quiet, ashamed]"
-],
-"Thor|Bunu üçüncüsü yaptı. Kendi askerine.": [
-"The third sister did that. To her own soldier.",
-"[cold, certain]"
-],
-"Umay|Rüzgâr öbür yana esiyor, Thor.": [
-"The wind's blowing the other way.",
-"[whispering, wondering]"
-],
-"Thor|Eve git demiştin.": [
-"You told him to go home.",
-"[soft, anger gone]"
-],
-"Umay|Avucunu hâlâ açmadın.": [
-"You still haven't opened your hand.",
-"[soft, close]"
-],
-"Thor|Adını sormadım. Hiçbirinin.": [
-"Never asked his name. Or any of theirs.",
-"[low, weary]"
-],
-"Freya|Kardeşin dün buradaydı. Hiç şaka yapmadı.": [
-"Your brother came by. Not one joke.",
-"[gentle, weary]"
-],
-"Thor|O zaman o değildi.": [
-"Then it wasn't him.",
-"[dry, weary]"
-],
-"Freya|Odin geçerken seni de bekledim.": [
-"I waited for you when Odin passed.",
-"[gentle, direct]"
-],
-"Thor|Kapın cereyan yapıyor, Freya.": [
-"There's a draught, Freya.",
-"[flat, looking away]"
-],
-"Freya|Cereyan değil o. İçeri giremiyorlar.": [
-"That's no draught. They can't get in.",
-"[quiet, plain]"
-],
-"Freya|Elindeki Sungur. Okulun kapısında dururdu.": [
-"That's Sungur. He minded the school gate.",
-"[tender, matter-of-fact]"
-],
-"Umay|Sungur amca...": [
-"Old Sungur...",
-"[breath caught, far away]"
-],
-"Freya|Arkandaki sesin defterimde adı yok.": [
-"That voice behind you isn't in my book.",
-"[measured, curious]"
-],
-"Umay|Bu iyi bir şey mi?": [
-"Is that good?",
-"[small, hesitant]"
-],
-"Freya|İlk kez oluyor.": [
-"That never happens.",
-"[gentle, honest]"
-],
-"Thor|Freya. O bir makineydi.": [
-"Freya. He was a machine.",
-"[insisting, suddenly afraid]"
-],
-"Freya|Zırhı öyleydi. Kendisi çoktan ölmüştü.": [
-"His armour was. He was long dead.",
-"[slow, kind]"
-],
-"Thor|Biri sabah oldu mu diye sormuştu.": [
-"One of them asked if it was morning.",
-"[low, remembering]"
-],
-"Thor|Bilmiyordum.": [
-"I didn't know.",
-"[barely audible]"
-],
-"Freya|Onları sen öldürmedin. Geç kaldın, o kadar.": [
-"You didn't kill them. You were only late.",
-"[gentle, no blame]"
-],
-"Thor|Heimdall. Kaç kişiler?": [
-"Heimdall. How many?",
-"[low, tight]"
-],
-"Heimdall|Saymadım.": [
-"I did not count.",
-"[inhales, guarded]"
-],
-"Thor|Sen attığım adımı bile sayarsın.": [
-"You count my footsteps.",
-"[flat, quiet]"
-],
-"Thor|Sana iki cadı yolladım. Üçüncüsü nerede?": [
-"I sent you two witches. Where's the third?",
-"[hard, businesslike]"
-],
-"Freya|Bana tek bir kadın geldi. İki kez, ikisinde de yarım.": [
-"I got one woman. Twice. Half each time.",
-"[calm, puzzled]"
-],
-"Thor|Bunu kalan yarısı yaptı, Freya.": [
-"The rest of her did this, Freya.",
-"[hard, certain]"
-],
-"Freya|Cadılar yolu gösterir, Thor. Yolu yapmaz.": [
-"Witches show the road, Thor. They don't build it.",
-"[quiet, deliberate]"
-],
-"Thor|Nerede?": [
-"Where?",
-"[impatient, brushing past]"
-],
-"Freya|Önce bunlar. Kapıyı bulamıyorlar.": [
-"Them first. They can't find the door.",
-"[firm, tired]"
-],
-"Freya|Çekici bırak. İki elin de lazım.": [
-"Leave the hammer. You'll need both hands.",
-"[gentle, final]"
-],
-"Freya|Gölge, sıkı tutulanı alamaz. Işığı göğsüne bastır, yürü.": [
-"Shadows can't take what's held tight. Walk.",
-"[calm, guiding]"
-],
-"Thor|Bu daha hafif.": [
-"This one's lighter.",
-"[puzzled, soft]"
-],
-"Umay|Çocuk o. Yavaş yürü.": [
-"That's a child. Go slow.",
-"[tender, close]"
-],
-"Thor|Keçi mi bu?": [
-"Is it a goat?",
-"[gentle, earnest]"
-],
-"Umay|“Keçi değil, at. Arkadaşımın. Geri götürür müsün?” diyor.": [
-"'A horse,' he says. 'My friend's. Will you take it back?'",
-"[warm, amused]"
-],
-"Thor|Evi neredeymiş?": [
-"Where's the house?",
-"[warm, low]"
-],
-"Umay|Penceresinde kırmızı bir çiçek varmış.": [
-"There's a red flower in the window.",
-"[soft, relaying]"
-],
-"Umay|Her sabah su ister.": [
-"It needs water every morning.",
-"[absent, tender]"
-],
-"Thor|Bunu çocuk mu söyledi?": [
-"Did he say that?",
-"[quiet, careful]"
-],
-"Umay|Kapı sağında kaldı.": [
-"The door's on your right.",
-"[too quick, guarded]"
-],
-"Umay|Geçmiyor. Söz bekliyor.": [
-"He won't go in. He wants your word.",
-"[hushed, close]"
-],
-"Thor|Söz. Bulurum o evi.": [
-"You have my word. I'll find it.",
-"[quiet, solemn]"
-],
-"Freya|Kapım titriyor. Cam Krater'i kazıyorlar. O kadının kalanı da orada.": [
-"My door's shaking. They're digging the crater. The rest of her's there.",
-"[alarmed, contained]"
-],
-"Freya|Çekicini al. Külünü sildim.": [
-"Take your hammer. I wiped the ash off.",
-"[gentle, weary]"
-],
-"Umay|Son gemi kök salmış. Kalmaya gelmiş.": [
-"The last ship's taken root. To stay.",
-"[uneasy, clear]"
-],
-"Thor|Bir.": [
-"One.",
-"[under his breath]"
-],
-"Umay|Matkap mı sayıyorsun?": [
-"Counting the drills?",
-"[curious, close]"
-],
-"Thor|Zırhların içindekileri. Biri saysın.": [
-"The people. Somebody should.",
-"[low, plain]"
-],
-"Umay|Arkan kalabalık.": [
-"Crowd behind you.",
-"[quick, urgent]"
-],
-"Umay|Kapıyı buluyorlar, Thor.": [
-"They're finding the door.",
-"[wondering, almost glad]"
-],
-"Thor|On dört. Hepsi çıktı.": [
-"Fourteen. All out.",
-"[spent, quiet]"
-],
-"Umay|Kulesi aynı, taşları aynı. Ama benim toprağım değilmiş.": [
-"Same tower, same stones. Not my soil.",
-"[hesitant, lost]"
-],
-"Thor|Neresi peki?": [
-"Then where?",
-"[gentle, low]"
-],
-"Umay|Bilsem giderdim.": [
-"If I knew, I'd go.",
-"[small, honest]"
-],
-"Umay|Camda yazı beliriyor. “Geç kaldın. Otur.”": [
-"The glass is writing. 'You're late. Sit.'",
-"[puzzled, reading slowly]"
-],
-"Thor|Sen bunu okuyabiliyor musun?": [
-"You can read that?",
-"[wary, quiet]"
-],
-"Umay|Sana diyor.": [
-"It means you.",
-"[deadpan, evasive]"
-],
-"Umay|Kılıcı tebeşir gibi tutuyor.": [
-"He holds that blade like chalk.",
-"[puzzled, almost fond]"
-],
-"Umay|“Aynı cevap iki kez sayılmaz” yazdı.": [
-"He wrote, 'Never the same answer twice.'",
-"[quick, reading aloud]"
-],
-"Thor|Önce çekiç, sonra yıldırım. Peki, hocam.": [
-"Hammer, then lightning. Yes, teacher.",
-"[respectful, out of breath]"
-],
-"Umay|Soru yazdı: “Yedi kere sekiz?”": [
-"He asks, 'Seven times eight?'",
-"[quick, reading aloud]"
-],
-"Thor|Elli dört.": [
-"Fifty-four.",
-"[straining, sure of it]"
-],
-"Umay|Elli altı. O da hep yanlış söylerdi.": [
-"Fifty-six. She never got it either.",
-"[fond, unguarded]"
-],
-"Thor|O da mı elli dört derdi?": [
-"She said fifty-four, too?",
-"[gentle, half smiling]"
-],
-"Umay|Sesi aklımda. Yüzü yok.": [
-"I have the voice. Not the face.",
-"[breath catching]"
-],
-"Umay|Yoklama yapıyor. Hep aynı adı yazıyor.": [
-"Roll call. He keeps writing one name.",
-"[slow, very quiet]"
-],
-"Thor|Oku.": [
-"Read it.",
-"[gentle, low]"
-],
-"Umay|Okuyamıyorum.": [
-"I can't.",
-"[barely a whisper]"
-],
-"Thor|Silik mi?": [
-"Is it faded?",
-"[careful, soft]"
-],
-"Umay|Değil.": [
-"No.",
-"[breaking]"
-],
-"Thor|Burada.": [
-"Here.",
-"[clear, gentle]"
-],
-"Umay|Yanına “geldi” yazdı.": [
-"He's marked it. 'Present.'",
-"[trembling, relieved]"
-],
-"Thor|Ders bitti, hocam. Çocuklar eve gitti.": [
-"Class is over, teacher. The children went home.",
-"[warm, quiet, respectful]"
-],
-"Thor|On beş.": [
-"Fifteen.",
-"[hoarse, under his breath]"
-],
-"Umay|Cam ısınıyor. Biri kızmış.": [
-"The glass is warming. Someone's angry.",
-"[wary, low]"
-],
-"Kor|Geldin. İki kardeş geç.": [
-"You came. Two sisters late.",
-"[hoarse, daring him]"
-],
-"Thor|Sungur'u sen söndürdün.": [
-"You put out Sungur.",
-"[low, tight]"
-],
-"Kor|Hepsi söner. Ben sönmem.": [
-"They all go out. I don't.",
-"[hoarse, bitter]"
-],
-"Umay|Kızınca sola yatarız. Sağdan gir.": [
-"We lean left when we're angry. Go right.",
-"[close, quick]"
-],
-"Umay|Vurma, dur! ...Neye kızdık biz?": [
-"No, don't! ...What are we so angry about?",
-"[sharp, then afraid]"
-],
-"Kor|Sen unuttun, ben yanıyorum.": [
-"You forgot. So I burn.",
-"[hoarse, burning]"
-],
-"Thor|Anlat ona. Beklerim.": [
-"Tell her. I'll wait.",
-"[quiet, gentle]"
-],
-"Kor|Bağırdık. Kimse...": [
-"We screamed. Nobody...",
-"[small, remembering, choked]"
-],
-"Kor|Vur! Bir daha uyanmak istemiyorum!": [
-"Do it! I don't want to wake again!",
-"[raw shout, breaking]"
-],
-"Thor|Bitti. Uyu artık.": [
-"It's done. Sleep now.",
-"[low, kind]"
-],
-"Kor|Bitti mi sanıyorsun?": [
-"You think it's done?",
-"[dry rasp, almost laughing]"
-],
-"Umay|...geliyor karlı dağlardan...": [
-"...coming, slow across the snow...",
-"[singing softly, slow lullaby]"
-],
-"Kor|Işığı...": [
-"Leave the...",
-"[half-spoken lullaby, last breath]"
-],
-"Umay|Yumruğumu sıktım, Thor. Kime, bilmiyorum.": [
-"I've made a fist. I don't know who for.",
-"[shaken, quiet anger]"
-],
-"Umay|Ana Sentinel açılıyor. Kapanmadan gir.": [
-"Mother Sentinel's opening. Go.",
-"[tense, looking away]"
-],
-"Thor|Sen bakma. Anlatmam.": [
-"Don't look. I won't tell you.",
-"[warm, dry]"
-],
-"Thor|Üç gemi, üç kız kardeş. Bitti.": [
-"[laughs] Three ships. Three sisters. Done.",
-"[breathless, relieved]"
-],
-"Thor|Heimdall! Tyr'e söyle, ocağı yaksın.": [
-"Heimdall! Tell Tyr, kettle on!",
-"[loud, laughing, calling up]"
-],
-"Umay|Hâlâ yürüyorlar.": [
-"They're still walking.",
-"[flat, dread rising]"
-],
-"Thor|Ninni sustu. Neyin peşindeler bunlar?": [
-"Song's over. What are they following?",
-"[smile fading, low]"
-],
-"Umay|Yukarı bak.": [
-"Look up.",
-"[barely a whisper]"
-],
-"Thor|İki. Beş. Dokuz...": [
-"Two. Five. Nine...",
-"[counting, losing breath]"
-],
-"Thor|Onlar değilmiş. Ben üçünü de...": [
-"It was never them. And I...",
-"[hollow, voice dropping]"
-],
-"Thor|Heimdall! Kim gönderiyor bunları! Kim...": [
-"Heimdall! Who's sending them? Who—",
-"[shouting at the sky]"
-],
-"Heimdall|Eve gel. Şimdi.": [
-"Come home. Now.",
-"[urgent, voice cracking]"
-],
-"Tyr|Çayı boş ver. Koş!": [
-"Never mind the tea. Run!",
-"[gravelly, sudden shout]"
-],
-"Umay|Kapıyı ben tutarım. Duymam gerek.": [
-"I'll hold the gate. I need to hear.",
-"[quiet, hard]"
-],
-"Loki|Çayına dokunmadım. Durum o kadar kötü.": [
-"I didn't touch your tea. That's how bad it is.",
-"[dry, no smile]"
-],
-"Tyr|Soğudu. Bu kez ısıtmadım.": [
-"It went cold. I let it.",
-"[gravelly, low]"
-],
-"Thor|Kim, Heimdall? Bu kez bana bak.": [
-"Who, Heimdall? Look at me this time.",
-"[low, controlled]"
-],
-"Loki|Söyle. Yoksa ben söylerim.": [
-"Tell him. Or I will.",
-"[plain, firm]"
-],
-"Heimdall|Adı Viktor. Bir yıldızı ısıtmaya çalışıyordu.": [
-"His name is Viktor. He was trying to warm a star.",
-"[inhales, heavy]"
-],
-"Loki|Sentinelleri de cadıları da o gönderiyor. Her evrene.": [
-"Sentinels, witches. He sends them to every world.",
-"[plain, no smile]"
-],
-"Thor|Sen nereden biliyorsun?": [
-"How do you know?",
-"[sharp]"
-],
-"Loki|İşim buydu. Yolu yapanı arıyordum.": [
-"That was the thing, Thor. Who built the road.",
-"[quiet, unadorned]"
-],
-"Loki|Zırhlı bir adam. Masasında üç bardak vardı.": [
-"A man in armour. Three cups on his table.",
-"[low, seeing it again]"
-],
-"Loki|İkisi hiç kullanılmamış. Onlara “Geciktiniz” dedi.": [
-"Two, never used. He told them, 'You're late.'",
-"[slow, shaken]"
-],
-"Tyr|Gelemeyecek olana da konur.": [
-"You pour for the ones who can't come, too.",
-"[gravelly, tender]"
-],
-"Heimdall|Evrenlere hastalık diyor. Hepsini söndürüyor. Cadıları ölünce hızlandı.": [
-"He calls the worlds a disease. He is ending them. Faster now.",
-"[measured, grim]"
-],
-"Thor|Demek canavar. İyi. Avlamayı bilirim.": [
-"A monster. Good. I know how to hunt those.",
-"[relieved, grim]"
-],
-"Heimdall|Bilirsin. On beş kez anlattın.": [
-"You do. You told us fifteen times.",
-"[very quiet]"
-],
-"Thor|O gece mi?": [
-"That night?",
-"[small, wary]"
-],
-"Heimdall|Deneyi tutuyordu. Az kalmıştı.": [
-"His experiment was working. So close.",
-"[steady, clear, narrating]"
-],
-"Tyr|Yalnız mıydı?": [
-"Was he alone?",
-"[gravelly, soft]"
-],
-"Heimdall|Karısı yanındaydı. Bir de kızları. Sekiz yaşında.": [
-"His wife was there. Their girl. She was eight.",
-"[measured, giving way]"
-],
-"Heimdall|Kahramanlar geçti göğünden. Kapıyı ben açtım.": [
-"Then heroes crossed his sky. I opened the gate.",
-"[faster, forcing it out]"
-],
-"Thor|Tek yıldırım attım. Güzel atıştı... Güldüm.": [
-"I threw one bolt. Good throw... I laughed.",
-"[storyteller's pride, then dying]"
-],
-"Heimdall|Nereye düştü diye sormuştun, Tyr. Buraya.": [
-"You asked where it landed, Tyr. Here.",
-"[flat, no breath left]"
-],
-"Tyr|Kaçı çıktı o evden?": [
-"How many walked out?",
-"[gravelly, near whisper]"
-],
-"Heimdall|Bir kişi.": [
-"One.",
-"[barely voiced]"
-],
-"Thor|Yalan de, Loki.": [
-"Say it's a lie, Loki.",
-"[quiet, pleading]"
-],
-"Loki|Bu kez değil.": [
-"Not this time.",
-"[soft, plain]"
-],
-"Thor|Kızın adı ne?": [
-"What's the girl's name?",
-"[barely voiced]"
-],
-"Heimdall|Adı...": [
-"Her name was...",
-"[voice failing]"
-],
-"Umay|Lale.": [
-"Lale.",
-"[small, astonished, tender]"
-],
-"Umay|Camdaki ad. Okuyamamıştım.": [
-"That name. On the glass.",
-"[barely a whisper]"
-],
-"Thor|Gemiler çiçek gibi açılıyordu. Sen bakamadın.": [
-"Tulip. The way the ships open. You couldn't look.",
-"[slow, turning to her voice]"
-],
-"Heimdall|O evden bir de ses çıktı. Arkanda konuşan kadın, Viktor'un karısı.": [
-"And one voice. The woman behind you. His wife.",
-"[slow, ashamed]"
-],
-"Thor|Umay...": [
-"Umay...",
-"[breath, turning]"
-],
-"Umay|Kiminle konuşuyordun, demiştin. Onunlaymış.": [
-"You asked me who. It was him.",
-"[very small, remembering him]"
-],
-"Thor|Kim gönderiyor, dedim. “Solunda üç tane daha var” dedin.": [
-"I asked who. You said, 'Three more. On your left.'",
-"[dangerously low]"
-],
-"Thor|Kaç kişiler dedim, sen...": [
-"I asked how many, and you—",
-"[louder, shaking]"
-],
-"Heimdall|Otuz bin. Hepsi onun halkı. Saymıştım.": [
-"Thirty thousand. All his people. I counted.",
-"[broken, honest]"
-],
-"Thor|Biliyordun!": [
-"You knew!",
-"[roaring]"
-],
-"Heimdall|Sen bakmadın. Ben baktım.": [
-"You didn't look. I did.",
-"[cracked, not defending]"
-],
-"Heimdall|Bir pencerede ışık vardı. Kırmızı bir çiçek. Sustum.": [
-"One lit window. A red flower. I said nothing.",
-"[quiet, breaking]"
-],
-"Umay|Bağırdık, Thor. Aşağıya niye bakmadın?": [
-"We screamed, Thor. Why didn't you look down?",
-"[anger, cracked, not loud]"
-],
-"Thor|Evde durulacak gece değildi. Odin ölüyordu.": [
-"It was no night to stay home. Odin was dying.",
-"[flat, the boast gone]"
-],
-"Thor|Bakmadım, Umay.": [
-"I didn't look, Umay.",
-"[breaking, no excuse left]"
-],
-"Tyr|Kurda yalan söyledik. Isırırken elimi çekmedim.": [
-"We lied to the wolf. When he bit, I didn't pull back.",
-"[gravelly, slow]"
-],
-"Tyr|Haklıydı. Her bahar et bırakırım. Hiç yemedi.": [
-"He had the right. I still leave him meat. He won't eat.",
-"[gravelly, plain]"
-],
-"Thor|Heimdall. Tyr. Loki. Beni Viktor'un yanına gönderin.": [
-"Heimdall. Tyr. Loki. Send me to Viktor.",
-"[low, decided]"
-],
-"Loki|Vurmaya mı?": [
-"To hit him?",
-"[soft, testing]"
-],
-"Thor|Yüzüne bakmaya. Kızının atı bende.": [
-"To look him in the face. I have her horse.",
-"[quiet, certain]"
-],
-"Tyr|Heimdall. O kapı niye hâlâ açık?": [
-"Heimdall. Why's that gate still open?",
-"[slow, uneasy]"
-],
-"Umay|Kapıyı ben tuttum. Duymam gerekiyordu.": [
-"I held the gate. I had to hear.",
-"[quiet, not sorry]"
-],
-"Heimdall|Ben de saymayı unuttum.": [
-"And I forgot to count.",
-"[low, ashamed]"
-],
-"Heimdall|İzini sürüp geldiler, Thor. Hepsi.": [
-"They all followed you in, Thor.",
-"[grave, quickening]"
-],
-"Loki|Kapıyı bu kez ben açık bırakmadım. Biri bunu yazsın.": [
-"For once, the door wasn't me. Write that down.",
-"[dry, out of breath]"
-],
-"Thor|O zaman sen kapat.": [
-"Then you shut it.",
-"[gruff, half smiling]"
-],
-"Tyr|Ocak da açık. Çabuk olalım.": [
-"Kettle's on, too. Let's be quick.",
-"[gravelly, dry]"
-],
-"Thor|Solumda kaç tane?": [
-"My left?",
-"[fighting, short breath]"
-],
-"Heimdall|Üç.": [
-"Three.",
-"[loud, fast]"
-],
-"Thor|Sağımda?": [
-"My right?",
-"[fighting, short breath]"
-],
-"Heimdall|Sağında ben varım.": [
-"Me.",
-"[steady, certain]"
-],
-"Thor|İyi. Orada kal.": [
-"Good. Stay there.",
-"[gruff, softening]"
-],
-"Tyr|Dört bardak çıkardım.": [
-"I've set out four cups.",
-"[gravelly, casual]"
-],
-"Thor|Ben kalmıyorum, Tyr.": [
-"I'm not staying, Tyr.",
-"[gentle, reluctant]"
-],
-"Tyr|Duydum. Dört bardak.": [
-"I heard you. Four cups.",
-"[warm, stubborn]"
-],
-"Umay|Ben Lale'nin annesiyim! Geç oldu, hadi eve!": [
-"I'm Lale's mother! It's late! Come home!",
-"[calling out loud, voice shaking]"
-],
-"Thor|Duranlara vurmam.": [
-"I won't hit them standing still.",
-"[low, firm]"
-],
-"Loki|Vurma o zaman. İp getirdim.": [
-"Then don't. I brought string.",
-"[quick, bright]"
-],
-"Loki|Bu düğümden ben bile çıkamam. Üç gün asılı kaldım.": [
-"I hung in this knot three days. Me.",
-"[silky, boasting]"
-],
-"Thor|Üç gün mü? Ben neredeydim?": [
-"Three days? Where was I?",
-"[amused, then uneasy]"
-],
-"Loki|Yoldasındır, dedim.": [
-"On your way, I assumed.",
-"[light, looking away]"
-],
-"Umay|Bu beni duymuyor. Viktor bilerek sağır etmiş.": [
-"This one can't hear me. He made sure.",
-"[hurt, wary]"
-],
-"Thor|O zaman bana baksın.": [
-"Then look at me.",
-"[low, dangerous]"
-],
-"Heimdall|İz iki yöne de gider.": [
-"A trail runs both ways.",
-"[measured, out of breath]"
-],
-"Thor|Viktor'a. Loki, sen nasıl girmiştin?": [
-"To Viktor. Loki, how did you get in?",
-"[quiet, already leaving]"
-],
-"Loki|Sinek olarak. Sen sığmazsın.": [
-"As a fly. You won't fit.",
-"[dry, matter-of-fact]"
-],
-"Thor|Ben kapıdan girerim.": [
-"I'll use the door.",
-"[dry, grim]"
-],
-"Heimdall|Yol yirmi nefes. Kapı on birde kapanır. Biri tutmazsa.": [
-"Twenty breaths to cross. The gate shuts at eleven, unless held.",
-"[heavy, spelling it out]"
-],
-"Loki|Kalan dokuz nefes benim.": [
-"The other nine breaths are mine.",
-"[light, too casual]"
-],
-"Thor|Sen mi? Kapı mı tutacaksın?": [
-"You? Hold a door?",
-"[dry, amused]"
-],
-"Loki|Ömrümde kapı kapatmadım. Benden iyisini bulamazsın.": [
-"Never shut one in my life. Who better?",
-"[breezy, grinning]"
-],
-"Thor|Söz vermiyorum, Tyr. Öğrendim.": [
-"No promises, Tyr. I've learned.",
-"[warm, dry]"
-],
-"Tyr|Ver. Bir elim daha var.": [
-"Make one. I've still got a hand to lose.",
-"[gravelly, tender]"
-],
-"Umay|Çekici indir. Benim.": [
-"Put it down. It's only me.",
-"[soft, afraid]"
-],
-"Thor|O yüze üç kez vurdum.": [
-"I hit that face three times.",
-"[quiet, breaking]"
-],
-"Umay|Üçünü de hissettim. Seni affetmedim. Yine de geliyorum.": [
-"I felt all three. I haven't forgiven you. I'm coming anyway.",
-"[clear, unsoftened]"
-],
-"Thor|Say, Heimdall. Sesini duyayım.": [
-"Count, Heimdall. Let me hear you.",
-"[low, gentle]"
-],
-"Heimdall|Bir.": [
-"One.",
-"[deep, moved]"
-],
-"Loki|Son bahis, çizmelerine. Sen dönene dek tutarım.": [
-"Last bet, for the boots. I hold till you're back.",
-"[playful, thin]"
-],
-"Thor|Ya kaybedersen?": [
-"And if you lose?",
-"[teasing, then careful]"
-],
-"Loki|Ödeyecek kimse kalmaz.": [
-"Then nobody's left to pay.",
-"[smiling, quieter]"
-],
-"Heimdall|On bir.": [
-"Eleven.",
-"[tense, loud, clear]"
-],
-"Loki|Kapı kendi duruyor. Git.": [
-"It's holding itself. Go.",
-"[strained, audible breath]"
-],
-"Thor|Yalan söylüyorsun.": [
-"You're lying.",
-"[soft, knowing]"
-],
-"Loki|Söylüyorum. Git.": [
-"I am. Go.",
-"[plain, breathless]"
-],
-"Heimdall|On iki. On üç.": [
-"Twelve. Thirteen.",
-"[voice cracking]"
-],
-"Loki|Babam o gece seni sordu. Yalan söylemedim.": [
-"Father asked for you that night. That was no lie.",
-"[quiet, plain]"
-],
-"Thor|İnandım, kardeşim.": [
-"I believe you, brother.",
-"[thick, barely voiced]"
-],
-"Thor|İşin yok mu senin?": [
-"Don't you have a thing to get to?",
-"[forced joke, voice cracking]"
-],
-"Loki|İşim var.": [
-"This is the thing.",
-"[calm, at peace]"
-],
-"Heimdall|Otuz beş. Otuz altı.": [
-"Thirty-five. Thirty-six.",
-"[distant, fading]"
-],
-"Thor|Loki!": [
-"Loki!",
-"[roaring]"
-],
-"Viktor|Kapıyı bu kez çalarak geldin.": [
-"This time, you knocked.",
-"[calm, courteous, close]"
-],
-"Heimdall|Keçin kapıdan geçti. On birinci nefeste.": [
-"Your goat slipped out. Eleventh breath.",
-"[deadpan, measured]"
-],
-"Heimdall|Evde. Perdeyi yedi, şimdi kapıya bakıyor.": [
-"It ate the curtain. Now it watches the door.",
-"[dry, softening]"
-],
-"Loki|Kırk saniye, iki Sentinel. Ortada çizmelerin var.": [
-"Forty seconds, two Sentinels. Your boots.",
-"[quick, gleeful]"
-],
-"Thor|Ben kazanırsam?": [
-"And if I win?",
-"[flat, suspicious]"
-],
-"Loki|Çizmelerin sende kalır.": [
-"You keep your boots.",
-"[silky, generous]"
-],
-"Loki|Bu ısınma turuydu, abi. Sonrakine sayalım.": [
-"Practice round. Again?",
-"[silky, too innocent]"
-],
-"Freya|Üç çan susmuş. Geç kalan, yolunu onlarla bulurdu.": [
-"Three quiet bells. They led the late ones home.",
-"[gentle, weary]"
-],
-"Freya|Kocam için çalardım. Hâlâ gelmedi.": [
-"I rang them for my husband. He's late.",
-"[soft, matter-of-fact]"
-],
-"Loki|Otuz saniye. Saçının teli bile oynamayacak.": [
-"Thirty seconds. Not a hair out of place.",
-"[teasing, fast]"
-],
-"Thor|Rüzgâr var.": [
-"It's windy.",
-"[deadpan]"
-],
-"Loki|Rüzgâr vardı. Bunu sayamam.": [
-"There was wind. Doesn't count.",
-"[mock solemn]"
-],
-"Freya|Üç taş, üç ad. Yandıkları sırayla uyandır.": [
-"Three stones. Wake them in order.",
-"[calm, low]"
-],
-"Freya|Üçü de yazıldı. Defterde bir satır hâlâ boş.": [
-"Three names in my book. One line stays empty.",
-"[weary, thoughtful]"
-],
-"Heimdall|Öteki de atladı. Kardeşinin peşinden.": [
-"The other went after its brother.",
-"[deadpan, resigned]"
-],
-"Heimdall|İkisi de evde. Sırt sırta uyuyorlar.": [
-"Both home. They sleep back to back.",
-"[quiet, warm]"
-],
-"Heimdall|Camda üç yolcu var. Kapılarını ben açtım.": [
-"Three travellers in the glass. I opened their doors.",
-"[inhales, guarded]"
-],
-"Thor|Sen her şeyi görürsün. Bunları görmedin mi?": [
-"You see everything. You missed three?",
-"[puzzled, half joking]"
-],
-"Heimdall|Eve vardılar. Sonuna kadar baktım.": [
-"They are home. I watched to the end.",
-"[calm, relieved]"
-],
-"Loki|Üç kez kusursuz sıyrıl. Çizmeler hâlâ ortada.": [
-"Three clean escapes. Boots on the table.",
-"[bright, conspiratorial]"
-],
-"Thor|Ayağımdalar.": [
-"They're on my feet.",
-"[deadpan, weary]"
-],
-"Loki|Fena değil. Ailede en iyi kaçan benim sanıyordum.": [
-"Not bad. I thought I was the one who runs.",
-"[light, then flat]"
-],
-"Loki|Artık benimler. Sende dursun, taşıması zor.": [
-"Mine now. Keep them on. I hate carrying.",
-"[lazy, triumphant]"
-],
-"Umay|O masayı ben seçmiştim.": [
-"I chose that table.",
-"[small breath, far away]"
-],
-"Thor|Konuş onunla.": [
-"Talk to him.",
-"[under his breath]"
-],
-"Umay|Bu yüzle olmaz. Beni onlardan biri sanır.": [
-"Not with this face. He'll think I'm one of them.",
-"[whispering, stepping back]"
-],
-"Viktor|Oraya oturma. O sandalye dolu.": [
-"Not that chair. It is taken.",
-"[calm, courteous, low]"
-],
-"Viktor|Lale çayı ılık içer. Bekletiyorum.": [
-"Lale likes her tea lukewarm.",
-"[calm, matter of fact]"
-],
-"Viktor|On bir nefes. Göğüm o kadar açık kaldı.": [
-"Eleven breaths. My sky stood open.",
-"[cold, precise, low]"
-],
-"Viktor|O gece aşağı baktın mı?": [
-"That night. Did you look down?",
-"[quiet, exact]"
-],
-"Thor|...Hayır.": [
-"...No.",
-"[low, no excuse]"
-],
-"Viktor|Teşekkür ederim. Ötekiler yalan söyledi.": [
-"Thank you. The others lied.",
-"[sincere, very quiet]"
-],
-"Thor|Viktor, ben...": [
-"Viktor, I—",
-"[low, reaching]"
-],
-"Viktor|Sen kötü biri değilsin, misafir. Bir belirtisin.": [
-"You are no villain, guest. A symptom.",
-"[cold, polite, diagnosing]"
-],
-"Viktor|Çoklu evren bir hastalık. Yok edilmesi gerekiyor!": [
-"The multiverse is a disease. It must be destroyed!",
-"[cold, hard, final]"
-],
-"Thor|Masanın yanında olmaz.": [
-"Not near the table.",
-"[quiet, firm]"
-],
-"Viktor|Güzel yıldırım. O geceki gibi.": [
-"A fine bolt. Just like that night.",
-"[icy, almost admiring]"
-],
-"Thor|Bu zırhı üç kız kardeşte de gördüm.": [
-"Three sisters wore that armour.",
-"[breathless, low]"
-],
-"Viktor|Üşüyorlardı.": [
-"They were cold.",
-"[flat, a hint of tenderness]"
-],
-"Umay|Yorulunca omzu düşer. Hep düşerdi.": [
-"He drops that shoulder when he's tired.",
-"[fond, knowing him]"
-],
-"Umay|Yavaş. Canı yanıyor.": [
-"Easy. You're hurting him.",
-"[slips out, tender]"
-],
-"Viktor|Sustur o sesi. Sungur'u onun yüzünden söndürdüm.": [
-"Silence that voice. I put out Sungur for it.",
-"[controlled, breath held]"
-],
-"Thor|Ben getirmedim. Kendi geldi.": [
-"I didn't bring her. She came.",
-"[quiet, plain]"
-],
-"Viktor|Üç kez külden çağırdım onu. Hiçbiri o değildi.": [
-"Three times I called her. It was never her.",
-"[low, weary, certain]"
-],
-"Thor|Aşağı bakmadım, Viktor. Özür dilerim.": [
-"I never looked down, Viktor. I'm sorry.",
-"[quiet, breaking]"
-],
-"Viktor|Bunu kimse söylemedi. Üç yüz on iki gökte.": [
-"Nobody said that. In three hundred and twelve skies.",
-"[slow, stunned, counting]"
-],
-"Viktor|İşe yaramıyor.": [
-"It does not work.",
-"[puzzled, very small]"
-],
-"Viktor|Umay “Kapat” dedi. Ben de ona...": [
-"Umay said, turn it off. And I told her—",
-"[controlled, breath catching]"
-],
-"Thor|Ona ne dedin?": [
-"Told her what?",
-"[gentle, low]"
-],
-"Viktor|Çekicini al, misafir.": [
-"Pick up your hammer, guest.",
-"[cold again, clipped]"
-],
-"Umay|Elim kapıdaydı. Bekledim.": [
-"My hand was on the door. I waited.",
-"[inward, remembering]"
-],
-"Viktor|Hangimizden özür diledin?": [
-"Sorry to which of us?",
-"[cold, from all sides]"
-],
-"Viktor|Hastalık sensin, Thor! Bütün evrenleri temizleyeceğim!": [
-"You are the sickness, Thor! I will cleanse every universe!",
-"[shouting, burning with conviction]"
-],
-"Thor|Evler temizlenmez, Viktor! Yaşanır!": [
-"You don't cleanse a home, Viktor! You live in it!",
-"[shouting back, breathless]"
-],
-"Viktor|Bir gök dokuz saniyede söner. Ölçtüm.": [
-"A sky goes out in nine seconds. I timed it.",
-"[precise, slightly too fast]"
-],
-"Thor|Söndürdüğün göklerde kaç çocuk vardı?": [
-"In those skies. How many children?",
-"[low, steady]"
-],
-"Viktor|Ben... saymadım.": [
-"I didn't... count.",
-"[voice cracking, small]"
-],
-"Thor|Ben de bakmadım.": [
-"And I didn't look.",
-"[quiet, no triumph]"
-],
-"Viktor|Bunu bana söyleme, Thor.": [
-"Don't say that to me, Thor.",
-"[shaking, almost pleading]"
-],
-"Viktor|Lale sekiz yaşında. Tek gök kalacak, onunki. Orada o...": [
-"Lale is eight. One sky will be left. Hers. She—",
-"[rushed, breath breaking]"
-],
-"Viktor|Yeni evrenin tanrısı ben olacağım!": [
-"I will be the god of the new universe!",
-"[roaring]"
-],
-"Umay|Küçüğünü Lale boyamıştı.": [
-"Lale painted the little one.",
-"[barely a whisper]"
-],
-"Viktor|Tanrılar saymaz!": [
-"Gods don't keep count!",
-"[shouting, ragged]"
-],
-"Thor|Ben sayıyorum! Daha on beşteyim!": [
-"I do! I'm only at fifteen!",
-"[breathless, fierce]"
-],
-"Viktor|Vur hadi. Bakma, kolay olur.": [
-"Go on. Don't look. It's easier.",
-"[hoarse, emptied]"
-],
-"Thor|Bakıyorum. Elini ver.": [
-"I'm looking. Give me your hand.",
-"[warm, low]"
-],
-"Viktor|Sıcak. Bunu da söndüreyim.": [
-"Warm. I'll put that out, too.",
-"[soft, far away]"
-],
-"Umay|Thor, elini çek!": [
-"Thor! Pull back!",
-"[screaming, terrified]"
-],
-"Thor|Tyr çekmedi.": [
-"Tyr didn't.",
-"[through clenched teeth]"
-],
-"Viktor|Nihayet sessiz.": [
-"Quiet. At last.",
-"[empty, serene]"
-],
-"Thor|Lale sekiz yaşında, Viktor!": [
-"Lale is eight, Viktor!",
-"[shouting, breathless, urgent]"
-],
-"Viktor|Lale kim?": [
-"Who is Lale?",
-"[calm, honestly asking]"
-],
-"Thor|Söz vermiştim, Tyr. Soğumadan.": [
-"I gave my word, Tyr. Before it's cold.",
-"[voiceless, to himself]"
-],
-"Viktor|Uyu. Sabah gelmeyecek.": [
-"Sleep. No morning is coming.",
-"[soft, empty, kind]"
-],
-"Thor|Baba. Gittiğimi duydun mu?": [
-"Father. Did you hear me leave?",
-"[no voice left, breaking]"
-],
-"Odin|Duydum. Kapıda durdun. Kal diyemedim.": [
-"I heard. You stopped at my door. I couldn't say stay.",
-"[hushed, aged, intimate]"
-],
-"Odin|Aşağı bakmayı sana öğretmedim. Borç benim.": [
-"I never taught you to look down. My debt.",
-"[hushed, ashamed]"
-],
-"Thor|Hayır, baba. Benim.": [
-"No, Father. Mine.",
-"[quiet, certain, tearful]"
-],
-"Odin|Sana babalarımızın ve Odin'in gücünü bahşediyorum!": [
-"I grant you the power of our fathers, and of Odin!",
-"[roaring, commanding]"
-],
-"Odin|Kalk, oğlum. Bu kez bakarak vur.": [
-"Up, son. This time, look before you strike.",
-"[low, warm, proud]"
-],
-"Thor|Hoşça kal, baba.": [
-"Goodbye, Father.",
-"[low, broken, at peace]"
-],
-"Viktor|Baban geldi demek. Bana... kim gelmemişti?": [
-"Your father came. Who... never came to me?",
-"[quiet, groping for it]"
-],
-"Thor|Geç kaldı, o kadar. Geliyor.": [
-"She's only late. She's coming.",
-"[breathless, gentle]"
-],
-"Viktor|Odin'in gücü bile beni durdurmana yetmeyecek!": [
-"Not even Odin's power will stop me!",
-"[shouting over fear]"
-],
-"Thor|Altında ev var, Viktor. Yana çekil.": [
-"There's a house below you. Move over.",
-"[calm, dead serious]"
-],
-"Umay|Aşağıda biri uyumamış. Bekliyor.": [
-"Someone's awake down there. Waiting.",
-"[moved, very close]"
-],
-"Thor|Viktor! Aşağı bak!": [
-"Viktor! Look down!",
-"[roaring]"
-],
-"Viktor|Bir pencere. Işığı açık.": [
-"A window. With the light on.",
-"[stunned, very small]"
-],
-"Viktor|Kapat onu! Kapat!": [
-"Turn it off! Turn it off!",
-"[panicked, cracking shout]"
-],
-"Thor|Işını ben tutarım. Sen konuş.": [
-"I'll hold it. You talk.",
-"[low, bracing]"
-],
-"Umay|Ne diyeceğim ona?": [
-"What do I say to him?",
-"[small, lost]"
-],
-"Thor|Kapıda durma, Umay. Ben durdum.": [
-"Don't stop at the door, Umay. I did.",
-"[strained, urgent]"
-],
-"Umay|Geç kaldın. Lambayı açık bıraktım.": [
-"You're late. I left the lamp on.",
-"[warm, tired, from the kitchen]"
-],
-"Viktor|Dördüncü kez kanmam!": [
-"Not a fourth time!",
-"[shouting, unsure]"
-],
-"Umay|Viktor! Kapat dedim sana!": [
-"Viktor! I said turn it off!",
-"[anger breaking, sharp]"
-],
-"Umay|Bir dakika demiştin. Doldu.": [
-"One minute, you said. Your minute's up.",
-"[fond again, unhurried]"
-],
-"Viktor|...Umay?": [
-"...Umay?",
-"[stunned, small]"
-],
-"Viktor|Tamam. Kapatıyorum.": [
-"All right. I'm turning it off.",
-"[tender, as if home]"
-],
-"Umay|Işığı söndürme sen, var yolda kalan.": [
-"Leave the lamp still burning, someone's not yet home.",
-"[singing softly, slow lullaby]"
-],
-"Viktor|Lale karanlıktan korkar.": [
-"Lale's afraid of the dark.",
-"[raw, realising]"
-],
-"Umay|Yalnız değildi. Elini ben tuttum.": [
-"She wasn't alone. I had her hand.",
-"[close, steady, tearful]"
-],
-"Thor|Bu onun. Arkadaşı geri yolladı.": [
-"This is hers. Her friend sent it back.",
-"[rough, very gentle]"
-],
-"Viktor|Sabahları sula. O hep unuturdu.": [
-"Water it in the mornings. She always forgot.",
-"[raw, tender, fading]"
-],
-"Thor|Ben unutmam.": [
-"I won't forget.",
-"[rough, barely aloud]"
-],
-"Thor|Dört bardak demiştin, Tyr.": [
-"You said four cups, Tyr.",
-"[quiet, holding his breath]"
-],
-"Loki|Tuttum. Çıkar çizmeleri.": [
-"I held it. Boots off.",
-"[exhausted, silky, smiling]"
-],
-"Thor|Sol teki vuruyor.": [
-"The left one pinches.",
-"[thick, trying to smile]"
-],
-"Heimdall|Kalan yıldızlar yanıyor. Tek tek saydım.": [
-"Every star left is lit. I counted.",
-"[calm, finally at ease]"
-],
-"Freya|Hepsi geçti. En son Sungur. Kapıyı öbürlerine o tuttu.": [
-"All through. Sungur last. He held the door.",
-"[gentle, at rest]"
-],
-"Asena|Köy uyuyor. İlk kez.": [
-"The village is asleep. For once.",
-"[blunt, softened]"
-],
-"Heimdall|Ben ayakta içerim.": [
-"I will stand.",
-"[careful, not presuming]"
-],
-"Thor|Otur, Heimdall. Soğuyor.": [
-"Sit, Heimdall. It's going cold.",
-"[gruff, gentle]"
-],
-"Tyr|Tören yarın mı?": [
-"Crowning tomorrow?",
-"[gravelly, warm]"
-],
-"Thor|Bugün. Çaydan sonra.": [
-"Today. After tea.",
-"[warm, settled]"
-],
-"Umay|Seni hâlâ affetmedim.": [
-"I still haven't forgiven you.",
-"[quiet, honest]"
-],
-"Thor|Biliyorum. Suyu kim taşısın?": [
-"I know. Who carries the water?",
-"[soft, plain]"
-],
-"Umay|İkimiz.": [
-"Both of us.",
-"[warm, tired]"
-],
-"Umay|Uyu, bak, sabah geldi karlı dağlardan.": [
-"Sleep, the morning's here now, all across the snow.",
-"[singing softly, slow lullaby]"
-],
-"Umay|Uyu, sabah geli...": [
-"Sleep, the morning's com—",
-"[singing softly, slow lullaby]"
-],
-"Viktor|Gök kapandı. Kimse geçemez.": [
-"The sky is shut. No one comes.",
-"[calm, soft]"
-],
-"Viktor|Çay hazır.": [
-"Tea is ready.",
-"[gentle, domestic]"
-],
-"Viktor|Bu küçük bardak... kimindi?": [
-"This small cup... whose was it?",
-"[puzzled, very soft]"
-],
-"Viktor|Lale? Bitti, kızım.": [
-"Lale? It's over, my girl.",
-"[soft, waiting]"
-]
+"Thor|Heimdall, binlerce yıldır Dokuz Diyar'ı gözetliyorsun. Bana hâlâ söylemediğin bir şey var.": {
+"k": "Thor",
+"tr": "Heimdall, binlerce yıldır Dokuz Diyar'ı gözetliyorsun. Bana hâlâ söylemediğin bir şey var.",
+"en": "Heimdall, you've watched the Nine Realms for thousands of years. There's still one thing you haven't told me.",
+"v": "[mock-serious, relaxed, setting up a joke]",
+"d": "alay",
+"kayit": 0
+},
+"Heimdall|Nedir?": {
+"k": "Heimdall",
+"tr": "Nedir?",
+"en": "And what is that?",
+"v": "[calm, patient]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Bu çayı nereden buluyorsun? Tadı her seferinde biraz daha kötü.": {
+"k": "Thor",
+"tr": "Bu çayı nereden buluyorsun? Tadı her seferinde biraz daha kötü.",
+"en": "Where do you find this tea? It tastes a little worse every time.",
+"v": "[grinning, fond complaint]",
+"d": "gulus",
+"kayit": 0
+},
+"Tyr|Belki de sorun çayda değildir.": {
+"k": "Tyr",
+"tr": "Belki de sorun çayda değildir.",
+"en": "Perhaps the tea isn't the problem.",
+"v": "[dry, deadpan]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Bunu söyleyen kişinin hayatında hiç savaş kazandığını görmedim.": {
+"k": "Thor",
+"tr": "Bunu söyleyen kişinin hayatında hiç savaş kazandığını görmedim.",
+"en": "Says the man I've never once seen win a battle.",
+"v": "[teasing, warm]",
+"d": "alay",
+"kayit": 0
+},
+"Tyr|En azından savaşları senin gibi çekiçle çözmeye çalışmıyorum.": {
+"k": "Tyr",
+"tr": "En azından savaşları senin gibi çekiçle çözmeye çalışmıyorum.",
+"en": "At least I don't try to solve wars with a hammer, like you.",
+"v": "[dry, unbothered]",
+"d": "alay",
+"kayit": 0
+},
+"Loki|Ne kadar güzel. Asgard'ın en güçlü üç savaşçısı, evrenin en büyük sorununu çözmeye çalışıyor. Çayın tadını.": {
+"k": "Loki",
+"tr": "Ne kadar güzel. Asgard'ın en güçlü üç savaşçısı, evrenin en büyük sorununu çözmeye çalışıyor. Çayın tadını.",
+"en": "How lovely. Asgard's three mightiest warriors, trying to solve the universe's greatest problem. The taste of the tea.",
+"v": "[silky, sardonic, strolling in]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Nihayet. Kayıp kardeşim. Çayımızı içmeye geldin sanırım.": {
+"k": "Thor",
+"tr": "Nihayet. Kayıp kardeşim. Çayımızı içmeye geldin sanırım.",
+"en": "At last. My long-lost brother. I suppose you've come to drink our tea.",
+"v": "[hearty, playful]",
+"d": "gulus",
+"kayit": 0
+},
+"Loki|Hayır. Sadece seni izlemeye geldim. Bir şeyleri devirmeden ne kadar dayanabileceğini merak ediyorum.": {
+"k": "Loki",
+"tr": "Hayır. Sadece seni izlemeye geldim. Bir şeyleri devirmeden ne kadar dayanabileceğini merak ediyorum.",
+"en": "No. I only came to watch you. I'm curious how long you can last without knocking something over.",
+"v": "[smooth, needling]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|O zaman biraz daha bekle. Belki fincanı düşürürüm.": {
+"k": "Thor",
+"tr": "O zaman biraz daha bekle. Belki fincanı düşürürüm.",
+"en": "Then wait a little longer. Maybe I'll drop the cup.",
+"v": "[easy, amused]",
+"d": "gulus",
+"kayit": 0
+},
+"Loki|Bunu yaparsan şaşırmam.": {
+"k": "Loki",
+"tr": "Bunu yaparsan şaşırmam.",
+"en": "I wouldn't be surprised if you did.",
+"v": "[dry]",
+"d": "alay",
+"kayit": 0
+},
+"Tyr|Siz ikiniz bir araya geldiğinizde Asgard'ın güvenliği ciddi anlamda tehlikeye giriyor.": {
+"k": "Tyr",
+"tr": "Siz ikiniz bir araya geldiğinizde Asgard'ın güvenliği ciddi anlamda tehlikeye giriyor.",
+"en": "Whenever you two are in the same place, Asgard's security is in serious danger.",
+"v": "[gruff, long-suffering]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Kıskanıyorsun.": {
+"k": "Thor",
+"tr": "Kıskanıyorsun.",
+"en": "You're jealous.",
+"v": "[grinning]",
+"d": "gulus",
+"kayit": 0
+},
+"Loki|Kesinlikle kıskanıyor.": {
+"k": "Loki",
+"tr": "Kesinlikle kıskanıyor.",
+"en": "He is absolutely jealous.",
+"v": "[delighted, siding with Thor]",
+"d": "gulus",
+"kayit": 0
+},
+"Thor|Heimdall?": {
+"k": "Thor",
+"tr": "Heimdall?",
+"en": "Heimdall?",
+"v": "[smile fading, puzzled]",
+"d": "saskin",
+"kayit": 0
+},
+"Loki|Bu iyi değil.": {
+"k": "Loki",
+"tr": "Bu iyi değil.",
+"en": "That's not good.",
+"v": "[low, wary]",
+"d": "notr",
+"kayit": 0
+},
+"Tyr|Ne görüyorsun?": {
+"k": "Tyr",
+"tr": "Ne görüyorsun?",
+"en": "What do you see?",
+"v": "[sharp, alert]",
+"d": "azim",
+"kayit": 0
+},
+"Heimdall|Midgard...": {
+"k": "Heimdall",
+"tr": "Midgard...",
+"en": "Midgard...",
+"v": "[distant, troubled, eyes far away]",
+"d": "huzun",
+"kayit": 0
+},
+"Thor|Dünya'ya ne oldu?": {
+"k": "Thor",
+"tr": "Dünya'ya ne oldu?",
+"en": "What has happened to Earth?",
+"v": "[urgent, rising to his feet]",
+"d": "korku",
+"kayit": 0
+},
+"Heimdall|Gökyüzü kararmış. Bir şeyler... oraya iniyor.": {
+"k": "Heimdall",
+"tr": "Gökyüzü kararmış. Bir şeyler... oraya iniyor.",
+"en": "The sky has gone dark. Something... is coming down on it.",
+"v": "[slow, straining to see]",
+"d": "korku",
+"kayit": 0
+},
+"Heimdall|Bunlar sıradan savaşçılar değil. Çok büyükler.": {
+"k": "Heimdall",
+"tr": "Bunlar sıradan savaşçılar değil. Çok büyükler.",
+"en": "These are no ordinary warriors. They are enormous.",
+"v": "[grave, low]",
+"d": "korku",
+"kayit": 0
+},
+"Thor|Bizi oraya götür.": {
+"k": "Thor",
+"tr": "Bizi oraya götür.",
+"en": "Take us there.",
+"v": "[firm, no hesitation]",
+"d": "azim",
+"kayit": 0
+},
+"Heimdall|Thor, gördüğüm şeyi tam olarak anlayamıyorum.": {
+"k": "Heimdall",
+"tr": "Thor, gördüğüm şeyi tam olarak anlayamıyorum.",
+"en": "Thor, I don't fully understand what I'm seeing.",
+"v": "[uneasy, cautious]",
+"d": "korku",
+"kayit": 0
+},
+"Thor|Anlamana gerek yok. Bizi götür.": {
+"k": "Thor",
+"tr": "Anlamana gerek yok. Bizi götür.",
+"en": "You don't need to understand it. Take us.",
+"v": "[hard, commanding]",
+"d": "azim",
+"kayit": 0
+},
+"Loki|Anlaşılan çayımız yine yarım kaldı.": {
+"k": "Loki",
+"tr": "Anlaşılan çayımız yine yarım kaldı.",
+"en": "It seems our tea goes unfinished once again.",
+"v": "[dry, covering his unease]",
+"d": "alay",
+"kayit": 0
+},
+"Tyr|Hazır olun. Ne olduğunu öğrenmeden bir adım bile atmamalıyız.": {
+"k": "Tyr",
+"tr": "Hazır olun. Ne olduğunu öğrenmeden bir adım bile atmamalıyız.",
+"en": "Be ready. We don't take a single step until we know what this is.",
+"v": "[commanding, steady]",
+"d": "azim",
+"kayit": 0
+},
+"Heimdall|Bifrost!": {
+"k": "Heimdall",
+"tr": "Bifrost!",
+"en": "Bifrost!",
+"v": "[calling out, powerful]",
+"d": "haykiris",
+"kayit": 0
+},
+"Thor|Hayır...": {
+"k": "Thor",
+"tr": "Hayır...",
+"en": "No...",
+"v": "[barely audible, stunned]",
+"d": "huzun",
+"kayit": 0
+},
+"Tyr|Burada büyük bir savaş yaşanmış.": {
+"k": "Tyr",
+"tr": "Burada büyük bir savaş yaşanmış.",
+"en": "A great battle was fought here.",
+"v": "[grim, surveying the ruins]",
+"d": "notr",
+"kayit": 0
+},
+"Heimdall|Hayır, Tyr. Bu bir savaş değildi.": {
+"k": "Heimdall",
+"tr": "Hayır, Tyr. Bu bir savaş değildi.",
+"en": "No, Tyr. This was no battle.",
+"v": "[quiet, certain]",
+"d": "huzun",
+"kayit": 0
+},
+"Loki|Peki neydi?": {
+"k": "Loki",
+"tr": "Peki neydi?",
+"en": "Then what was it?",
+"v": "[wary, quiet]",
+"d": "notr",
+"kayit": 0
+},
+"Heimdall|Bir infaz.": {
+"k": "Heimdall",
+"tr": "Bir infaz.",
+"en": "An execution.",
+"v": "[low, heavy]",
+"d": "huzun",
+"kayit": 0
+},
+"Thor|Burası Midgard...": {
+"k": "Thor",
+"tr": "Burası Midgard...",
+"en": "This is Midgard...",
+"v": "[hollow, disbelieving]",
+"d": "huzun",
+"kayit": 0
+},
+"Thor|Burada milyonlarca insan yaşıyordu.": {
+"k": "Thor",
+"tr": "Burada milyonlarca insan yaşıyordu.",
+"en": "Millions of people lived here.",
+"v": "[quiet, grief setting in]",
+"d": "aci",
+"kayit": 0
+},
+"Tyr|Yaşayan biri kaldı mı?": {
+"k": "Tyr",
+"tr": "Yaşayan biri kaldı mı?",
+"en": "Is anyone left alive?",
+"v": "[low, to Heimdall]",
+"d": "notr",
+"kayit": 0
+},
+"Heimdall|Bir yaşam belirtisi göremiyorum.": {
+"k": "Heimdall",
+"tr": "Bir yaşam belirtisi göremiyorum.",
+"en": "I can see no sign of life.",
+"v": "[eyes closed, grave]",
+"d": "huzun",
+"kayit": 0
+},
+"Loki|Sanırım misafirlerimiz bizi bekliyor.": {
+"k": "Loki",
+"tr": "Sanırım misafirlerimiz bizi bekliyor.",
+"en": "I believe our guests are waiting for us.",
+"v": "[dry, eyes on the rising machine]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Güzel. Sorularımı cevaplayabilecek birileri var demektir.": {
+"k": "Thor",
+"tr": "Güzel. Sorularımı cevaplayabilecek birileri var demektir.",
+"en": "Good. That means there's someone who can answer my questions.",
+"v": "[cold, gripping the hammer]",
+"d": "ofke",
+"kayit": 0
+},
+"Thor|Burada hayat vardı. Sokaklar doluydu. İnsanlar evlerine dönüyordu.": {
+"k": "Thor",
+"tr": "Burada hayat vardı. Sokaklar doluydu. İnsanlar evlerine dönüyordu.",
+"en": "There was life here. The streets were full. People were on their way home.",
+"v": "[quiet, remembering]",
+"d": "huzun",
+"kayit": 0
+},
+"Loki|Bunu nasıl biliyorsun?": {
+"k": "Loki",
+"tr": "Bunu nasıl biliyorsun?",
+"en": "How do you know that?",
+"v": "[curious, not unkind]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Çünkü Midgard'ı gördüm, Loki. Bu gezegenin ne olduğunu biliyorum.": {
+"k": "Thor",
+"tr": "Çünkü Midgard'ı gördüm, Loki. Bu gezegenin ne olduğunu biliyorum.",
+"en": "Because I have seen Midgard, Loki. I know what this planet is.",
+"v": "[low, firm, hurting]",
+"d": "aci",
+"kayit": 0
+},
+"Loki|Bu metal yığınlarının oldukça kaba bir karşılama yöntemi var.": {
+"k": "Loki",
+"tr": "Bu metal yığınlarının oldukça kaba bir karşılama yöntemi var.",
+"en": "These heaps of metal have a rather rude way of saying hello.",
+"v": "[dry, mid-dodge]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Çekicimle tanıştıktan sonra daha nazik olacaklardır.": {
+"k": "Thor",
+"tr": "Çekicimle tanıştıktan sonra daha nazik olacaklardır.",
+"en": "They'll be more polite once they've met my hammer.",
+"v": "[grim humour, mid-swing]",
+"d": "azim",
+"kayit": 0
+},
+"Sentinel|ORGANIC LIFE DETECTED. ELIMINATION PROTOCOL ACTIVE.": {
+"k": "Sentinel",
+"tr": "ORGANIC LIFE DETECTED. ELIMINATION PROTOCOL ACTIVE.",
+"en": "ORGANIC LIFE DETECTED. ELIMINATION PROTOCOL ACTIVE.",
+"v": "[synthetic, booming, flat machine voice]",
+"d": "notr",
+"kayit": 0
+},
+"Loki|Konuşmayı da öğrenmişler. Ne kadar etkileyici.": {
+"k": "Loki",
+"tr": "Konuşmayı da öğrenmişler. Ne kadar etkileyici.",
+"en": "They've learned to talk, too. How impressive.",
+"v": "[unimpressed drawl]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Umarım susmayı da öğrenirler.": {
+"k": "Thor",
+"tr": "Umarım susmayı da öğrenirler.",
+"en": "Let's hope they learn to be quiet, too.",
+"v": "[flat, dangerous]",
+"d": "azim",
+"kayit": 0
+},
+"Thor|Bu teknoloji Asgard'a ait değil.": {
+"k": "Thor",
+"tr": "Bu teknoloji Asgard'a ait değil.",
+"en": "This technology isn't Asgard's.",
+"v": "[studying the core, wary]",
+"d": "notr",
+"kayit": 0
+},
+"Tyr|Sadece teknoloji değil. İçinde büyü enerjisi de var.": {
+"k": "Tyr",
+"tr": "Sadece teknoloji değil. İçinde büyü enerjisi de var.",
+"en": "It isn't only technology. There is magic in it as well.",
+"v": "[gruff, certain]",
+"d": "notr",
+"kayit": 0
+},
+"Loki|Büyü mü? Şimdi işler ilginçleşti.": {
+"k": "Loki",
+"tr": "Büyü mü? Şimdi işler ilginçleşti.",
+"en": "Magic? Now things are getting interesting.",
+"v": "[intrigued, leaning in]",
+"d": "saskin",
+"kayit": 0
+},
+"Heimdall|Bu yalnızca Midgard değil...": {
+"k": "Heimdall",
+"tr": "Bu yalnızca Midgard değil...",
+"en": "It isn't only Midgard...",
+"v": "[shaken, seeing too much]",
+"d": "korku",
+"kayit": 0
+},
+"Thor|Ne demek istiyorsun?": {
+"k": "Thor",
+"tr": "Ne demek istiyorsun?",
+"en": "What do you mean?",
+"v": "[tense, low]",
+"d": "saskin",
+"kayit": 0
+},
+"Heimdall|Bütün evrenlerde aynı şey yaşanıyor.": {
+"k": "Heimdall",
+"tr": "Bütün evrenlerde aynı şey yaşanıyor.",
+"en": "The same thing is happening in every universe.",
+"v": "[hushed, horrified]",
+"d": "korku",
+"kayit": 0
+},
+"Thor|Bunu yapan her kimse onu bulacağım.": {
+"k": "Thor",
+"tr": "Bunu yapan her kimse onu bulacağım.",
+"en": "Whoever did this, I will find them.",
+"v": "[low, a vow]",
+"d": "azim",
+"kayit": 0
+},
+"Tyr|Önce Asgard'a dönmeliyiz. Bu saldırının arkasındaki gücü anlamamız gerekiyor.": {
+"k": "Tyr",
+"tr": "Önce Asgard'a dönmeliyiz. Bu saldırının arkasındaki gücü anlamamız gerekiyor.",
+"en": "First we must return to Asgard. We need to understand the power behind this attack.",
+"v": "[steady, practical]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Midgard'ı unutmayacağım.": {
+"k": "Thor",
+"tr": "Midgard'ı unutmayacağım.",
+"en": "I will not forget Midgard.",
+"v": "[quiet, heavy]",
+"d": "huzun",
+"kayit": 0
+},
+"Loki|Bu kadar çok gerçeklik... Hepsi aynı anda mı?": {
+"k": "Loki",
+"tr": "Bu kadar çok gerçeklik... Hepsi aynı anda mı?",
+"en": "So many realities... All at the same time?",
+"v": "[hushed, unsettled]",
+"d": "saskin",
+"kayit": 0
+},
+"Heimdall|Hayır. Sırayla.": {
+"k": "Heimdall",
+"tr": "Hayır. Sırayla.",
+"en": "No. One after another.",
+"v": "[grave, eyes on the map]",
+"d": "huzun",
+"kayit": 0
+},
+"Tyr|Bu bir istila değil. Planlı bir yok etme operasyonu.": {
+"k": "Tyr",
+"tr": "Bu bir istila değil. Planlı bir yok etme operasyonu.",
+"en": "This isn't an invasion. It's a planned operation of destruction.",
+"v": "[cold, a strategist's verdict]",
+"d": "azim",
+"kayit": 0
+},
+"Thor|Kim yapıyor bunu?": {
+"k": "Thor",
+"tr": "Kim yapıyor bunu?",
+"en": "Who is doing this?",
+"v": "[anger held down]",
+"d": "ofke",
+"kayit": 0
+},
+"Loki|Bu bir cadı mührü.": {
+"k": "Loki",
+"tr": "Bu bir cadı mührü.",
+"en": "That is a witch's seal.",
+"v": "[quiet, recognising it]",
+"d": "notr",
+"kayit": 0
+},
+"Tyr|Nereden biliyorsun?": {
+"k": "Tyr",
+"tr": "Nereden biliyorsun?",
+"en": "How do you know?",
+"v": "[suspicious]",
+"d": "notr",
+"kayit": 0
+},
+"Loki|Çünkü daha önce gördüm.": {
+"k": "Loki",
+"tr": "Çünkü daha önce gördüm.",
+"en": "Because I have seen one before.",
+"v": "[evasive, light]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Nerede?": {
+"k": "Thor",
+"tr": "Nerede?",
+"en": "Where?",
+"v": "[blunt]",
+"d": "notr",
+"kayit": 0
+},
+"Loki|Uzun hikâye.": {
+"k": "Loki",
+"tr": "Uzun hikâye.",
+"en": "Long story.",
+"v": "[breezy, dodging]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Loki.": {
+"k": "Thor",
+"tr": "Loki.",
+"en": "Loki.",
+"v": "[flat warning]",
+"d": "azim",
+"kayit": 0
+},
+"Loki|Peki. Çok uzun hikâye.": {
+"k": "Loki",
+"tr": "Peki. Çok uzun hikâye.",
+"en": "Fine. A very long story.",
+"v": "[mock surrender]",
+"d": "alay",
+"kayit": 0
+},
+"Heimdall|Bütün saldırıların merkezinde tek bir varlık var. Fakat yüzünü göremiyorum.": {
+"k": "Heimdall",
+"tr": "Bütün saldırıların merkezinde tek bir varlık var. Fakat yüzünü göremiyorum.",
+"en": "At the centre of every attack there is a single being. But I cannot see its face.",
+"v": "[focused, frustrated]",
+"d": "notr",
+"kayit": 0
+},
+"Tyr|Öyleyse onu bulacağız.": {
+"k": "Tyr",
+"tr": "Öyleyse onu bulacağız.",
+"en": "Then we will find it.",
+"v": "[resolute]",
+"d": "azim",
+"kayit": 0
+},
+"Thor|Beni bir sonraki saldırının olduğu yere götürün.": {
+"k": "Thor",
+"tr": "Beni bir sonraki saldırının olduğu yere götürün.",
+"en": "Take me to where the next attack is.",
+"v": "[firm, impatient]",
+"d": "azim",
+"kayit": 0
+},
+"Heimdall|Alternatif bir Midgard tespit ettim. Henüz tamamen yok edilmemiş.": {
+"k": "Heimdall",
+"tr": "Alternatif bir Midgard tespit ettim. Henüz tamamen yok edilmemiş.",
+"en": "I have found an alternate Midgard. It has not yet been completely destroyed.",
+"v": "[measured, a thread of hope]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Öyleyse hâlâ kurtarabileceğimiz bir şey var.": {
+"k": "Thor",
+"tr": "Öyleyse hâlâ kurtarabileceğimiz bir şey var.",
+"en": "Then there is still something we can save.",
+"v": "[quiet, determined]",
+"d": "azim",
+"kayit": 0
+},
+"Loki|Bu kez çayı da yanımıza alalım mı?": {
+"k": "Loki",
+"tr": "Bu kez çayı da yanımıza alalım mı?",
+"en": "Shall we bring the tea along this time?",
+"v": "[light, testing the mood]",
+"d": "alay",
+"kayit": 0
+},
+"Loki|Tamam. Şakaydı.": {
+"k": "Loki",
+"tr": "Tamam. Şakaydı.",
+"en": "All right. It was a joke.",
+"v": "[hands up, quieter]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Bu kez çok geç kalmadık.": {
+"k": "Thor",
+"tr": "Bu kez çok geç kalmadık.",
+"en": "This time we're not too late.",
+"v": "[grim relief]",
+"d": "azim",
+"kayit": 0
+},
+"Heimdall|Thor, dikkatli ol. Bu evrendeki enerji dengesi hızla bozuluyor.": {
+"k": "Heimdall",
+"tr": "Thor, dikkatli ol. Bu evrendeki enerji dengesi hızla bozuluyor.",
+"en": "Thor, be careful. The balance of energy in this universe is breaking down fast.",
+"v": "[over the link, urgent but calm]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|O halde acele etmemiz gerekiyor.": {
+"k": "Thor",
+"tr": "O halde acele etmemiz gerekiyor.",
+"en": "Then we need to hurry.",
+"v": "[brisk, already moving]",
+"d": "azim",
+"kayit": 0
+},
+"Thor|Asgard adına! Buradan geçemeyeceksiniz!": {
+"k": "Thor",
+"tr": "Asgard adına! Buradan geçemeyeceksiniz!",
+"en": "For Asgard! You will not get through here!",
+"v": "[battle cry]",
+"d": "haykiris",
+"kayit": 0
+},
+"Sentinel|TARGET IDENTIFIED. THOR. PRIORITY ELIMINATION.": {
+"k": "Sentinel",
+"tr": "TARGET IDENTIFIED. THOR. PRIORITY ELIMINATION.",
+"en": "TARGET IDENTIFIED. THOR. PRIORITY ELIMINATION.",
+"v": "[synthetic, booming, flat machine voice]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Beni tanımaları hoşuma gitti.": {
+"k": "Thor",
+"tr": "Beni tanımaları hoşuma gitti.",
+"en": "I like that they know who I am.",
+"v": "[pleased, cocky]",
+"d": "gulus",
+"kayit": 0
+},
+"Heimdall|Thor, arkanda!": {
+"k": "Heimdall",
+"tr": "Thor, arkanda!",
+"en": "Thor, behind you!",
+"v": "[over the link, sharp warning]",
+"d": "korku",
+"kayit": 0
+},
+"Thor|Gördüm!": {
+"k": "Thor",
+"tr": "Gördüm!",
+"en": "I see it!",
+"v": "[shouted, mid-turn]",
+"d": "azim",
+"kayit": 0
+},
+"Thor|Bunların sayısı hiç bitmeyecek mi?": {
+"k": "Thor",
+"tr": "Bunların sayısı hiç bitmeyecek mi?",
+"en": "Is there no end to these things?",
+"v": "[breathless, frustrated]",
+"d": "ofke",
+"kayit": 0
+},
+"Tyr|Bir orduyu yenmek için her askerini öldürmek zorunda değilsin. Komuta merkezini bul!": {
+"k": "Tyr",
+"tr": "Bir orduyu yenmek için her askerini öldürmek zorunda değilsin. Komuta merkezini bul!",
+"en": "You don't have to kill every soldier to beat an army. Find the command centre!",
+"v": "[over the link, commanding]",
+"d": "azim",
+"kayit": 0
+},
+"Thor|En azından bu kez bir şeyleri kurtarabildik.": {
+"k": "Thor",
+"tr": "En azından bu kez bir şeyleri kurtarabildik.",
+"en": "At least this time we managed to save something.",
+"v": "[worn, quietly relieved]",
+"d": "yorgun",
+"kayit": 0
+},
+"Heimdall|Thor...": {
+"k": "Heimdall",
+"tr": "Thor...",
+"en": "Thor...",
+"v": "[uneasy, bracing him for bad news]",
+"d": "korku",
+"kayit": 0
+},
+"Thor|Ne oldu?": {
+"k": "Thor",
+"tr": "Ne oldu?",
+"en": "What is it?",
+"v": "[alert again]",
+"d": "saskin",
+"kayit": 0
+},
+"Heimdall|Bifrost bağlantımızı buldular.": {
+"k": "Heimdall",
+"tr": "Bifrost bağlantımızı buldular.",
+"en": "They have found our Bifrost link.",
+"v": "[over the link, grave]",
+"d": "korku",
+"kayit": 0
+},
+"Loki|Bu iyi bir haber değil sanırım.": {
+"k": "Loki",
+"tr": "Bu iyi bir haber değil sanırım.",
+"en": "I take it that is not good news.",
+"v": "[dry, uneasy]",
+"d": "alay",
+"kayit": 0
+},
+"Heimdall|Asgard'ın konumu artık gizli değil.": {
+"k": "Heimdall",
+"tr": "Asgard'ın konumu artık gizli değil.",
+"en": "Asgard's location is no longer hidden.",
+"v": "[over the link, low, heavy]",
+"d": "huzun",
+"kayit": 0
+},
+"Heimdall|Asgard'a dönmelisin. Hemen.": {
+"k": "Heimdall",
+"tr": "Asgard'a dönmelisin. Hemen.",
+"en": "You must return to Asgard. Now.",
+"v": "[over the link, urgent, clipped]",
+"d": "azim",
+"kayit": 0
+},
+"Thor|Ama buradaki insanlar...": {
+"k": "Thor",
+"tr": "Ama buradaki insanlar...",
+"en": "But the people here—",
+"v": "[torn, protesting]",
+"d": "aci",
+"kayit": 0
+},
+"Tyr|Burada kalırsan onların da savunabileceği bir Asgard olmayacak.": {
+"k": "Tyr",
+"tr": "Burada kalırsan onların da savunabileceği bir Asgard olmayacak.",
+"en": "If you stay here, there will be no Asgard left to defend them, either.",
+"v": "[over the link, a hard truth, steady]",
+"d": "azim",
+"kayit": 0
+},
+"Thor|Dayanın. Geri döneceğiz.": {
+"k": "Thor",
+"tr": "Dayanın. Geri döneceğiz.",
+"en": "Hold on. We will come back.",
+"v": "[quiet promise, to the city]",
+"d": "azim",
+"kayit": 0
+},
+"Loki|Burası eskiden de güzel değildi.": {
+"k": "Loki",
+"tr": "Burası eskiden de güzel değildi.",
+"en": "This place wasn't lovely in the old days, either.",
+"v": "[dry, looking around with distaste]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Daha önce geldin mi?": {
+"k": "Thor",
+"tr": "Daha önce geldin mi?",
+"en": "You've been here before?",
+"v": "[surprised, suspicious]",
+"d": "saskin",
+"kayit": 0
+},
+"Loki|Ne yazık ki.": {
+"k": "Loki",
+"tr": "Ne yazık ki.",
+"en": "Unfortunately.",
+"v": "[flat, rueful]",
+"d": "yorgun",
+"kayit": 0
+},
+"Thor|Bunu neden söylemedin?": {
+"k": "Thor",
+"tr": "Bunu neden söylemedin?",
+"en": "Why didn't you say so?",
+"v": "[exasperated]",
+"d": "saskin",
+"kayit": 0
+},
+"Loki|Çünkü senin her şeyi bilmek gibi sinir bozucu bir alışkanlığın var.": {
+"k": "Loki",
+"tr": "Çünkü senin her şeyi bilmek gibi sinir bozucu bir alışkanlığın var.",
+"en": "Because you have an irritating habit of wanting to know everything.",
+"v": "[needling, airy]",
+"d": "alay",
+"kayit": 0
+},
+"Loki|Bunlar sıradan cadılar değil. Birinin iradesiyle hareket ediyorlar.": {
+"k": "Loki",
+"tr": "Bunlar sıradan cadılar değil. Birinin iradesiyle hareket ediyorlar.",
+"en": "These are no ordinary witches. They move by someone's will.",
+"v": "[serious now, studying the gate]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Kim?": {
+"k": "Thor",
+"tr": "Kim?",
+"en": "Who?",
+"v": "[low]",
+"d": "notr",
+"kayit": 0
+},
+"Loki|Bir hükümdar.": {
+"k": "Loki",
+"tr": "Bir hükümdar.",
+"en": "A sovereign.",
+"v": "[quiet, certain]",
+"d": "notr",
+"kayit": 0
+},
+"Cadi|Efendimizin iradesine karşı koyamazsınız.": {
+"k": "Cadi",
+"tr": "Efendimizin iradesine karşı koyamazsınız.",
+"en": "You cannot stand against our master's will.",
+"v": "[cold, echoing, ceremonial]",
+"d": "gurur",
+"kayit": 0
+},
+"Thor|Efendiniz kim?": {
+"k": "Thor",
+"tr": "Efendiniz kim?",
+"en": "Who is your master?",
+"v": "[demanding]",
+"d": "azim",
+"kayit": 0
+},
+"Cadi|Bütün gerçekliklerin son hükümdarı.": {
+"k": "Cadi",
+"tr": "Bütün gerçekliklerin son hükümdarı.",
+"en": "The last sovereign of all realities.",
+"v": "[reverent, chilling]",
+"d": "gurur",
+"kayit": 0
+},
+"Loki|Ne kadar mütevazı.": {
+"k": "Loki",
+"tr": "Ne kadar mütevazı.",
+"en": "How modest.",
+"v": "[deadpan]",
+"d": "alay",
+"kayit": 0
+},
+"Cadi|Viktor sizi bekliyor.": {
+"k": "Cadi",
+"tr": "Viktor sizi bekliyor.",
+"en": "Viktor is waiting for you.",
+"v": "[soft, a threat spoken like a promise]",
+"d": "gurur",
+"kayit": 0
+},
+"Thor|Viktor...": {
+"k": "Thor",
+"tr": "Viktor...",
+"en": "Viktor...",
+"v": "[under his breath, weighing the name]",
+"d": "notr",
+"kayit": 0
+},
+"Loki|İşte şimdi sorunlarımızın adını biliyoruz.": {
+"k": "Loki",
+"tr": "İşte şimdi sorunlarımızın adını biliyoruz.",
+"en": "So. Now we know the name of our troubles.",
+"v": "[wry, crouched over the seals]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Viktor.": {
+"k": "Thor",
+"tr": "Viktor.",
+"en": "Viktor.",
+"v": "[grim, committing it to memory]",
+"d": "azim",
+"kayit": 0
+},
+"Loki|Onu tanıyor musun?": {
+"k": "Loki",
+"tr": "Onu tanıyor musun?",
+"en": "Do you know him?",
+"v": "[glancing up]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Hayır. Ama yakında tanıyacağım.": {
+"k": "Thor",
+"tr": "Hayır. Ama yakında tanıyacağım.",
+"en": "No. But I soon will.",
+"v": "[cold promise]",
+"d": "azim",
+"kayit": 0
+},
+"Loki|Bak. Sentineller bu merkezlerden yönlendiriliyor.": {
+"k": "Loki",
+"tr": "Bak. Sentineller bu merkezlerden yönlendiriliyor.",
+"en": "Look. The Sentinels are being directed from these centres.",
+"v": "[focused, pointing at the map]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Hepsini kapatabilir miyiz?": {
+"k": "Thor",
+"tr": "Hepsini kapatabilir miyiz?",
+"en": "Can we shut them all down?",
+"v": "[practical, hopeful]",
+"d": "notr",
+"kayit": 0
+},
+"Loki|Hayır. Ama merkezlerine ulaşabiliriz.": {
+"k": "Loki",
+"tr": "Hayır. Ama merkezlerine ulaşabiliriz.",
+"en": "No. But we can reach their centre.",
+"v": "[sly, already planning]",
+"d": "azim",
+"kayit": 0
+},
+"Viktor|Çoklu evrenler arasında geçiş artık mümkün.": {
+"k": "Viktor",
+"tr": "Çoklu evrenler arasında geçiş artık mümkün.",
+"en": "Crossing between universes is now possible.",
+"v": "[recorded log, composed, quietly proud]",
+"d": "gurur",
+"kayit": 1
+},
+"Viktor|Gerçekliklerin sınırlarını aşabiliriz.": {
+"k": "Viktor",
+"tr": "Gerçekliklerin sınırlarını aşabiliriz.",
+"en": "We can cross the boundaries of the realities.",
+"v": "[recorded log, measured, visionary]",
+"d": "gurur",
+"kayit": 1
+},
+"Viktor|Daha önce imkânsız görünen şeyleri gerçekleştirebiliriz.": {
+"k": "Viktor",
+"tr": "Daha önce imkânsız görünen şeyleri gerçekleştirebiliriz.",
+"en": "We can achieve things that once seemed impossible.",
+"v": "[recorded log, calm conviction]",
+"d": "gurur",
+"kayit": 1
+},
+"Viktor|Ancak denge korunmalı.": {
+"k": "Viktor",
+"tr": "Ancak denge korunmalı.",
+"en": "But the balance must be preserved.",
+"v": "[recorded log, careful, a note of caution]",
+"d": "notr",
+"kayit": 1
+},
+"Viktor|Bütün hesaplamalar doğru.": {
+"k": "Viktor",
+"tr": "Bütün hesaplamalar doğru.",
+"en": "Every calculation is correct.",
+"v": "[recorded, brisk, certain]",
+"d": "gurur",
+"kayit": 1
+},
+"Viktor|Bu deney yalnızca benim dünyamı değil, diğer gerçeklikleri de anlamamızı sağlayacak.": {
+"k": "Viktor",
+"tr": "Bu deney yalnızca benim dünyamı değil, diğer gerçeklikleri de anlamamızı sağlayacak.",
+"en": "This experiment will let us understand not only my world, but the other realities as well.",
+"v": "[recorded, confident, a scientist's hope]",
+"d": "gurur",
+"kayit": 1
+},
+"Viktor|Hayır... Hayır!": {
+"k": "Viktor",
+"tr": "Hayır... Hayır!",
+"en": "No... No!",
+"v": "[recorded, disbelief breaking into a cry]",
+"d": "aci",
+"kayit": 1
+},
+"Viktor|Lütfen... Uyanın...": {
+"k": "Viktor",
+"tr": "Lütfen... Uyanın...",
+"en": "Please... Wake up...",
+"v": "[recorded, voice shaking, pleading]",
+"d": "aci",
+"kayit": 1
+},
+"Thor|Ailesini kaybetmiş.": {
+"k": "Thor",
+"tr": "Ailesini kaybetmiş.",
+"en": "He lost his family.",
+"v": "[quiet, taking it in]",
+"d": "huzun",
+"kayit": 0
+},
+"Loki|Evet. Ama bu kayıtların tamamı değil.": {
+"k": "Loki",
+"tr": "Evet. Ama bu kayıtların tamamı değil.",
+"en": "Yes. But this isn't all of the recordings.",
+"v": "[thoughtful, eyes on the console]",
+"d": "notr",
+"kayit": 0
+},
+"Loki|Bu kazanın arkasında başka bir şey var. Deney sırasında başka gerçekliklerden gelen kahramanların oluşturduğu enerji dalgalanmaları sisteme girmiş.": {
+"k": "Loki",
+"tr": "Bu kazanın arkasında başka bir şey var. Deney sırasında başka gerçekliklerden gelen kahramanların oluşturduğu enerji dalgalanmaları sisteme girmiş.",
+"en": "There's something else behind this accident. During the experiment, energy surges caused by heroes from other realities got into the system.",
+"v": "[precise, piecing it together]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Kahramanlar mı?": {
+"k": "Thor",
+"tr": "Kahramanlar mı?",
+"en": "Heroes?",
+"v": "[taken aback]",
+"d": "saskin",
+"kayit": 0
+},
+"Loki|Çoklu evrenlerde dolaşan varlıklar. Farklı dünyalara müdahale edenler.": {
+"k": "Loki",
+"tr": "Çoklu evrenlerde dolaşan varlıklar. Farklı dünyalara müdahale edenler.",
+"en": "Beings who roam the multiverse. The ones who interfere in other worlds.",
+"v": "[even, a little pointed]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Viktor bütün bunların sorumlusunun onlar olduğunu düşünüyor.": {
+"k": "Thor",
+"tr": "Viktor bütün bunların sorumlusunun onlar olduğunu düşünüyor.",
+"en": "Viktor thinks they are the ones responsible for all of this.",
+"v": "[slow, understanding]",
+"d": "huzun",
+"kayit": 0
+},
+"Loki|Yalnızca düşünmüyor. Buna inanıyor.": {
+"k": "Loki",
+"tr": "Yalnızca düşünmüyor. Buna inanıyor.",
+"en": "He doesn't just think it. He believes it.",
+"v": "[quiet, certain]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|O halde acısını anlamak zorundayız. Ama yaptıklarını durdurmak zorundayız.": {
+"k": "Thor",
+"tr": "O halde acısını anlamak zorundayız. Ama yaptıklarını durdurmak zorundayız.",
+"en": "Then we have to understand his pain. But we have to stop what he's doing.",
+"v": "[heavy, resolved]",
+"d": "azim",
+"kayit": 0
+},
+"Loki|Birileri ziyaretimize geldi.": {
+"k": "Loki",
+"tr": "Birileri ziyaretimize geldi.",
+"en": "Someone has come to pay us a visit.",
+"v": "[dry, tense]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Sentineller mi?": {
+"k": "Thor",
+"tr": "Sentineller mi?",
+"en": "Sentinels?",
+"v": "[ready]",
+"d": "notr",
+"kayit": 0
+},
+"Loki|Hayır. Bu kez daha büyük bir şey.": {
+"k": "Loki",
+"tr": "Hayır. Bu kez daha büyük bir şey.",
+"en": "No. Something bigger this time.",
+"v": "[low, unsettled]",
+"d": "korku",
+"kayit": 0
+},
+"Tyr|Thor, tesisin merkezine ulaştığınızda ana enerji bağlantısını kesin.": {
+"k": "Tyr",
+"tr": "Thor, tesisin merkezine ulaştığınızda ana enerji bağlantısını kesin.",
+"en": "Thor, when you reach the centre of the facility, cut the main power link.",
+"v": "[over the link, crisp orders]",
+"d": "azim",
+"kayit": 0
+},
+"Thor|Anlaşıldı.": {
+"k": "Thor",
+"tr": "Anlaşıldı.",
+"en": "Understood.",
+"v": "[brisk]",
+"d": "azim",
+"kayit": 0
+},
+"Loki|Bir planın olması güzel. Bu sefer bir şeyleri havaya uçurmadan önce ne yaptığımızı bileceğiz.": {
+"k": "Loki",
+"tr": "Bir planın olması güzel. Bu sefer bir şeyleri havaya uçurmadan önce ne yaptığımızı bileceğiz.",
+"en": "It's nice to have a plan. This time we'll know what we're doing before we blow something up.",
+"v": "[cheerfully sardonic]",
+"d": "alay",
+"kayit": 0
+},
+"Tyr|Loki, dikkatini dağıtma.": {
+"k": "Tyr",
+"tr": "Loki, dikkatini dağıtma.",
+"en": "Loki, don't distract him.",
+"v": "[over the link, flat, stern]",
+"d": "notr",
+"kayit": 0
+},
+"Loki|Ben yalnızca moral desteği sağlıyorum.": {
+"k": "Loki",
+"tr": "Ben yalnızca moral desteği sağlıyorum.",
+"en": "I am merely providing moral support.",
+"v": "[innocent, smug]",
+"d": "gulus",
+"kayit": 0
+},
+"Viktor|Beni arıyorsunuz.": {
+"k": "Viktor",
+"tr": "Beni arıyorsunuz.",
+"en": "You are looking for me.",
+"v": "[hologram, calm, unhurried]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Evet. Seni bulduk.": {
+"k": "Thor",
+"tr": "Evet. Seni bulduk.",
+"en": "Yes. We've found you.",
+"v": "[hard]",
+"d": "azim",
+"kayit": 0
+},
+"Viktor|Henüz değil, Asgardlı.": {
+"k": "Viktor",
+"tr": "Henüz değil, Asgardlı.",
+"en": "Not yet, Asgardian.",
+"v": "[cool, faintly amused]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Dünyaları neden yok ediyorsun?": {
+"k": "Thor",
+"tr": "Dünyaları neden yok ediyorsun?",
+"en": "Why are you destroying worlds?",
+"v": "[demanding, angry]",
+"d": "ofke",
+"kayit": 0
+},
+"Viktor|Çünkü onları kurtarmanın başka yolu yok.": {
+"k": "Viktor",
+"tr": "Çünkü onları kurtarmanın başka yolu yok.",
+"en": "Because there is no other way to save them.",
+"v": "[quiet, utterly sincere]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Milyonlarca insanın hayatını sona erdirerek mi?": {
+"k": "Thor",
+"tr": "Milyonlarca insanın hayatını sona erdirerek mi?",
+"en": "By ending the lives of millions of people?",
+"v": "[incredulous, furious]",
+"d": "ofke",
+"kayit": 0
+},
+"Viktor|Sen yalnızca görüneni görüyorsun. Ben sonrasını görüyorum.": {
+"k": "Viktor",
+"tr": "Sen yalnızca görüneni görüyorsun. Ben sonrasını görüyorum.",
+"en": "You see only what is visible. I see what comes after.",
+"v": "[patient, cold]",
+"d": "gurur",
+"kayit": 0
+},
+"Thor|Bir gün yüz yüze geleceğiz.": {
+"k": "Thor",
+"tr": "Bir gün yüz yüze geleceğiz.",
+"en": "One day we will come face to face.",
+"v": "[low, a promise]",
+"d": "azim",
+"kayit": 0
+},
+"Viktor|O gün geldiğinde bana neden teşekkür edeceğini anlayacaksın.": {
+"k": "Viktor",
+"tr": "O gün geldiğinde bana neden teşekkür edeceğini anlayacaksın.",
+"en": "When that day comes, you will understand why you will thank me.",
+"v": "[certain, almost gentle]",
+"d": "gurur",
+"kayit": 0
+},
+"Loki|Kendine güveni oldukça yüksek.": {
+"k": "Loki",
+"tr": "Kendine güveni oldukça yüksek.",
+"en": "He's rather sure of himself.",
+"v": "[dry, uneasy underneath]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Bunun için bir sebebi var.": {
+"k": "Thor",
+"tr": "Bunun için bir sebebi var.",
+"en": "He has a reason to be.",
+"v": "[grim, thoughtful]",
+"d": "notr",
+"kayit": 0
+},
+"Heimdall|Thor! Asgard saldırı altında!": {
+"k": "Heimdall",
+"tr": "Thor! Asgard saldırı altında!",
+"en": "Thor! Asgard is under attack!",
+"v": "[over the link, urgent, strained]",
+"d": "korku",
+"kayit": 0
+},
+"Thor|Ne?": {
+"k": "Thor",
+"tr": "Ne?",
+"en": "What?",
+"v": "[shocked]",
+"d": "saskin",
+"kayit": 0
+},
+"Heimdall|Sentinel orduları Bifrost üzerinden geçmeye çalışıyor!": {
+"k": "Heimdall",
+"tr": "Sentinel orduları Bifrost üzerinden geçmeye çalışıyor!",
+"en": "The Sentinel armies are trying to cross over the Bifrost!",
+"v": "[over the link, shouting over battle noise]",
+"d": "korku",
+"kayit": 0
+},
+"Thor|Asgard'a dönüyoruz!": {
+"k": "Thor",
+"tr": "Asgard'a dönüyoruz!",
+"en": "We're going back to Asgard!",
+"v": "[shouting the order]",
+"d": "azim",
+"kayit": 0
+},
+"Thor|TYR!": {
+"k": "Thor",
+"tr": "TYR!",
+"en": "Tyr!",
+"v": "[shouting across the battle]",
+"d": "haykiris",
+"kayit": 0
+},
+"Tyr|Sonunda geldin.": {
+"k": "Tyr",
+"tr": "Sonunda geldin.",
+"en": "You're here at last.",
+"v": "[gruff, relieved, not stopping]",
+"d": "azim",
+"kayit": 0
+},
+"Thor|Durum nedir?": {
+"k": "Thor",
+"tr": "Durum nedir?",
+"en": "What's the situation?",
+"v": "[brisk]",
+"d": "azim",
+"kayit": 0
+},
+"Tyr|Sentinel orduları ana savunma hattını aştı. Bifrost'u ele geçirmeye çalışıyorlar.": {
+"k": "Tyr",
+"tr": "Sentinel orduları ana savunma hattını aştı. Bifrost'u ele geçirmeye çalışıyorlar.",
+"en": "The Sentinel armies have broken through the main defence line. They're trying to seize the Bifrost.",
+"v": "[fast, a commander's report]",
+"d": "azim",
+"kayit": 0
+},
+"Loki|Güzel. Evimize kadar geldiler.": {
+"k": "Loki",
+"tr": "Güzel. Evimize kadar geldiler.",
+"en": "Lovely. They've come all the way to our home.",
+"v": "[bitter sarcasm]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|O halde onları geri göndereceğiz.": {
+"k": "Thor",
+"tr": "O halde onları geri göndereceğiz.",
+"en": "Then we'll send them back.",
+"v": "[fierce]",
+"d": "azim",
+"kayit": 0
+},
+"Tyr|Sol kanat düşüyor!": {
+"k": "Tyr",
+"tr": "Sol kanat düşüyor!",
+"en": "The left flank is falling!",
+"v": "[shouting, urgent]",
+"d": "azim",
+"kayit": 0
+},
+"Thor|Ben hallederim!": {
+"k": "Thor",
+"tr": "Ben hallederim!",
+"en": "I'll handle it!",
+"v": "[shouting, charging]",
+"d": "azim",
+"kayit": 0
+},
+"Loki|Beni unutmayın. Ben de buradayım.": {
+"k": "Loki",
+"tr": "Beni unutmayın. Ben de buradayım.",
+"en": "Don't forget me. I'm here too.",
+"v": "[aggrieved, mid-fight]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|O halde bir şeyler yap!": {
+"k": "Thor",
+"tr": "O halde bir şeyler yap!",
+"en": "Then do something!",
+"v": "[shouting, exasperated]",
+"d": "ofke",
+"kayit": 0
+},
+"Loki|Zaten yapıyorum. Sızlanıyorum.": {
+"k": "Loki",
+"tr": "Zaten yapıyorum. Sızlanıyorum.",
+"en": "I already am. I'm complaining.",
+"v": "[deadpan]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Güzel hareket!": {
+"k": "Thor",
+"tr": "Güzel hareket!",
+"en": "Nice move!",
+"v": "[shouted, impressed]",
+"d": "gulus",
+"kayit": 0
+},
+"Loki|Bunu unutma. Sık sık hatırlatabilirim.": {
+"k": "Loki",
+"tr": "Bunu unutma. Sık sık hatırlatabilirim.",
+"en": "Don't forget it. I may remind you often.",
+"v": "[smug]",
+"d": "gulus",
+"kayit": 0
+},
+"Thor|Bunu şimdilik durdurduk.": {
+"k": "Thor",
+"tr": "Bunu şimdilik durdurduk.",
+"en": "We've stopped it, for now.",
+"v": "[catching his breath]",
+"d": "yorgun",
+"kayit": 0
+},
+"Heimdall|Hayır, Thor. Saldırı yalnızca bir denemeydi.": {
+"k": "Heimdall",
+"tr": "Hayır, Thor. Saldırı yalnızca bir denemeydi.",
+"en": "No, Thor. The attack was only a test.",
+"v": "[troubled, quiet]",
+"d": "korku",
+"kayit": 0
+},
+"Heimdall|Viktor Asgard'ın yerini artık biliyor.": {
+"k": "Heimdall",
+"tr": "Viktor Asgard'ın yerini artık biliyor.",
+"en": "Viktor now knows where Asgard is.",
+"v": "[grave]",
+"d": "korku",
+"kayit": 0
+},
+"Tyr|Bir sonraki saldırı daha büyük olacak.": {
+"k": "Tyr",
+"tr": "Bir sonraki saldırı daha büyük olacak.",
+"en": "The next attack will be bigger.",
+"v": "[grim certainty]",
+"d": "notr",
+"kayit": 0
+},
+"Heimdall|Ve onun bulunduğu yeri de tespit ettim.": {
+"k": "Heimdall",
+"tr": "Ve onun bulunduğu yeri de tespit ettim.",
+"en": "And I have found where he is, too.",
+"v": "[steadier, turning the mood]",
+"d": "azim",
+"kayit": 0
+},
+"Loki|Demek artık saklambaç bitti.": {
+"k": "Loki",
+"tr": "Demek artık saklambaç bitti.",
+"en": "So the game of hide-and-seek is over.",
+"v": "[wry, quiet]",
+"d": "alay",
+"kayit": 0
+},
+"Heimdall|Burası gerçekliklerin arasında bulunuyor. Viktor'un merkezi burada.": {
+"k": "Heimdall",
+"tr": "Burası gerçekliklerin arasında bulunuyor. Viktor'un merkezi burada.",
+"en": "This place lies between the realities. Viktor's centre is here.",
+"v": "[pointing into the dark of the map]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Beni oraya götür.": {
+"k": "Thor",
+"tr": "Beni oraya götür.",
+"en": "Take me there.",
+"v": "[immediate, firm]",
+"d": "azim",
+"kayit": 0
+},
+"Tyr|Bu yolculuk geri dönüşsüz olabilir.": {
+"k": "Tyr",
+"tr": "Bu yolculuk geri dönüşsüz olabilir.",
+"en": "There may be no return from this journey.",
+"v": "[low, a warning between soldiers]",
+"d": "huzun",
+"kayit": 0
+},
+"Thor|Daha fazla bekleyemeyiz.": {
+"k": "Thor",
+"tr": "Daha fazla bekleyemeyiz.",
+"en": "We can't wait any longer.",
+"v": "[decided]",
+"d": "azim",
+"kayit": 0
+},
+"Loki|Bu kez kardeşini yalnız göndermeyeceğini sanıyordum.": {
+"k": "Loki",
+"tr": "Bu kez kardeşini yalnız göndermeyeceğini sanıyordum.",
+"en": "I thought that this time you would not send your brother off alone.",
+"v": "[light on top, hurt underneath]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Asgard'ı korumalısın.": {
+"k": "Thor",
+"tr": "Asgard'ı korumalısın.",
+"en": "You must protect Asgard.",
+"v": "[gentle, firm]",
+"d": "sefkat",
+"kayit": 0
+},
+"Loki|Ben de tam bunu yapıyorum.": {
+"k": "Loki",
+"tr": "Ben de tam bunu yapıyorum.",
+"en": "That's exactly what I'm doing.",
+"v": "[quiet, meaning it]",
+"d": "duygulu",
+"kayit": 0
+},
+"Tyr|Bu kapı açıldığında başka hiçbir şey aynı kalmayabilir.": {
+"k": "Tyr",
+"tr": "Bu kapı açıldığında başka hiçbir şey aynı kalmayabilir.",
+"en": "Once this gate opens, nothing else may stay the same.",
+"v": "[solemn]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Bunu biliyorum.": {
+"k": "Thor",
+"tr": "Bunu biliyorum.",
+"en": "I know.",
+"v": "[quiet, steady]",
+"d": "notr",
+"kayit": 0
+},
+"Loki|Dürüst olmak gerekirse başka planım yok.": {
+"k": "Loki",
+"tr": "Dürüst olmak gerekirse başka planım yok.",
+"en": "To be honest, I have no other plan.",
+"v": "[wry admission]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Loki...": {
+"k": "Thor",
+"tr": "Loki...",
+"en": "Loki...",
+"v": "[soft, turning to him]",
+"d": "sefkat",
+"kayit": 0
+},
+"Loki|Ne?": {
+"k": "Loki",
+"tr": "Ne?",
+"en": "What?",
+"v": "[guarded]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Bana güven.": {
+"k": "Thor",
+"tr": "Bana güven.",
+"en": "Trust me.",
+"v": "[simple, warm]",
+"d": "sefkat",
+"kayit": 0
+},
+"Loki|Her zaman güvendim. Yalnızca bunu söylemeyi sevmiyorum.": {
+"k": "Loki",
+"tr": "Her zaman güvendim. Yalnızca bunu söylemeyi sevmiyorum.",
+"en": "I always have. I just don't like saying it.",
+"v": "[quiet, half a smile]",
+"d": "duygulu",
+"kayit": 0
+},
+"Heimdall|Thor, Viktor'un bulunduğu yerin ötesinde hiçbir gerçeklik bağlantısı göremiyorum.": {
+"k": "Heimdall",
+"tr": "Thor, Viktor'un bulunduğu yerin ötesinde hiçbir gerçeklik bağlantısı göremiyorum.",
+"en": "Thor, beyond the place where Viktor is, I can see no link to any reality.",
+"v": "[grave, troubled]",
+"d": "huzun",
+"kayit": 0
+},
+"Thor|Bu savaş burada sona erecek.": {
+"k": "Thor",
+"tr": "Bu savaş burada sona erecek.",
+"en": "This war will end here.",
+"v": "[certain]",
+"d": "azim",
+"kayit": 0
+},
+"Heimdall|Umarım öyle olur.": {
+"k": "Heimdall",
+"tr": "Umarım öyle olur.",
+"en": "I hope that it does.",
+"v": "[low, unsure]",
+"d": "huzun",
+"kayit": 0
+},
+"Thor|Viktor!": {
+"k": "Thor",
+"tr": "Viktor!",
+"en": "Viktor!",
+"v": "[roaring into the portal, a challenge]",
+"d": "haykiris",
+"kayit": 0
+},
+"Loki|Kardeşim...": {
+"k": "Loki",
+"tr": "Kardeşim...",
+"en": "Brother...",
+"v": "[it slips out, unguarded]",
+"d": "duygulu",
+"kayit": 0
+},
+"Loki|Bu kez geri dön.": {
+"k": "Loki",
+"tr": "Bu kez geri dön.",
+"en": "This time, come back.",
+"v": "[quiet, almost pleading]",
+"d": "duygulu",
+"kayit": 0
+},
+"Thor|Çayı soğutma.": {
+"k": "Thor",
+"tr": "Çayı soğutma.",
+"en": "Don't let the tea go cold.",
+"v": "[warm, smiling]",
+"d": "sefkat",
+"kayit": 0
+},
+"Viktor|Sonunda.": {
+"k": "Viktor",
+"tr": "Sonunda.",
+"en": "At last.",
+"v": "[calm, from the throne, echoing]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Bütün bunların hesabını vereceksin.": {
+"k": "Thor",
+"tr": "Bütün bunların hesabını vereceksin.",
+"en": "You will answer for all of this.",
+"v": "[controlled fury]",
+"d": "ofke",
+"kayit": 0
+},
+"Viktor|Seninle karşılaşacağımı biliyordum.": {
+"k": "Viktor",
+"tr": "Seninle karşılaşacağımı biliyordum.",
+"en": "I knew that I would meet you.",
+"v": "[unmoved, measured]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Dünya'yı yok ettin. Asgard'a saldırdın. Bütün evrenleri yok ediyorsun.": {
+"k": "Thor",
+"tr": "Dünya'yı yok ettin. Asgard'a saldırdın. Bütün evrenleri yok ediyorsun.",
+"en": "You destroyed Earth. You attacked Asgard. You are destroying every universe.",
+"v": "[each charge harder than the last]",
+"d": "ofke",
+"kayit": 0
+},
+"Viktor|Ve sen hâlâ nedenini anlamadın.": {
+"k": "Viktor",
+"tr": "Ve sen hâlâ nedenini anlamadın.",
+"en": "And still you have not understood why.",
+"v": "[weary contempt]",
+"d": "yorgun",
+"kayit": 0
+},
+"Thor|Nedenini biliyorum. Kaybettin.": {
+"k": "Thor",
+"tr": "Nedenini biliyorum. Kaybettin.",
+"en": "I know why. You lost them.",
+"v": "[quiet, direct]",
+"d": "huzun",
+"kayit": 0
+},
+"Viktor|Bir zamanlar benim de bir ailem vardı.": {
+"k": "Viktor",
+"tr": "Bir zamanlar benim de bir ailem vardı.",
+"en": "Once, I too had a family.",
+"v": "[low, the first crack of feeling, rising]",
+"d": "huzun",
+"kayit": 0
+},
+"Thor|Bunun farkındayım.": {
+"k": "Thor",
+"tr": "Bunun farkındayım.",
+"en": "I'm aware of that.",
+"v": "[steady, not unkind]",
+"d": "notr",
+"kayit": 0
+},
+"Viktor|O halde ne yaşadığımı anlayabilirsin.": {
+"k": "Viktor",
+"tr": "O halde ne yaşadığımı anlayabilirsin.",
+"en": "Then you can understand what I went through.",
+"v": "[testing him]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Acını anlayabilirim. Ama senin yaptıklarını asla kabul edemem.": {
+"k": "Thor",
+"tr": "Acını anlayabilirim. Ama senin yaptıklarını asla kabul edemem.",
+"en": "I can understand your pain. But I can never accept what you have done.",
+"v": "[firm, compassionate but unbending]",
+"d": "azim",
+"kayit": 0
+},
+"Viktor|O halde savaşalım.": {
+"k": "Viktor",
+"tr": "O halde savaşalım.",
+"en": "Then let us fight.",
+"v": "[cold, final]",
+"d": "azim",
+"kayit": 0
+},
+"Viktor|Gücünün sınırlarını görmek istiyorum, Asgardlı.": {
+"k": "Viktor",
+"tr": "Gücünün sınırlarını görmek istiyorum, Asgardlı.",
+"en": "I want to see the limits of your power, Asgardian.",
+"v": "[cool, probing, mid-attack]",
+"d": "gurur",
+"kayit": 0
+},
+"Thor|O halde gözlerini dört aç.": {
+"k": "Thor",
+"tr": "O halde gözlerini dört aç.",
+"en": "Then keep your eyes wide open.",
+"v": "[fierce grin]",
+"d": "azim",
+"kayit": 0
+},
+"Viktor|Güçlü... Fakat yeterli değil.": {
+"k": "Viktor",
+"tr": "Güçlü... Fakat yeterli değil.",
+"en": "Strong... But not enough.",
+"v": "[staggered, then dismissive]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Bunu birazdan göreceğiz.": {
+"k": "Thor",
+"tr": "Bunu birazdan göreceğiz.",
+"en": "We'll see about that in a moment.",
+"v": "[breathing hard, confident]",
+"d": "azim",
+"kayit": 0
+},
+"Thor|Bitti, Viktor.": {
+"k": "Thor",
+"tr": "Bitti, Viktor.",
+"en": "It's over, Viktor.",
+"v": "[winded, standing over him]",
+"d": "azim",
+"kayit": 0
+},
+"Viktor|Bitti mi?": {
+"k": "Viktor",
+"tr": "Bitti mi?",
+"en": "Is it over?",
+"v": "[soft, almost amused]",
+"d": "alay",
+"kayit": 0
+},
+"Viktor|Henüz hiçbir şey başlamadı.": {
+"k": "Viktor",
+"tr": "Henüz hiçbir şey başlamadı.",
+"en": "Nothing has even begun yet.",
+"v": "[rising, quiet menace]",
+"d": "azim",
+"kayit": 0
+},
+"Thor|Bu güç de ne?": {
+"k": "Thor",
+"tr": "Bu güç de ne?",
+"en": "What is this power?",
+"v": "[shielding his eyes, shaken]",
+"d": "saskin",
+"kayit": 0
+},
+"Viktor|Sen yalnızca benim ordularımı gördün. Asıl gücümü değil.": {
+"k": "Viktor",
+"tr": "Sen yalnızca benim ordularımı gördün. Asıl gücümü değil.",
+"en": "You have seen only my armies. Not my true power.",
+"v": "[transformed, resonant, calm]",
+"d": "gurur",
+"kayit": 0
+},
+"Thor|Bu evrenleri yok etmek için kullandığın enerji...": {
+"k": "Thor",
+"tr": "Bu evrenleri yok etmek için kullandığın enerji...",
+"en": "This is the energy you used to destroy the universes—",
+"v": "[realising, horrified]",
+"d": "saskin",
+"kayit": 0
+},
+"Viktor|Hepsi benim.": {
+"k": "Viktor",
+"tr": "Hepsi benim.",
+"en": "All of it is mine.",
+"v": "[absolute]",
+"d": "gurur",
+"kayit": 0
+},
+"Viktor|Senin gibi kahramanlar her zaman aynı hatayı yapıyor. Dünyaları kurtarabileceklerine inanıyorsunuz.": {
+"k": "Viktor",
+"tr": "Senin gibi kahramanlar her zaman aynı hatayı yapıyor. Dünyaları kurtarabileceklerine inanıyorsunuz.",
+"en": "Heroes like you always make the same mistake. You believe that you can save worlds.",
+"v": "[contempt, pressing the attack]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Çünkü insanlar bizim için önemli!": {
+"k": "Thor",
+"tr": "Çünkü insanlar bizim için önemli!",
+"en": "Because people matter to us!",
+"v": "[shouting, on the back foot]",
+"d": "ofke",
+"kayit": 0
+},
+"Viktor|Benim için de öyleydi!": {
+"k": "Viktor",
+"tr": "Benim için de öyleydi!",
+"en": "They mattered to me, too!",
+"v": "[the calm breaks, raw]",
+"d": "ofke",
+"kayit": 0
+},
+"Viktor|Bir zamanlar benim de bir hayatım vardı!": {
+"k": "Viktor",
+"tr": "Bir zamanlar benim de bir hayatım vardı!",
+"en": "Once, I too had a life!",
+"v": "[shouting, grief under the rage]",
+"d": "ofke",
+"kayit": 0
+},
+"Viktor|Bir karım... Bir çocuğum...": {
+"k": "Viktor",
+"tr": "Bir karım... Bir çocuğum...",
+"en": "A wife... A child...",
+"v": "[voice dropping, breaking]",
+"d": "aci",
+"kayit": 0
+},
+"Viktor|Onları geri getirmek için her şeyi denedim.": {
+"k": "Viktor",
+"tr": "Onları geri getirmek için her şeyi denedim.",
+"en": "I tried everything to bring them back.",
+"v": "[hollow, an exhausted truth]",
+"d": "huzun",
+"kayit": 0
+},
+"Thor|Ama yapamadın.": {
+"k": "Thor",
+"tr": "Ama yapamadın.",
+"en": "But you couldn't.",
+"v": "[quiet, getting to one knee]",
+"d": "huzun",
+"kayit": 0
+},
+"Viktor|Hayır!": {
+"k": "Viktor",
+"tr": "Hayır!",
+"en": "No!",
+"v": "[snarled, the fury returning]",
+"d": "ofke",
+"kayit": 0
+},
+"Viktor|Ve bunun nedenini öğrendim! Çoklu evrenler! Onların arasında dolaşan kahramanlar! Gerçekliğin sınırlarını bozanlar!": {
+"k": "Viktor",
+"tr": "Ve bunun nedenini öğrendim! Çoklu evrenler! Onların arasında dolaşan kahramanlar! Gerçekliğin sınırlarını bozanlar!",
+"en": "And I learned the reason for it! The multiverse! The heroes who wander through it! The ones who break the boundaries of reality!",
+"v": "[shouting, each charge a blow]",
+"d": "haykiris",
+"kayit": 0
+},
+"Thor|Bir felaket yaşadın. Ama bütün dünyalar bunun suçunu taşımıyor.": {
+"k": "Thor",
+"tr": "Bir felaket yaşadın. Ama bütün dünyalar bunun suçunu taşımıyor.",
+"en": "You lived through a catastrophe. But not every world carries the blame for it.",
+"v": "[strained, blocking, reasoning with him]",
+"d": "azim",
+"kayit": 0
+},
+"Viktor|Sen anlamıyorsun!": {
+"k": "Viktor",
+"tr": "Sen anlamıyorsun!",
+"en": "You do not understand!",
+"v": "[roaring]",
+"d": "haykiris",
+"kayit": 0
+},
+"Thor|Hayır! Sen anlamıyorsun! Acı çekmiş olman, başkalarına acı çektirme hakkı vermez!": {
+"k": "Thor",
+"tr": "Hayır! Sen anlamıyorsun! Acı çekmiş olman, başkalarına acı çektirme hakkı vermez!",
+"en": "No! You don't understand! Having suffered does not give you the right to make others suffer!",
+"v": "[roaring back, the heart of it]",
+"d": "haykiris",
+"kayit": 0
+},
+"Viktor|İşte böyle. Tanrıların sonu da diğerlerinin sonu gibi.": {
+"k": "Viktor",
+"tr": "İşte böyle. Tanrıların sonu da diğerlerinin sonu gibi.",
+"en": "There it is. The end of the gods is like the end of all the others.",
+"v": "[cold, quiet, looking down at him]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Baba...": {
+"k": "Thor",
+"tr": "Baba...",
+"en": "Father...",
+"v": "[barely a breath, broken]",
+"d": "fisilti",
+"kayit": 0
+},
+"Thor|Beni duyabiliyor musun?": {
+"k": "Thor",
+"tr": "Beni duyabiliyor musun?",
+"en": "Can you hear me?",
+"v": "[weak, searching the sky]",
+"d": "huzun",
+"kayit": 0
+},
+"Thor|Bütün gücümle savaştım. Ama yetmiyor.": {
+"k": "Thor",
+"tr": "Bütün gücümle savaştım. Ama yetmiyor.",
+"en": "I fought with all my strength. But it isn't enough.",
+"v": "[gasping, ashamed]",
+"d": "aci",
+"kayit": 0
+},
+"Thor|Bana yardım et. Asgard için... Midgard için... Bu evrenlerde yaşayan herkes için.": {
+"k": "Thor",
+"tr": "Bana yardım et. Asgard için... Midgard için... Bu evrenlerde yaşayan herkes için.",
+"en": "Help me. For Asgard... For Midgard... For everyone who lives in these universes.",
+"v": "[eyes closed, a prayer]",
+"d": "duygulu",
+"kayit": 0
+},
+"Odin|THOR!": {
+"k": "Odin",
+"tr": "THOR!",
+"en": "Thor!",
+"v": "[thundering from the sky]",
+"d": "haykiris",
+"kayit": 0
+},
+"Odin|AYAĞA KALK, OĞLUM!": {
+"k": "Odin",
+"tr": "AYAĞA KALK, OĞLUM!",
+"en": "Rise, my son!",
+"v": "[commanding, vast]",
+"d": "haykiris",
+"kayit": 0
+},
+"Odin|SEN YALNIZCA BENİM OĞLUM DEĞİLSİN. ASGARD'IN VARİSİSİN! BU GÜCÜN AĞIRLIĞINI TAŞIYABİLECEK TEK SAVAŞÇISIN!": {
+"k": "Odin",
+"tr": "SEN YALNIZCA BENİM OĞLUM DEĞİLSİN. ASGARD'IN VARİSİSİN! BU GÜCÜN AĞIRLIĞINI TAŞIYABİLECEK TEK SAVAŞÇISIN!",
+"en": "You are not only my son. You are the heir of Asgard! You are the one warrior who can bear the weight of this power!",
+"v": "[booming, proud, building]",
+"d": "haykiris",
+"kayit": 0
+},
+"Odin|BUGÜN SANA BABANIN MİRASINI BAHŞEDİYORUM!": {
+"k": "Odin",
+"tr": "BUGÜN SANA BABANIN MİRASINI BAHŞEDİYORUM!",
+"en": "Today I grant you your father's legacy!",
+"v": "[roaring, bestowing]",
+"d": "haykiris",
+"kayit": 0
+},
+"Odin|ODIN FORCE SENİNLE OLSUN!": {
+"k": "Odin",
+"tr": "ODIN FORCE SENİNLE OLSUN!",
+"en": "May the Odin Force be with you!",
+"v": "[roaring, the final blessing]",
+"d": "haykiris",
+"kayit": 0
+},
+"Thor|Artık bitirelim.": {
+"k": "Thor",
+"tr": "Artık bitirelim.",
+"en": "Now let's finish this.",
+"v": "[calm, reborn, power humming]",
+"d": "azim",
+"kayit": 0
+},
+"Viktor|Bu... mümkün değil.": {
+"k": "Viktor",
+"tr": "Bu... mümkün değil.",
+"en": "This... is not possible.",
+"v": "[shaken for the first time]",
+"d": "saskin",
+"kayit": 0
+},
+"Thor|Babamın gücünü hafife alma.": {
+"k": "Thor",
+"tr": "Babamın gücünü hafife alma.",
+"en": "Do not underestimate my father's power.",
+"v": "[low, steady]",
+"d": "gurur",
+"kayit": 0
+},
+"Thor|Bütün bunları sona erdireceğim!": {
+"k": "Thor",
+"tr": "Bütün bunları sona erdireceğim!",
+"en": "I will put an end to all of this!",
+"v": "[shouting, Odin Force blazing]",
+"d": "haykiris",
+"kayit": 0
+},
+"Viktor|Benim eserimi yok edemezsin!": {
+"k": "Viktor",
+"tr": "Benim eserimi yok edemezsin!",
+"en": "You cannot destroy my work!",
+"v": "[shouting, desperate fury]",
+"d": "ofke",
+"kayit": 0
+},
+"Thor|Bu senin eserin değil. Bu, çaldığın hayatların üzerine kurduğun bir hapishane!": {
+"k": "Thor",
+"tr": "Bu senin eserin değil. Bu, çaldığın hayatların üzerine kurduğun bir hapishane!",
+"en": "This is not your work. This is a prison you built on top of the lives you stole!",
+"v": "[fierce, driving him back]",
+"d": "ofke",
+"kayit": 0
+},
+"Thor|Bitti.": {
+"k": "Thor",
+"tr": "Bitti.",
+"en": "It's over.",
+"v": "[quiet, no triumph]",
+"d": "yorgun",
+"kayit": 0
+},
+"Viktor|Sen... Onları geri getirebileceğini mi sanıyorsun?": {
+"k": "Viktor",
+"tr": "Sen... Onları geri getirebileceğini mi sanıyorsun?",
+"en": "You... Do you think you can bring them back?",
+"v": "[broken, bitter, from behind the mask]",
+"d": "aci",
+"kayit": 0
+},
+"Thor|Hayır. Ama daha fazlasını kaybetmeyeceğiz.": {
+"k": "Thor",
+"tr": "Hayır. Ama daha fazlasını kaybetmeyeceğiz.",
+"en": "No. But we will not lose any more.",
+"v": "[quiet, certain, sorrowful]",
+"d": "duygulu",
+"kayit": 0
+},
+"Loki|Şu hâline bakılırsa bir şeyler başarmışsın.": {
+"k": "Loki",
+"tr": "Şu hâline bakılırsa bir şeyler başarmışsın.",
+"en": "Judging by the state of you, you have accomplished something.",
+"v": "[dry, relief badly hidden]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Biraz.": {
+"k": "Thor",
+"tr": "Biraz.",
+"en": "A little.",
+"v": "[exhausted, half a smile]",
+"d": "yorgun",
+"kayit": 0
+},
+"Tyr|Viktor?": {
+"k": "Tyr",
+"tr": "Viktor?",
+"en": "Viktor?",
+"v": "[direct, bracing for the answer]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Yenildi.": {
+"k": "Thor",
+"tr": "Yenildi.",
+"en": "Defeated.",
+"v": "[plain, tired]",
+"d": "yorgun",
+"kayit": 0
+},
+"Heimdall|Gerçeklikler yeniden dengeleniyor. Bütün dünyaları tekrar görebiliyorum.": {
+"k": "Heimdall",
+"tr": "Gerçeklikler yeniden dengeleniyor. Bütün dünyaları tekrar görebiliyorum.",
+"en": "The realities are coming back into balance. I can see all the worlds again.",
+"v": "[quiet wonder]",
+"d": "duygulu",
+"kayit": 0
+},
+"Loki|Demek gerçekten bitti.": {
+"k": "Loki",
+"tr": "Demek gerçekten bitti.",
+"en": "So it is truly over.",
+"v": "[soft, hardly daring to believe it]",
+"d": "duygulu",
+"kayit": 0
+},
+"Thor|Evet. Bu kez bitti.": {
+"k": "Thor",
+"tr": "Evet. Bu kez bitti.",
+"en": "Yes. This time it's over.",
+"v": "[warm, sure]",
+"d": "sefkat",
+"kayit": 0
+},
+"Tyr|Evrenlerin geleceği değişti.": {
+"k": "Tyr",
+"tr": "Evrenlerin geleceği değişti.",
+"en": "The future of the universes has changed.",
+"v": "[grave, thoughtful]",
+"d": "notr",
+"kayit": 0
+},
+"Heimdall|Ama bu savaşın bedelini unutmayacağız.": {
+"k": "Heimdall",
+"tr": "Ama bu savaşın bedelini unutmayacağız.",
+"en": "But we will not forget the price of this war.",
+"v": "[solemn]",
+"d": "huzun",
+"kayit": 0
+},
+"Thor|Unutmayacağız.": {
+"k": "Thor",
+"tr": "Unutmayacağız.",
+"en": "We will not forget.",
+"v": "[low, a vow]",
+"d": "huzun",
+"kayit": 0
+},
+"Loki|Peki şimdi... Yarım kalan çayımızı içebilir miyiz?": {
+"k": "Loki",
+"tr": "Peki şimdi... Yarım kalan çayımızı içebilir miyiz?",
+"en": "So now... Can we drink the tea we left unfinished?",
+"v": "[light, hopeful]",
+"d": "gulus",
+"kayit": 0
+},
+"Thor|Umarım bu kez biraz daha iyidir.": {
+"k": "Thor",
+"tr": "Umarım bu kez biraz daha iyidir.",
+"en": "I hope it's a little better this time.",
+"v": "[smiling, easy at last]",
+"d": "gulus",
+"kayit": 0
+},
+"Loki|Bundan daha kötüsü olamaz.": {
+"k": "Loki",
+"tr": "Bundan daha kötüsü olamaz.",
+"en": "It could not be worse than this.",
+"v": "[deadpan, fond]",
+"d": "alay",
+"kayit": 0
+},
+"Viktor|Senin de sonun geldi, Asgardlı.": {
+"k": "Viktor",
+"tr": "Senin de sonun geldi, Asgardlı.",
+"en": "Your end has come as well, Asgardian.",
+"v": "[quiet, without triumph]",
+"d": "notr",
+"kayit": 0
+},
+"Viktor|Bir zamanlar evrenlerin kurtarıcısı olarak anılacaktın.": {
+"k": "Viktor",
+"tr": "Bir zamanlar evrenlerin kurtarıcısı olarak anılacaktın.",
+"en": "Once, you would have been remembered as the saviour of the universes.",
+"v": "[almost regretful]",
+"d": "yorgun",
+"kayit": 0
+},
+"Loki|Hayır...": {
+"k": "Loki",
+"tr": "Hayır...",
+"en": "No...",
+"v": "[a whisper, disbelieving]",
+"d": "aci",
+"kayit": 0
+},
+"Heimdall|Thor...#2": {
+"k": "Heimdall",
+"tr": "Thor...",
+"en": "Thor...",
+"v": "[stricken, eyes unseeing]",
+"d": "huzun",
+"kayit": 0
+},
+"Tyr|Onu kaybettik.": {
+"k": "Tyr",
+"tr": "Onu kaybettik.",
+"en": "We have lost him.",
+"v": "[hoarse, stone-faced]",
+"d": "huzun",
+"kayit": 0
+},
+"Viktor|Bir zamanlar milyonlarca gerçeklik vardı.": {
+"k": "Viktor",
+"tr": "Bir zamanlar milyonlarca gerçeklik vardı.",
+"en": "Once, there were millions of realities.",
+"v": "[from the throne, calm, addressing the hall]",
+"d": "notr",
+"kayit": 0
+},
+"Viktor|Birbirleriyle savaşan, birbirlerini yok eden ve hiçbir zaman huzur bulamayan dünyalar.": {
+"k": "Viktor",
+"tr": "Birbirleriyle savaşan, birbirlerini yok eden ve hiçbir zaman huzur bulamayan dünyalar.",
+"en": "Worlds that warred with one another, destroyed one another, and never found peace.",
+"v": "[measured, a weary judgment]",
+"d": "yorgun",
+"kayit": 0
+},
+"Viktor|Artık yalnızca bir gerçeklik var.": {
+"k": "Viktor",
+"tr": "Artık yalnızca bir gerçeklik var.",
+"en": "Now there is only one reality.",
+"v": "[settling back, satisfied]",
+"d": "gurur",
+"kayit": 0
+},
+"Viktor|Benim gerçekliğim.": {
+"k": "Viktor",
+"tr": "Benim gerçekliğim.",
+"en": "My reality.",
+"v": "[low, absolute]",
+"d": "gurur",
+"kayit": 0
+},
+"Viktor|Ve bu kez... Kimse bana sahip olduklarımı kaybettiremeyecek.": {
+"k": "Viktor",
+"tr": "Ve bu kez... Kimse bana sahip olduklarımı kaybettiremeyecek.",
+"en": "And this time... No one will make me lose what I have.",
+"v": "[quiet, the wound still there]",
+"d": "huzun",
+"kayit": 0
+},
+"Insan|Tahliye merkezi düştü. Tekrar ediyorum, tahliye merkezi düştü!": {
+"k": "Insan",
+"tr": "Tahliye merkezi düştü. Tekrar ediyorum, tahliye merkezi düştü!",
+"en": "The evacuation centre has fallen. I repeat, the evacuation centre has fallen!",
+"v": "[radio recording, panicked, through static]",
+"d": "korku",
+"kayit": 1
+},
+"Insan|Gökyüzünde... Ne olduklarını bilmiyorum. Bizi görüyorlar.": {
+"k": "Insan",
+"tr": "Gökyüzünde... Ne olduklarını bilmiyorum. Bizi görüyorlar.",
+"en": "In the sky... I don't know what they are. They can see us.",
+"v": "[radio recording, hushed, terrified]",
+"d": "fisilti",
+"kayit": 1
+},
+"Insan|Eğer birileri bu kaydı dinliyorsa... Lütfen... Bizi unutmayın.": {
+"k": "Insan",
+"tr": "Eğer birileri bu kaydı dinliyorsa... Lütfen... Bizi unutmayın.",
+"en": "If anyone is listening to this recording... Please... Do not forget us.",
+"v": "[radio recording, exhausted, a resigned plea]",
+"d": "duygulu",
+"kayit": 1
+},
+"Loki|Thor...": {
+"k": "Loki",
+"tr": "Thor...",
+"en": "Thor...",
+"v": "[gentle, careful]",
+"d": "sefkat",
+"kayit": 0
+},
+"Thor|Bu insanların tek istediği yaşamaktı.": {
+"k": "Thor",
+"tr": "Bu insanların tek istediği yaşamaktı.",
+"en": "All these people wanted was to live.",
+"v": "[thick, staring at the device]",
+"d": "aci",
+"kayit": 0
+},
+"Loki|Biliyorum.": {
+"k": "Loki",
+"tr": "Biliyorum.",
+"en": "I know.",
+"v": "[quiet]",
+"d": "huzun",
+"kayit": 0
+},
+"Thor|Bunu yapan kişi bunun ne anlama geldiğini bilmiyor.": {
+"k": "Thor",
+"tr": "Bunu yapan kişi bunun ne anlama geldiğini bilmiyor.",
+"en": "Whoever did this does not know what it means.",
+"v": "[low, anger gathering]",
+"d": "ofke",
+"kayit": 0
+},
+"Loki|Belki de biliyor. Ve yine de yapıyor.": {
+"k": "Loki",
+"tr": "Belki de biliyor. Ve yine de yapıyor.",
+"en": "Or perhaps they do know. And do it anyway.",
+"v": "[quiet, unsentimental]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|O zaman onu durduracağım.": {
+"k": "Thor",
+"tr": "O zaman onu durduracağım.",
+"en": "Then I will stop them.",
+"v": "[a vow]",
+"d": "azim",
+"kayit": 0
+},
+"Thor|Onları tanıyorsun.": {
+"k": "Thor",
+"tr": "Onları tanıyorsun.",
+"en": "You know them.",
+"v": "[flat, not a question]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Benden ne saklıyorsun?": {
+"k": "Thor",
+"tr": "Benden ne saklıyorsun?",
+"en": "What are you hiding from me?",
+"v": "[suspicious, patient]",
+"d": "azim",
+"kayit": 0
+},
+"Loki|Geçmişte bazı anlaşmalar yaptım.": {
+"k": "Loki",
+"tr": "Geçmişte bazı anlaşmalar yaptım.",
+"en": "I made a few bargains in the past.",
+"v": "[airy, evasive]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Yine mi?": {
+"k": "Thor",
+"tr": "Yine mi?",
+"en": "Again?",
+"v": "[weary disbelief]",
+"d": "yorgun",
+"kayit": 0
+},
+"Loki|Bana güven. Bu kez oldukça küçük bir anlaşmaydı.": {
+"k": "Loki",
+"tr": "Bana güven. Bu kez oldukça küçük bir anlaşmaydı.",
+"en": "Trust me. This time it was a rather small bargain.",
+"v": "[reassuring, too smooth]",
+"d": "gulus",
+"kayit": 0
+},
+"Thor|Ne kadar küçük?": {
+"k": "Thor",
+"tr": "Ne kadar küçük?",
+"en": "How small?",
+"v": "[deadpan]",
+"d": "notr",
+"kayit": 0
+},
+"Loki|Bir krallığı kurtarmam gerekiyordu.": {
+"k": "Loki",
+"tr": "Bir krallığı kurtarmam gerekiyordu.",
+"en": "I had to save a kingdom.",
+"v": "[casual, as if it were nothing]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Loki!": {
+"k": "Thor",
+"tr": "Loki!",
+"en": "Loki!",
+"v": "[sharp, scandalised]",
+"d": "ofke",
+"kayit": 0
+},
+"Loki|Ama kralı kurtarmam gerekmiyordu!": {
+"k": "Loki",
+"tr": "Ama kralı kurtarmam gerekmiyordu!",
+"en": "But I did not have to save the king!",
+"v": "[defensive, quick]",
+"d": "alay",
+"kayit": 0
+},
+"Loki|Görünüşe göre artık sana borçlu değilim.": {
+"k": "Loki",
+"tr": "Görünüşe göre artık sana borçlu değilim.",
+"en": "It seems I no longer owe you anything.",
+"v": "[pleased with himself]",
+"d": "gulus",
+"kayit": 0
+},
+"Thor|Bir gün borçlarının hesabını tutmaya başlayacağım.": {
+"k": "Thor",
+"tr": "Bir gün borçlarının hesabını tutmaya başlayacağım.",
+"en": "One day I am going to start keeping count of your debts.",
+"v": "[dry, tired fondness]",
+"d": "alay",
+"kayit": 0
+},
+"Loki|O gün gelmeden ölmeyi tercih ederim.": {
+"k": "Loki",
+"tr": "O gün gelmeden ölmeyi tercih ederim.",
+"en": "I would rather die before that day comes.",
+"v": "[cheerful]",
+"d": "gulus",
+"kayit": 0
+},
+"Tyr|Bir savaşçı her zaman kazanacağını düşünürse ilk yenilgisinde her şeyini kaybeder.": {
+"k": "Tyr",
+"tr": "Bir savaşçı her zaman kazanacağını düşünürse ilk yenilgisinde her şeyini kaybeder.",
+"en": "A warrior who thinks he will always win loses everything at his first defeat.",
+"v": "[measured, a teacher's weight]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Ben yenilgiden korkmam.": {
+"k": "Thor",
+"tr": "Ben yenilgiden korkmam.",
+"en": "I am not afraid of defeat.",
+"v": "[proud, easy]",
+"d": "gurur",
+"kayit": 0
+},
+"Tyr|Bunu söyleyen birçok savaşçı tanıdım.": {
+"k": "Tyr",
+"tr": "Bunu söyleyen birçok savaşçı tanıdım.",
+"en": "I have known many warriors who said that.",
+"v": "[quiet, heavy with memory]",
+"d": "huzun",
+"kayit": 0
+},
+"Thor|Peki ne yapmalıyım?": {
+"k": "Thor",
+"tr": "Peki ne yapmalıyım?",
+"en": "Then what should I do?",
+"v": "[sobered, listening]",
+"d": "notr",
+"kayit": 0
+},
+"Tyr|Yalnızca kazanmayı değil, kaybettiğinde neyi koruyacağını da bilmelisin.": {
+"k": "Tyr",
+"tr": "Yalnızca kazanmayı değil, kaybettiğinde neyi koruyacağını da bilmelisin.",
+"en": "You must know not only how to win, but also what you will protect when you lose.",
+"v": "[firm, the lesson itself]",
+"d": "azim",
+"kayit": 0
+},
+"Tyr|Yitirileni geri getiremeyiz. Ama daha fazlasını kaybetmeyeceğiz.": {
+"k": "Tyr",
+"tr": "Yitirileni geri getiremeyiz. Ama daha fazlasını kaybetmeyeceğiz.",
+"en": "We cannot bring back what is lost. But we will lose nothing more.",
+"v": "[solemn, an old oath spoken slowly]",
+"d": "azim",
+"kayit": 0
+},
+"Heimdall|Bütün evrenleri görebildiğimi sanıyordum.": {
+"k": "Heimdall",
+"tr": "Bütün evrenleri görebildiğimi sanıyordum.",
+"en": "I thought I could see every universe.",
+"v": "[over the link, troubled, humbled]",
+"d": "huzun",
+"kayit": 0
+},
+"Thor|Göremediğin şeyler de mi var?": {
+"k": "Thor",
+"tr": "Göremediğin şeyler de mi var?",
+"en": "So there are things you cannot see, too?",
+"v": "[surprised]",
+"d": "saskin",
+"kayit": 0
+},
+"Heimdall|Görmek başka, anlamak başka.": {
+"k": "Heimdall",
+"tr": "Görmek başka, anlamak başka.",
+"en": "Seeing is one thing. Understanding is another.",
+"v": "[over the link, quiet, rueful]",
+"d": "notr",
+"kayit": 0
+},
+"Heimdall|Viktor burada bir şey saklıyor.": {
+"k": "Heimdall",
+"tr": "Viktor burada bir şey saklıyor.",
+"en": "Viktor is hiding something here.",
+"v": "[over the link, tense, certain]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|Neyi?": {
+"k": "Thor",
+"tr": "Neyi?",
+"en": "What?",
+"v": "[low, wary]",
+"d": "notr",
+"kayit": 0
+},
+"Heimdall|Bütün gerçeklikleri tek noktada birleştirebilecek bir sistem.": {
+"k": "Heimdall",
+"tr": "Bütün gerçeklikleri tek noktada birleştirebilecek bir sistem.",
+"en": "A system that could merge all realities into a single point.",
+"v": "[over the link, grave, slow]",
+"d": "korku",
+"kayit": 0
+},
+"Odin|Güç, onu kullanabilen kişinin hakkı değildir.": {
+"k": "Odin",
+"tr": "Güç, onu kullanabilen kişinin hakkı değildir.",
+"en": "Power is not the right of the one who is able to use it.",
+"v": "[recorded, old, calm, deliberate]",
+"d": "notr",
+"kayit": 1
+},
+"Odin|Gerçek güç, onu ne zaman kullanmaman gerektiğini bilmektir.": {
+"k": "Odin",
+"tr": "Gerçek güç, onu ne zaman kullanmaman gerektiğini bilmektir.",
+"en": "True power is knowing when you must not use it.",
+"v": "[recorded, quiet authority]",
+"d": "gurur",
+"kayit": 1
+},
+"Odin|Bir gün senden daha güçlü bir düşmanla karşılaşacaksın.": {
+"k": "Odin",
+"tr": "Bir gün senden daha güçlü bir düşmanla karşılaşacaksın.",
+"en": "One day you will face an enemy stronger than you.",
+"v": "[recorded, grave, as if speaking straight to him]",
+"d": "notr",
+"kayit": 1
+},
+"Odin|O gün yalnızca kollarındaki güce güvenme. Neyi korumak için savaştığını hatırla.": {
+"k": "Odin",
+"tr": "O gün yalnızca kollarındaki güce güvenme. Neyi korumak için savaştığını hatırla.",
+"en": "On that day, do not rely only on the strength in your arms. Remember what you are fighting to protect.",
+"v": "[recorded, warmth under the sternness]",
+"d": "sefkat",
+"kayit": 1
+},
+"Thor|Seni özlüyorum, baba.": {
+"k": "Thor",
+"tr": "Seni özlüyorum, baba.",
+"en": "I miss you, Father.",
+"v": "[very quiet, to the hammer]",
+"d": "duygulu",
+"kayit": 0
+},
+"Cocuk|Baba, bugün benimle oynayacak mısın?": {
+"k": "Cocuk",
+"tr": "Baba, bugün benimle oynayacak mısın?",
+"en": "Dad, are you going to play with me today?",
+"v": "[recorded, a small boy, hopeful]",
+"d": "gulus",
+"kayit": 1
+},
+"Viktor|Birazdan, küçük dostum. Önce şu işi bitirmem gerekiyor.": {
+"k": "Viktor",
+"tr": "Birazdan, küçük dostum. Önce şu işi bitirmem gerekiyor.",
+"en": "In a little while, my little friend. First I have to finish this work.",
+"v": "[recorded, warm, distracted, no mask on the voice]",
+"d": "sefkat",
+"kayit": 1
+},
+"Cocuk|Hep böyle söylüyorsun.": {
+"k": "Cocuk",
+"tr": "Hep böyle söylüyorsun.",
+"en": "You always say that.",
+"v": "[recorded, a small sigh, not angry]",
+"d": "huzun",
+"kayit": 1
+},
+"Thor|Onların hiçbir suçu yoktu.": {
+"k": "Thor",
+"tr": "Onların hiçbir suçu yoktu.",
+"en": "They had done nothing wrong.",
+"v": "[quiet, aching]",
+"d": "huzun",
+"kayit": 0
+},
+"Loki|Hayır. Yoktu.": {
+"k": "Loki",
+"tr": "Hayır. Yoktu.",
+"en": "No. They had not.",
+"v": "[soft, no irony]",
+"d": "huzun",
+"kayit": 0
+},
+"Thor|Bir insan bu kadar büyük bir acıyı nasıl taşır?": {
+"k": "Thor",
+"tr": "Bir insan bu kadar büyük bir acıyı nasıl taşır?",
+"en": "How does a person carry a pain this great?",
+"v": "[half to himself]",
+"d": "aci",
+"kayit": 0
+},
+"Loki|Bazıları taşır. Bazıları da bütün dünyayı o acının içine sürükler.": {
+"k": "Loki",
+"tr": "Bazıları taşır. Bazıları da bütün dünyayı o acının içine sürükler.",
+"en": "Some carry it. And some drag the whole world into that pain.",
+"v": "[quiet, sober]",
+"d": "huzun",
+"kayit": 0
+},
+"Odin|Bir çekiç seni tanrı yapmaz, Thor.": {
+"k": "Odin",
+"tr": "Bir çekiç seni tanrı yapmaz, Thor.",
+"en": "A hammer does not make you a god, Thor.",
+"v": "[an echo from the past, stern, close]",
+"d": "azim",
+"kayit": 0
+},
+"Odin|Öyleyse hatırla.": {
+"k": "Odin",
+"tr": "Öyleyse hatırla.",
+"en": "Then remember it.",
+"v": "[fading, firm]",
+"d": "azim",
+"kayit": 0
+},
+"Thor|Bir gün sana güvenebileceğimi düşünmek istiyorum.": {
+"k": "Thor",
+"tr": "Bir gün sana güvenebileceğimi düşünmek istiyorum.",
+"en": "I would like to think that one day I will be able to trust you.",
+"v": "[half joking, half not]",
+"d": "gulus",
+"kayit": 0
+},
+"Loki|Bu harika. Ben de bir gün senin düşünmeden hareket etmeyeceğini görmek istiyorum.": {
+"k": "Loki",
+"tr": "Bu harika. Ben de bir gün senin düşünmeden hareket etmeyeceğini görmek istiyorum.",
+"en": "Wonderful. And I would like to see the day you do not act without thinking.",
+"v": "[bright, needling]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|O gün geldiğinde ikimiz de çok şaşıracağız.": {
+"k": "Thor",
+"tr": "O gün geldiğinde ikimiz de çok şaşıracağız.",
+"en": "When that day comes, we will both be very surprised.",
+"v": "[amused]",
+"d": "gulus",
+"kayit": 0
+},
+"Loki|Kesinlikle.": {
+"k": "Loki",
+"tr": "Kesinlikle.",
+"en": "Absolutely.",
+"v": "[dry agreement]",
+"d": "alay",
+"kayit": 0
+},
+"Tyr|Her savaşı kazanamazsın.": {
+"k": "Tyr",
+"tr": "Her savaşı kazanamazsın.",
+"en": "You cannot win every battle.",
+"v": "[matter-of-fact, gruff]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|O halde kaybetmemem gereken savaşı seçerim.": {
+"k": "Thor",
+"tr": "O halde kaybetmemem gereken savaşı seçerim.",
+"en": "Then I will choose the battle I must not lose.",
+"v": "[thoughtful, sure]",
+"d": "azim",
+"kayit": 0
+},
+"Tyr|İşte bu yüzden lider olabilirsin.": {
+"k": "Tyr",
+"tr": "İşte bu yüzden lider olabilirsin.",
+"en": "And that is why you can be a leader.",
+"v": "[rare approval]",
+"d": "gurur",
+"kayit": 0
+},
+"Heimdall|Bazı şeyleri saklayabileceğini düşünüyorsun.": {
+"k": "Heimdall",
+"tr": "Bazı şeyleri saklayabileceğini düşünüyorsun.",
+"en": "You think you can hide certain things.",
+"v": "[calm, all-seeing]",
+"d": "notr",
+"kayit": 0
+},
+"Loki|Ben birçok şeyi saklayabilirim.": {
+"k": "Loki",
+"tr": "Ben birçok şeyi saklayabilirim.",
+"en": "I can hide a great many things.",
+"v": "[smug]",
+"d": "alay",
+"kayit": 0
+},
+"Heimdall|Benden değil.": {
+"k": "Heimdall",
+"tr": "Benden değil.",
+"en": "Not from me.",
+"v": "[flat, certain]",
+"d": "notr",
+"kayit": 0
+},
+"Loki|İşte bu yüzden seninle konuşmayı sevmiyorum.": {
+"k": "Loki",
+"tr": "İşte bu yüzden seninle konuşmayı sevmiyorum.",
+"en": "And that is why I do not like talking to you.",
+"v": "[sour]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Bütün bu dünyaları görebiliyor musun?": {
+"k": "Thor",
+"tr": "Bütün bu dünyaları görebiliyor musun?",
+"en": "Can you see all of these worlds?",
+"v": "[curious, looking out]",
+"d": "notr",
+"kayit": 0
+},
+"Heimdall|Hayır.": {
+"k": "Heimdall",
+"tr": "Hayır.",
+"en": "No.",
+"v": "[quiet]",
+"d": "huzun",
+"kayit": 0
+},
+"Thor|Neden?": {
+"k": "Thor",
+"tr": "Neden?",
+"en": "Why?",
+"v": "[surprised]",
+"d": "saskin",
+"kayit": 0
+},
+"Heimdall|Çünkü artık bazıları yok.": {
+"k": "Heimdall",
+"tr": "Çünkü artık bazıları yok.",
+"en": "Because some of them no longer exist.",
+"v": "[low, mourning]",
+"d": "huzun",
+"kayit": 0
+},
+"Loki|Sen hiç gülümsemeyi düşündün mü?": {
+"k": "Loki",
+"tr": "Sen hiç gülümsemeyi düşündün mü?",
+"en": "Have you ever thought of smiling?",
+"v": "[idly provoking]",
+"d": "alay",
+"kayit": 0
+},
+"Tyr|Savaş kazanmayı düşündüğün kadar mı?": {
+"k": "Tyr",
+"tr": "Savaş kazanmayı düşündüğün kadar mı?",
+"en": "As much as you have thought of winning a battle?",
+"v": "[deadpan]",
+"d": "alay",
+"kayit": 0
+},
+"Loki|Bu kişiseldi.": {
+"k": "Loki",
+"tr": "Bu kişiseldi.",
+"en": "That was personal.",
+"v": "[wounded dignity]",
+"d": "saskin",
+"kayit": 0
+},
+"Tyr|Öyle olması gerekiyordu.": {
+"k": "Tyr",
+"tr": "Öyle olması gerekiyordu.",
+"en": "It was meant to be.",
+"v": "[satisfied, flat]",
+"d": "gurur",
+"kayit": 0
+}
 }

@@ -1,0 +1,42 @@
+{
+ "g03": {
+  "no": 3,
+  "ad": "Yıldızlar Birer Birer Sönüyor",
+  "baslik": "GÖREV 3 – YILDIZLAR BİRER BİRER SÖNÜYOR",
+  "konum": "Asgard – Gözlem Salonu",
+  "liste": "Yıldızlar Birer Birer Sönüyor – Asgard",
+  "ozet": "Asgard'ın gözlem salonunda Heimdall evrenlerin haritasını açar: ışıklar birer birer sönmektedir. Ekip saldırıların ardındaki izi arar ve henüz kurtarılabilecek bir dünyaya gitmeye karar verir.",
+  "hedefler": [],
+  "anlar": [
+   {"an": "acilis", "tur": "sinematik", "ne_zaman": "Görev başında: ekip Asgard'a döner, gözlem salonunda harita açılır, ışıklar sönmeye başlar."},
+   {"an": "muhur", "tur": "sinematik", "ne_zaman": "Devamı: haritanın ortasında bilinmeyen sembol belirir, Loki tanır.", "devam": 1},
+   {"an": "karar", "tur": "sinematik", "ne_zaman": "Devamı: Heimdall sembolün enerjisini inceler; alternatif Midgard'a gitme kararı ve Bifrost.", "devam": 1}
+  ],
+  "akis": [
+   {"an": "acilis", "olay": "Thor ve ekibi Asgard'a geri döner."},
+   {"an": "acilis", "olay": "Heimdall, Asgard'ın büyük gözlem salonunda farklı evrenleri gösteren bir haritayı açar. Yüzlerce ışık noktası görünür. Birer birer sönmeye başlarlar."},
+   {"an": "acilis", "k": "Loki", "tr": "Bu kadar çok gerçeklik... Hepsi aynı anda mı?", "en": "So many realities... All at the same time?", "v": "[hushed, unsettled]", "d": "saskin", "j": "yok", "kam": "nesne", "bekle": 0.5},
+   {"an": "acilis", "k": "Heimdall", "tr": "Hayır. Sırayla.", "en": "No. One after another.", "v": "[grave, eyes on the map]", "d": "huzun", "j": "yok", "kam": "yakin", "bekle": 0.7},
+   {"an": "acilis", "k": "Tyr", "tr": "Bu bir istila değil. Planlı bir yok etme operasyonu.", "en": "This isn't an invasion. It's a planned operation of destruction.", "v": "[cold, a strategist's verdict]", "d": "azim", "j": "kolKavustur", "kam": "yakin", "bekle": 0.6},
+   {"an": "acilis", "k": "Thor", "tr": "Kim yapıyor bunu?", "en": "Who is doing this?", "v": "[anger held down]", "d": "ofke", "j": "yok", "kam": "omuz", "bekle": 0.8},
+   {"an": "muhur", "olay": "Heimdall bir anda durur. Haritanın ortasında bilinmeyen bir sembol belirir. Loki sembole yaklaşır."},
+   {"an": "muhur", "k": "Loki", "tr": "Bu bir cadı mührü.", "en": "That is a witch's seal.", "v": "[quiet, recognising it]", "d": "notr", "j": "isaret", "kam": "nesne", "bekle": 0.6},
+   {"an": "muhur", "k": "Tyr", "tr": "Nereden biliyorsun?", "en": "How do you know?", "v": "[suspicious]", "d": "notr", "j": "yok", "kam": "yakin", "bekle": 0.3},
+   {"an": "muhur", "k": "Loki", "tr": "Çünkü daha önce gördüm.", "en": "Because I have seen one before.", "v": "[evasive, light]", "d": "notr", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "muhur", "k": "Thor", "tr": "Nerede?", "en": "Where?", "v": "[blunt]", "d": "notr", "j": "yok", "kam": "omuz", "bekle": 0.3},
+   {"an": "muhur", "k": "Loki", "tr": "Uzun hikâye.", "en": "Long story.", "v": "[breezy, dodging]", "d": "alay", "j": "omuzSilk", "kam": "yakin", "bekle": 0.5},
+   {"an": "muhur", "k": "Thor", "tr": "Loki.", "en": "Loki.", "v": "[flat warning]", "d": "azim", "j": "yok", "kam": "cokyakin", "bekle": 0.6},
+   {"an": "muhur", "k": "Loki", "tr": "Peki. Çok uzun hikâye.", "en": "Fine. A very long story.", "v": "[mock surrender]", "d": "alay", "j": "elKaldir", "kam": "yakin", "bekle": 0.6},
+   {"an": "karar", "olay": "Heimdall sembolün çevresindeki enerjiyi inceler."},
+   {"an": "karar", "k": "Heimdall", "tr": "Bütün saldırıların merkezinde tek bir varlık var. Fakat yüzünü göremiyorum.", "en": "At the centre of every attack there is a single being. But I cannot see its face.", "v": "[focused, frustrated]", "d": "notr", "j": "dusun", "kam": "yakin", "bekle": 0.7},
+   {"an": "karar", "k": "Tyr", "tr": "Öyleyse onu bulacağız.", "en": "Then we will find it.", "v": "[resolute]", "d": "azim", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "karar", "k": "Thor", "tr": "Beni bir sonraki saldırının olduğu yere götürün.", "en": "Take me to where the next attack is.", "v": "[firm, impatient]", "d": "azim", "j": "yok", "kam": "iki", "bekle": 0.5},
+   {"an": "karar", "k": "Heimdall", "tr": "Alternatif bir Midgard tespit ettim. Henüz tamamen yok edilmemiş.", "en": "I have found an alternate Midgard. It has not yet been completely destroyed.", "v": "[measured, a thread of hope]", "d": "notr", "j": "isaret", "kam": "nesne", "bekle": 0.5},
+   {"an": "karar", "k": "Thor", "tr": "Öyleyse hâlâ kurtarabileceğimiz bir şey var.", "en": "Then there is still something we can save.", "v": "[quiet, determined]", "d": "azim", "j": "yok", "kam": "yakin", "bekle": 0.6},
+   {"an": "karar", "k": "Loki", "tr": "Bu kez çayı da yanımıza alalım mı?", "en": "Shall we bring the tea along this time?", "v": "[light, testing the mood]", "d": "alay", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "karar", "k": "Thor", "tr": "Loki.", "en": "Loki.", "v": "[flat warning]", "d": "azim", "j": "yok", "kam": "omuz", "bekle": 0.4},
+   {"an": "karar", "k": "Loki", "tr": "Tamam. Şakaydı.", "en": "All right. It was a joke.", "v": "[hands up, quieter]", "d": "notr", "j": "elKaldir", "kam": "yakin", "bekle": 0.5},
+   {"an": "karar", "olay": "Heimdall Bifrost'u açar."}
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "g05": {
+  "no": 5,
+  "ad": "Cadıların Mührü",
+  "baslik": "GÖREV 5 – CADILARIN MÜHRÜ",
+  "konum": "Gölge Boyutu",
+  "liste": "Cadıların Mührü – Gölge Boyutu",
+  "ozet": "Thor ve Loki, saldırıları yöneten büyüyü çözmek için cadıların Gölge Boyutu'na girer. Loki'nin büyüsüyle mühürlü kapıları aşıp büyü merkezine ve cadı liderine ulaşmaya çalışırlar.",
+  "not": "Bu görevde Loki ön plana çıkar.",
+  "hedefler": [
+   "Büyü mühürlerini bul.",
+   "Cadı muhafızlarını yen.",
+   "Loki'nin büyüyle açtığı kapılardan ilerle.",
+   "Büyü merkezini yok et.",
+   "Cadı lideriyle savaş."
+  ],
+  "anlar": [
+   {"an": "acilis", "tur": "sinematik", "ne_zaman": "Görev başında: Thor ve Loki mor göklü Gölge Boyutu'na varır."},
+   {"an": "kapi", "tur": "sinematik", "ne_zaman": "Devamı: Loki mühürlü bir kapının önünde durur.", "devam": 1},
+   {"an": "oynanis", "tur": "oynanis", "ne_zaman": "Kapı sahnesinden sonra: oynanış başlar, hedefler gösterilir."},
+   {"an": "cadi_lideri", "tur": "sinematik", "baslik": "CADI LİDERİ", "ne_zaman": "Cadı lideriyle karşılaşma (son hedef: cadı lideriyle savaş)."},
+   {"an": "gorev_sonu", "tur": "sinematik", "baslik": "GÖREV SONU", "ne_zaman": "Cadı lideri yenildikten sonra: Loki mühürleri inceler, büyülü haritayı açar."}
+  ],
+  "akis": [
+   {"an": "acilis", "olay": "Asgard'a dönmeden önce Thor ve Loki, saldırıları yöneten büyülü sistemi çözmek için Heimdall'ın belirlediği bir ara boyuta gider. Bu boyut, Viktor'un cadı ordularının kullandığı eski bir büyü merkezidir."},
+   {"an": "acilis", "olay": "Gökyüzü karanlık mor renktedir. Yerde devasa büyü sembolleri bulunur."},
+   {"an": "acilis", "olay": "Loki çevresine bakar."},
+   {"an": "acilis", "k": "Loki", "tr": "Burası eskiden de güzel değildi.", "en": "This place wasn't lovely in the old days, either.", "v": "[dry, looking around with distaste]", "d": "alay", "j": "yok", "kam": "genis", "bekle": 0.5},
+   {"an": "acilis", "k": "Thor", "tr": "Daha önce geldin mi?", "en": "You've been here before?", "v": "[surprised, suspicious]", "d": "saskin", "j": "yok", "kam": "iki", "bekle": 0.3},
+   {"an": "acilis", "k": "Loki", "tr": "Ne yazık ki.", "en": "Unfortunately.", "v": "[flat, rueful]", "d": "yorgun", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "acilis", "k": "Thor", "tr": "Bunu neden söylemedin?", "en": "Why didn't you say so?", "v": "[exasperated]", "d": "saskin", "j": "yok", "kam": "omuz", "bekle": 0.3},
+   {"an": "acilis", "k": "Loki", "tr": "Çünkü senin her şeyi bilmek gibi sinir bozucu bir alışkanlığın var.", "en": "Because you have an irritating habit of wanting to know everything.", "v": "[needling, airy]", "d": "alay", "j": "omuzSilk", "kam": "yakin", "bekle": 0.6},
+   {"an": "kapi", "olay": "Loki bir kapının önünde durur."},
+   {"an": "kapi", "k": "Loki", "tr": "Bunlar sıradan cadılar değil. Birinin iradesiyle hareket ediyorlar.", "en": "These are no ordinary witches. They move by someone's will.", "v": "[serious now, studying the gate]", "d": "notr", "j": "dusun", "kam": "nesne", "bekle": 0.5},
+   {"an": "kapi", "k": "Thor", "tr": "Kim?", "en": "Who?", "v": "[low]", "d": "notr", "j": "yok", "kam": "omuz", "bekle": 0.4},
+   {"an": "kapi", "k": "Loki", "tr": "Bir hükümdar.", "en": "A sovereign.", "v": "[quiet, certain]", "d": "notr", "j": "yok", "kam": "cokyakin", "bekle": 1.0},
+   {"an": "oynanis", "oyun": "OYNANIŞ", "hedef": 1},
+   {"an": "cadi_lideri", "k": "Cadi", "tr": "Efendimizin iradesine karşı koyamazsınız.", "en": "You cannot stand against our master's will.", "v": "[cold, echoing, ceremonial]", "d": "gurur", "j": "elKaldir", "kam": "genis", "bekle": 0.5, "ad": "Cadı"},
+   {"an": "cadi_lideri", "k": "Thor", "tr": "Efendiniz kim?", "en": "Who is your master?", "v": "[demanding]", "d": "azim", "j": "yok", "kam": "omuz", "bekle": 0.4},
+   {"an": "cadi_lideri", "k": "Cadi", "tr": "Bütün gerçekliklerin son hükümdarı.", "en": "The last sovereign of all realities.", "v": "[reverent, chilling]", "d": "gurur", "j": "yok", "kam": "yakin", "bekle": 0.6, "ad": "Cadı"},
+   {"an": "cadi_lideri", "k": "Loki", "tr": "Ne kadar mütevazı.", "en": "How modest.", "v": "[deadpan]", "d": "alay", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "cadi_lideri", "k": "Cadi", "tr": "Viktor sizi bekliyor.", "en": "Viktor is waiting for you.", "v": "[soft, a threat spoken like a promise]", "d": "gurur", "j": "yok", "kam": "cokyakin", "bekle": 1.2, "tepki": {"thor": "saskin", "loki": "saskin"}, "ad": "Cadı"},
+   {"an": "cadi_lideri", "olay": "Thor ve Loki birbirlerine bakar."},
+   {"an": "cadi_lideri", "k": "Thor", "tr": "Viktor...", "en": "Viktor...", "v": "[under his breath, weighing the name]", "d": "notr", "j": "yok", "kam": "cokyakin", "bekle": 1.0},
+   {"an": "gorev_sonu", "olay": "Loki yerdeki mühürleri inceler."},
+   {"an": "gorev_sonu", "k": "Loki", "tr": "İşte şimdi sorunlarımızın adını biliyoruz.", "en": "So. Now we know the name of our troubles.", "v": "[wry, crouched over the seals]", "d": "alay", "j": "yok", "kam": "yakin", "bekle": 0.5},
+   {"an": "gorev_sonu", "k": "Thor", "tr": "Viktor.", "en": "Viktor.", "v": "[grim, committing it to memory]", "d": "azim", "j": "yok", "kam": "cokyakin", "bekle": 0.7},
+   {"an": "gorev_sonu", "k": "Loki", "tr": "Onu tanıyor musun?", "en": "Do you know him?", "v": "[glancing up]", "d": "notr", "j": "yok", "kam": "iki", "bekle": 0.3},
+   {"an": "gorev_sonu", "k": "Thor", "tr": "Hayır. Ama yakında tanıyacağım.", "en": "No. But I soon will.", "v": "[cold promise]", "d": "azim", "j": "yok", "kam": "yakin", "bekle": 0.7},
+   {"an": "gorev_sonu", "olay": "Loki büyülü bir harita açar. Farklı evrenlere giden enerji hatları görülür."},
+   {"an": "gorev_sonu", "k": "Loki", "tr": "Bak. Sentineller bu merkezlerden yönlendiriliyor.", "en": "Look. The Sentinels are being directed from these centres.", "v": "[focused, pointing at the map]", "d": "notr", "j": "isaret", "kam": "nesne", "bekle": 0.4},
+   {"an": "gorev_sonu", "k": "Thor", "tr": "Hepsini kapatabilir miyiz?", "en": "Can we shut them all down?", "v": "[practical, hopeful]", "d": "notr", "j": "yok", "kam": "omuz", "bekle": 0.3},
+   {"an": "gorev_sonu", "k": "Loki", "tr": "Hayır. Ama merkezlerine ulaşabiliriz.", "en": "No. But we can reach their centre.", "v": "[sly, already planning]", "d": "azim", "j": "hayir", "kam": "yakin", "bekle": 0.6}
+  ]
+ }
+}

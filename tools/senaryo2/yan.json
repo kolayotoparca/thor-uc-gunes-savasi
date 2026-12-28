@@ -1,0 +1,184 @@
+{
+ "y1": {
+  "no": 1,
+  "ad": "Son Mesaj",
+  "baslik": "YAN GÖREV 1 – SON MESAJ",
+  "konum": "Yok Edilmiş Dünya",
+  "ozet": "Thor, yok edilmiş Dünya'da hâlâ yayın yapan bir acil durum sinyali bulur. Üç sinyal kaynağına ulaşıp geride kalan yardım kayıtlarını dinler.",
+  "not": "Bu görev Thor'un Dünya'ya karşı hissettiği sorumluluğu güçlendirir.",
+  "hedefler": [],
+  "anlar": [
+   {"an": "giris", "tur": "oynanis", "ne_zaman": "Yan görev başlangıcı: Thor acil durum sinyalini bulur; üç sinyal kaynağı işaretlenir."},
+   {"an": "kayit1", "tur": "tetik", "ne_zaman": "Oyuncu birinci sinyal kaynağına ulaştığında."},
+   {"an": "kayit2", "tur": "tetik", "ne_zaman": "Oyuncu ikinci sinyal kaynağına ulaştığında."},
+   {"an": "kayit3", "tur": "tetik", "ne_zaman": "Oyuncu üçüncü sinyal kaynağına ulaştığında."},
+   {"an": "kayit_sonrasi", "tur": "sinematik", "ne_zaman": "Üçüncü kaydın hemen ardından: Thor ile Loki.", "devam": 1}
+  ],
+  "akis": [
+   {"an": "giris", "olay": "Thor, Sentinel saldırısından sonra Dünya'da kalan bir acil durum sinyali bulur. Bu sinyal yaşayan birinden gelmemektedir. Bir zamanlar gönderilmiş bir yardım kaydıdır."},
+   {"an": "giris", "oyun": "Oyuncu üç farklı sinyal kaynağına ulaşmalıdır."},
+   {"an": "kayit1", "yazi": "İlk kayıt:"},
+   {"an": "kayit1", "k": "Insan", "tr": "Tahliye merkezi düştü. Tekrar ediyorum, tahliye merkezi düştü!", "en": "The evacuation centre has fallen. I repeat, the evacuation centre has fallen!", "v": "[radio recording, panicked, through static]", "d": "korku", "j": "yok", "kam": "nesne", "bekle": 0.6, "kayit": 1, "ad": "İnsan Kaydı"},
+   {"an": "kayit2", "yazi": "İkinci kayıt:"},
+   {"an": "kayit2", "k": "Insan", "tr": "Gökyüzünde... Ne olduklarını bilmiyorum. Bizi görüyorlar.", "en": "In the sky... I don't know what they are. They can see us.", "v": "[radio recording, hushed, terrified]", "d": "fisilti", "j": "yok", "kam": "nesne", "bekle": 0.9, "kayit": 1, "ad": "İnsan Kaydı"},
+   {"an": "kayit3", "yazi": "Üçüncü kayıt:"},
+   {"an": "kayit3", "k": "Insan", "tr": "Eğer birileri bu kaydı dinliyorsa... Lütfen... Bizi unutmayın.", "en": "If anyone is listening to this recording... Please... Do not forget us.", "v": "[radio recording, exhausted, a resigned plea]", "d": "duygulu", "j": "yok", "kam": "dinleyen", "bekle": 2.0, "kayit": 1, "tepki": {"thor": "huzun"}, "ad": "İnsan Kaydı"},
+   {"an": "kayit_sonrasi", "olay": "Thor sessiz kalır."},
+   {"an": "kayit_sonrasi", "k": "Loki", "tr": "Thor...", "en": "Thor...", "v": "[gentle, careful]", "d": "sefkat", "j": "yok", "kam": "iki", "bekle": 0.7},
+   {"an": "kayit_sonrasi", "k": "Thor", "tr": "Bu insanların tek istediği yaşamaktı.", "en": "All these people wanted was to live.", "v": "[thick, staring at the device]", "d": "aci", "j": "yok", "kam": "cokyakin", "bekle": 0.9},
+   {"an": "kayit_sonrasi", "k": "Loki", "tr": "Biliyorum.", "en": "I know.", "v": "[quiet]", "d": "huzun", "j": "yok", "kam": "yakin", "bekle": 0.6},
+   {"an": "kayit_sonrasi", "k": "Thor", "tr": "Bunu yapan kişi bunun ne anlama geldiğini bilmiyor.", "en": "Whoever did this does not know what it means.", "v": "[low, anger gathering]", "d": "ofke", "j": "yok", "kam": "yakin", "bekle": 0.5},
+   {"an": "kayit_sonrasi", "k": "Loki", "tr": "Belki de biliyor. Ve yine de yapıyor.", "en": "Or perhaps they do know. And do it anyway.", "v": "[quiet, unsentimental]", "d": "notr", "j": "yok", "kam": "yakin", "bekle": 0.9},
+   {"an": "kayit_sonrasi", "k": "Thor", "tr": "O zaman onu durduracağım.", "en": "Then I will stop them.", "v": "[a vow]", "d": "azim", "j": "yumruk", "kam": "cokyakin", "bekle": 1.2}
+  ]
+ },
+ "y2": {
+  "no": 2,
+  "ad": "Loki'nin Borcu",
+  "baslik": "YAN GÖREV 2 – LOKI'NİN BORCU",
+  "konum": "Cadıların Gölge Boyutu",
+  "ozet": "Loki, geçmişte anlaşma yaptığı eski bir cadı grubunun izini bulur. Thor'la birlikte büyü mühürlerini çözerken eski bir borcun hesabı da açılır.",
+  "hedefler": [],
+  "anlar": [
+   {"an": "giris", "tur": "oynanis", "ne_zaman": "Yan görev başlangıcı: Loki eski cadı grubunun izlerini bulur; mühürler çözülecek."},
+   {"an": "anlasma", "tur": "tetik", "ne_zaman": "Mühürler çözülürken (görev sırasında)."},
+   {"an": "gorev_sonu", "tur": "sinematik", "ne_zaman": "Görev sonunda: Loki eski anlaşmayı bozar, büyülü bağlantılardan biri kalkar."}
+  ],
+  "akis": [
+   {"an": "giris", "olay": "Loki, geçmişte bir büyü anlaşması yaptığı eski bir cadı grubunun izlerini bulur. Bu grubun üyeleri artık Viktor'a hizmet etmektedir."},
+   {"an": "giris", "oyun": "Oyuncu Loki ile birlikte büyü mühürlerini çözmelidir."},
+   {"an": "anlasma", "k": "Thor", "tr": "Onları tanıyorsun.", "en": "You know them.", "v": "[flat, not a question]", "d": "notr", "j": "yok", "kam": "iki", "bekle": 0.4},
+   {"an": "anlasma", "k": "Loki", "tr": "Ne yazık ki.", "en": "Unfortunately.", "v": "[flat, rueful]", "d": "yorgun", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "anlasma", "k": "Thor", "tr": "Benden ne saklıyorsun?", "en": "What are you hiding from me?", "v": "[suspicious, patient]", "d": "azim", "j": "kolKavustur", "kam": "omuz", "bekle": 0.5},
+   {"an": "anlasma", "k": "Loki", "tr": "Geçmişte bazı anlaşmalar yaptım.", "en": "I made a few bargains in the past.", "v": "[airy, evasive]", "d": "alay", "j": "omuzSilk", "kam": "yakin", "bekle": 0.4},
+   {"an": "anlasma", "k": "Thor", "tr": "Yine mi?", "en": "Again?", "v": "[weary disbelief]", "d": "yorgun", "j": "yok", "kam": "yakin", "bekle": 0.3},
+   {"an": "anlasma", "k": "Loki", "tr": "Bana güven. Bu kez oldukça küçük bir anlaşmaydı.", "en": "Trust me. This time it was a rather small bargain.", "v": "[reassuring, too smooth]", "d": "gulus", "j": "elKaldir", "kam": "yakin", "bekle": 0.4},
+   {"an": "anlasma", "k": "Thor", "tr": "Ne kadar küçük?", "en": "How small?", "v": "[deadpan]", "d": "notr", "j": "yok", "kam": "omuz", "bekle": 0.4},
+   {"an": "anlasma", "k": "Loki", "tr": "Bir krallığı kurtarmam gerekiyordu.", "en": "I had to save a kingdom.", "v": "[casual, as if it were nothing]", "d": "alay", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "anlasma", "k": "Thor", "tr": "Loki!", "en": "Loki!", "v": "[sharp, scandalised]", "d": "ofke", "j": "yok", "kam": "yakin", "bekle": 0.2},
+   {"an": "anlasma", "k": "Loki", "tr": "Ama kralı kurtarmam gerekmiyordu!", "en": "But I did not have to save the king!", "v": "[defensive, quick]", "d": "alay", "j": "elKaldir", "kam": "yakin", "bekle": 0.6},
+   {"an": "gorev_sonu", "olay": "Görev sonunda Loki eski anlaşmayı bozarak Viktor'un büyülü bağlantılarından birini ortadan kaldırır."},
+   {"an": "gorev_sonu", "k": "Loki", "tr": "Görünüşe göre artık sana borçlu değilim.", "en": "It seems I no longer owe you anything.", "v": "[pleased with himself]", "d": "gulus", "j": "yok", "kam": "iki", "bekle": 0.4},
+   {"an": "gorev_sonu", "k": "Thor", "tr": "Bir gün borçlarının hesabını tutmaya başlayacağım.", "en": "One day I am going to start keeping count of your debts.", "v": "[dry, tired fondness]", "d": "alay", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "gorev_sonu", "k": "Loki", "tr": "O gün gelmeden ölmeyi tercih ederim.", "en": "I would rather die before that day comes.", "v": "[cheerful]", "d": "gulus", "j": "yok", "kam": "yakin", "bekle": 0.6}
+  ]
+ },
+ "y3": {
+  "no": 3,
+  "ad": "Savaşçının Yemini",
+  "baslik": "YAN GÖREV 3 – SAVAŞÇININ YEMİNİ",
+  "konum": "Asgard – Eğitim Alanı",
+  "ozet": "Tyr, Thor'u Asgard'ın eğitim alanında farklı savaş senaryolarıyla sınar. Dersin sonunda ona eski bir Asgard savaş yemini öğretir.",
+  "not": "Bu sözler finalde Thor'un Viktor'a karşı verdiği kararda yeniden kullanılır.",
+  "hedefler": [],
+  "anlar": [
+   {"an": "giris", "tur": "oynanis", "ne_zaman": "Yan görev başlangıcı: Tyr görevi verir; farklı savaş senaryolarında eğitim."},
+   {"an": "ders", "tur": "tetik", "ne_zaman": "Eğitim sırasında (senaryolar arasında)."},
+   {"an": "yemin", "tur": "sinematik", "ne_zaman": "Görev sonunda: Tyr eski Asgard savaş yeminini öğretir (yeminin sözleri senaryoda yazılı değil)."}
+  ],
+  "akis": [
+   {"an": "giris", "olay": "Tyr, Thor'a savaş stratejileriyle ilgili bir görev verir."},
+   {"an": "giris", "oyun": "Oyuncu farklı savaş senaryolarında eğitim yapar."},
+   {"an": "ders", "k": "Tyr", "tr": "Bir savaşçı her zaman kazanacağını düşünürse ilk yenilgisinde her şeyini kaybeder.", "en": "A warrior who thinks he will always win loses everything at his first defeat.", "v": "[measured, a teacher's weight]", "d": "notr", "j": "yok", "kam": "iki", "bekle": 0.6},
+   {"an": "ders", "k": "Thor", "tr": "Ben yenilgiden korkmam.", "en": "I am not afraid of defeat.", "v": "[proud, easy]", "d": "gurur", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "ders", "k": "Tyr", "tr": "Bunu söyleyen birçok savaşçı tanıdım.", "en": "I have known many warriors who said that.", "v": "[quiet, heavy with memory]", "d": "huzun", "j": "yok", "kam": "yakin", "bekle": 0.8},
+   {"an": "ders", "k": "Thor", "tr": "Peki ne yapmalıyım?", "en": "Then what should I do?", "v": "[sobered, listening]", "d": "notr", "j": "yok", "kam": "omuz", "bekle": 0.5},
+   {"an": "ders", "k": "Tyr", "tr": "Yalnızca kazanmayı değil, kaybettiğinde neyi koruyacağını da bilmelisin.", "en": "You must know not only how to win, but also what you will protect when you lose.", "v": "[firm, the lesson itself]", "d": "azim", "j": "isaret", "kam": "cokyakin", "bekle": 1.2},
+   {"an": "yemin", "olay": "Görev sonunda Tyr, Thor'a eski bir Asgard savaş yemini öğretir."},
+   {"an": "yemin", "k": "Tyr", "tr": "Yitirileni geri getiremeyiz. Ama daha fazlasını kaybetmeyeceğiz.", "en": "We cannot bring back what is lost. But we will lose nothing more.", "v": "[solemn, an old oath spoken slowly]", "d": "azim", "j": "yok", "kam": "yakin", "bekle": 1.2}
+  ]
+ },
+ "y4": {
+  "no": 4,
+  "ad": "Heimdall'ın Göremediği Yer",
+  "baslik": "YAN GÖREV 4 – HEIMDALL'IN GÖREMEDİĞİ YER",
+  "konum": "Gerçeklikler Arasındaki Boşluk",
+  "ozet": "Heimdall, bakışının ulaşamadığı bir bölge fark eder. Thor gerçeklikler arasındaki boşluğa gidip oradaki gizemli enerji kalıntılarını araştırır.",
+  "not": "Bu görev finalde Viktor'un güçlenmesinin altyapısını açıklar.",
+  "hedefler": [],
+  "anlar": [
+   {"an": "giris", "tur": "oynanis", "ne_zaman": "Yan görev başlangıcı: Heimdall göremediği bölgeyi fark eder; Thor bölgeye gider, enerji kalıntılarını araştırır."},
+   {"an": "gorus", "tur": "tetik", "ne_zaman": "Thor bölgeyi araştırırken (Heimdall uzaktan konuşur)."},
+   {"an": "kapi", "tur": "sinematik", "ne_zaman": "Thor gizli enerji kapısını bulduğunda."}
+  ],
+  "akis": [
+   {"an": "giris", "olay": "Heimdall, görüşünün ulaşamadığı bir bölgeyi fark eder. Thor bu bölgeye giderek gizemli enerji kalıntılarını araştırır."},
+   {"an": "gorus", "k": "Heimdall", "tr": "Bütün evrenleri görebildiğimi sanıyordum.", "en": "I thought I could see every universe.", "v": "[over the link, troubled, humbled]", "d": "huzun", "j": "yok", "kam": "dinleyen", "bekle": 0.6},
+   {"an": "gorus", "k": "Thor", "tr": "Göremediğin şeyler de mi var?", "en": "So there are things you cannot see, too?", "v": "[surprised]", "d": "saskin", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "gorus", "k": "Heimdall", "tr": "Görmek başka, anlamak başka.", "en": "Seeing is one thing. Understanding is another.", "v": "[over the link, quiet, rueful]", "d": "notr", "j": "yok", "kam": "dinleyen", "bekle": 0.9},
+   {"an": "kapi", "olay": "Thor bölgede Viktor'un gizli bir enerji kapısını bulur."},
+   {"an": "kapi", "k": "Heimdall", "tr": "Viktor burada bir şey saklıyor.", "en": "Viktor is hiding something here.", "v": "[over the link, tense, certain]", "d": "notr", "j": "yok", "kam": "dinleyen", "bekle": 0.5},
+   {"an": "kapi", "k": "Thor", "tr": "Neyi?", "en": "What?", "v": "[low, wary]", "d": "notr", "j": "yok", "kam": "omuz", "bekle": 0.4},
+   {"an": "kapi", "k": "Heimdall", "tr": "Bütün gerçeklikleri tek noktada birleştirebilecek bir sistem.", "en": "A system that could merge all realities into a single point.", "v": "[over the link, grave, slow]", "d": "korku", "j": "yok", "kam": "nesne", "bekle": 1.2}
+  ]
+ },
+ "y5": {
+  "no": 5,
+  "ad": "Babanın Mirası",
+  "baslik": "YAN GÖREV 5 – BABANIN MİRASI",
+  "konum": "Asgard – Odin'in Eski Odası",
+  "ozet": "Thor, Asgard'da babasının eski odasında Odin'e ait bir kayıt bulur ve onun sesini yeniden duyar.",
+  "not": "Bu görev Odin Force'un ön hazırlığını yapar. Gücün kendisini açığa çıkarmaz.",
+  "hedefler": [],
+  "anlar": [
+   {"an": "kayit", "tur": "sinematik", "ne_zaman": "Thor Odin'in eski odasındaki kaydı bulduğunda."}
+  ],
+  "akis": [
+   {"an": "kayit", "olay": "Thor, eski bir Asgard odasında Odin'e ait bir kayıt bulur. Odin'in sesi duyulur."},
+   {"an": "kayit", "k": "Odin", "tr": "Güç, onu kullanabilen kişinin hakkı değildir.", "en": "Power is not the right of the one who is able to use it.", "v": "[recorded, old, calm, deliberate]", "d": "notr", "j": "yok", "kam": "nesne", "bekle": 1.8, "kayit": 1},
+   {"an": "kayit", "olay": "Bir süre sessizlik."},
+   {"an": "kayit", "k": "Odin", "tr": "Gerçek güç, onu ne zaman kullanmaman gerektiğini bilmektir.", "en": "True power is knowing when you must not use it.", "v": "[recorded, quiet authority]", "d": "gurur", "j": "yok", "kam": "dinleyen", "bekle": 1.0, "kayit": 1},
+   {"an": "kayit", "olay": "Thor çevresine bakar."},
+   {"an": "kayit", "k": "Odin", "tr": "Bir gün senden daha güçlü bir düşmanla karşılaşacaksın.", "en": "One day you will face an enemy stronger than you.", "v": "[recorded, grave, as if speaking straight to him]", "d": "notr", "j": "yok", "kam": "dinleyen", "bekle": 0.6, "kayit": 1},
+   {"an": "kayit", "k": "Odin", "tr": "O gün yalnızca kollarındaki güce güvenme. Neyi korumak için savaştığını hatırla.", "en": "On that day, do not rely only on the strength in your arms. Remember what you are fighting to protect.", "v": "[recorded, warmth under the sternness]", "d": "sefkat", "j": "yok", "kam": "dinleyen", "bekle": 1.6, "kayit": 1},
+   {"an": "kayit", "olay": "Kayıt sona erer. Thor Mjölnir'e bakar."},
+   {"an": "kayit", "k": "Thor", "tr": "Seni özlüyorum, baba.", "en": "I miss you, Father.", "v": "[very quiet, to the hammer]", "d": "duygulu", "j": "basEg", "kam": "cokyakin", "bekle": 2.0}
+  ]
+ },
+ "y6": {
+  "no": 6,
+  "ad": "Bir Ailenin Son Günü",
+  "baslik": "YAN GÖREV 6 – BİR AİLENİN SON GÜNÜ",
+  "konum": "Viktor'un eski laboratuvarı",
+  "ozet": "Thor, eski laboratuvarda deney kazasından önce çekilmiş küçük bir aile kaydı bulur.",
+  "not": "Bu görev, Viktor'un insani tarafını gösterir ancak onun gerçek motivasyonunun tamamını açıklamaz.",
+  "hedefler": [],
+  "anlar": [
+   {"an": "kayit", "tur": "sinematik", "ne_zaman": "Thor laboratuvardaki aile kaydını bulduğunda."},
+   {"an": "kayit_sonrasi", "tur": "sinematik", "ne_zaman": "Kayıt bittikten sonra: Thor ile Loki.", "devam": 1}
+  ],
+  "akis": [
+   {"an": "kayit", "olay": "Thor, deney kazasından önce Viktor'un ailesine ait küçük bir kayıt bulur. Görüntüde Viktor'un karısı ve çocuğu bulunmaktadır. Çocuk babasına yaklaşır."},
+   {"an": "kayit", "k": "Cocuk", "tr": "Baba, bugün benimle oynayacak mısın?", "en": "Dad, are you going to play with me today?", "v": "[recorded, a small boy, hopeful]", "d": "gulus", "j": "yok", "kam": "nesne", "bekle": 0.5, "kayit": 1, "ad": "Çocuk"},
+   {"an": "kayit", "k": "Viktor", "tr": "Birazdan, küçük dostum. Önce şu işi bitirmem gerekiyor.", "en": "In a little while, my little friend. First I have to finish this work.", "v": "[recorded, warm, distracted, no mask on the voice]", "d": "sefkat", "j": "yok", "kam": "nesne", "bekle": 0.6, "kayit": 1},
+   {"an": "kayit", "k": "Cocuk", "tr": "Hep böyle söylüyorsun.", "en": "You always say that.", "v": "[recorded, a small sigh, not angry]", "d": "huzun", "j": "yok", "kam": "nesne", "bekle": 1.2, "kayit": 1, "tepki": {"viktor": "gulus"}, "ad": "Çocuk"},
+   {"an": "kayit", "olay": "Viktor gülümser. Kayıt sona erer."},
+   {"an": "kayit_sonrasi", "olay": "Thor uzun süre ekrana bakar."},
+   {"an": "kayit_sonrasi", "k": "Thor", "tr": "Onların hiçbir suçu yoktu.", "en": "They had done nothing wrong.", "v": "[quiet, aching]", "d": "huzun", "j": "yok", "kam": "cokyakin", "bekle": 0.8},
+   {"an": "kayit_sonrasi", "k": "Loki", "tr": "Hayır. Yoktu.", "en": "No. They had not.", "v": "[soft, no irony]", "d": "huzun", "j": "hayir", "kam": "yakin", "bekle": 0.8},
+   {"an": "kayit_sonrasi", "k": "Thor", "tr": "Bir insan bu kadar büyük bir acıyı nasıl taşır?", "en": "How does a person carry a pain this great?", "v": "[half to himself]", "d": "aci", "j": "yok", "kam": "yakin", "bekle": 0.9},
+   {"an": "kayit_sonrasi", "k": "Loki", "tr": "Bazıları taşır. Bazıları da bütün dünyayı o acının içine sürükler.", "en": "Some carry it. And some drag the whole world into that pain.", "v": "[quiet, sober]", "d": "huzun", "j": "yok", "kam": "cokyakin", "bekle": 1.6}
+  ]
+ },
+ "y7": {
+  "no": 7,
+  "ad": "Kırılmış Mjölnir",
+  "baslik": "YAN GÖREV 7 – KIRILMIŞ MJÖLNİR",
+  "konum": "Eski Asgard Savaş Alanı",
+  "ozet": "Thor, geçmişte Odin'le birlikte savaştığı eski bir savaş alanını ziyaret eder ve orada Mjölnir'in eski bir büyüsel izini keşfeder.",
+  "not": "Bu görev Thor'un Odin Force'a hazırlanmasına katkı sağlar.",
+  "hedefler": [],
+  "anlar": [
+   {"an": "giris", "tur": "oynanis", "ne_zaman": "Yan görev başlangıcı: Thor eski savaş alanını ziyaret eder."},
+   {"an": "iz", "tur": "sinematik", "ne_zaman": "Thor Mjölnir'in eski büyüsel izini keşfettiğinde: Odin'in sesi bir anlığına duyulur."}
+  ],
+  "akis": [
+   {"an": "giris", "olay": "Thor, geçmişte Odin ile birlikte savaştığı bir alanı ziyaret eder."},
+   {"an": "iz", "olay": "Burada Mjölnir'in eski bir büyüsel izini keşfeder. Bir anlığına Odin'in sesi duyulur."},
+   {"an": "iz", "k": "Odin", "tr": "Bir çekiç seni tanrı yapmaz, Thor.", "en": "A hammer does not make you a god, Thor.", "v": "[an echo from the past, stern, close]", "d": "azim", "j": "yok", "kam": "dinleyen", "bekle": 0.8},
+   {"an": "iz", "k": "Thor", "tr": "Bunu biliyorum.", "en": "I know.", "v": "[quiet, steady]", "d": "notr", "j": "yok", "kam": "yakin", "bekle": 0.6},
+   {"an": "iz", "k": "Odin", "tr": "Öyleyse hatırla.", "en": "Then remember it.", "v": "[fading, firm]", "d": "azim", "j": "yok", "kam": "dinleyen", "bekle": 1.4},
+   {"an": "iz", "olay": "Görüntü kaybolur."}
+  ]
+ }
+}

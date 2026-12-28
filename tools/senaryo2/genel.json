@@ -1,0 +1,155 @@
+{
+ "ad": "THOR: FRACTURED REALITY",
+ "alt_baslik": "Tam oyun hikâyesi ve sinematik senaryo",
+ "kunye": {
+  "TÜR": "Aksiyon – Macera – Fantastik – Bilim Kurgu",
+  "ANA KARAKTER": "Thor",
+  "ANA DÜŞMAN": "Viktor",
+  "YARDIMCI KARAKTERLER": "Loki, Heimdall, Tyr, Odin",
+  "ANA TEMALAR": "Aile, kayıp, intikam, güç, fedakârlık, kader ve özgür irade."
+ },
+ "ana_konu": {
+  "baslik": "1. HİKÂYENİN ANA KONUSU",
+  "satirlar": [
+   "Çoklu evrenler arasında yaşanan kontrolsüz geçişler, farklı gerçekliklerdeki kahramanların müdahaleleri ve boyutlar arası deneyler, evrenlerin doğal dengesini tehdit etmektedir.",
+   "Viktor, kendi dünyasında gerçekleştirdiği büyük bir deney sırasında meydana gelen felaket yüzünden karısını ve çocuğunu kaybetmiştir.",
+   "Viktor, bu felaketin sorumlusu olarak çoklu evrenlerde dolaşan kahramanları ve kontrolsüz gerçeklik geçişlerini görmektedir.",
+   "Artık onun için çoklu evren bir mucize değil, ortadan kaldırılması gereken bir hastalıktır.",
+   "Kendisini bir kurtarıcı olarak gören Viktor, devasa Sentinel orduları ve cadı birlikleriyle alternatif evrenleri yok etmeye başlar.",
+   "İlk hedef Dünya olur.",
+   "Thor, bütün bu olayların ortasında kendisini hiç beklemediği büyüklükte bir savaşın içinde bulur.",
+   "Ancak Viktor'un karşısındaki en büyük engel yalnızca Thor'un gücü değildir.",
+   "Thor'un içinde henüz uyanmamış olan Odin Force, çoklu evrenlerin kaderini değiştirebilecek son güçtür."
+  ]
+ },
+ "karakterler": {
+  "baslik": "2. ANA KARAKTERLER",
+  "kisiler": [
+   {
+    "k": "Thor",
+    "baslik": "THOR",
+    "satirlar": [
+     "Asgard'ın en güçlü savaşçılarından biridir.",
+     "Hikâyenin başlangıcında kendine güvenen, rahat ve zaman zaman eğlenceli bir karakterdir.",
+     "Ancak Dünya'nın yok edildiğini gördüğünde değişmeye başlar.",
+     "İlerleyen bölümlerde savaşmanın yalnızca düşmanları yenmekten ibaret olmadığını anlar.",
+     "Viktor'un ailesini kaybettiğini öğrendiğinde onun acısını anlar fakat milyonlarca masumun hayatını yok etmesini kabul etmez.",
+     "Finalde Odin Force ile tanrıların mirasını devralır."
+    ]
+   },
+   {
+    "k": "Loki",
+    "baslik": "LOKI",
+    "satirlar": [
+     "Thor'un kardeşi ve Asgard'ın en kurnaz büyücülerinden biridir.",
+     "Zekâsı ve yanıltma yetenekleri hikâyenin kritik noktalarında işe yarar.",
+     "Thor ile sürekli atışır. Ancak gerektiğinde kardeşini kurtarmak için kendisini tehlikeye atmaktan çekinmez.",
+     "Viktor'un cadı birliklerinin büyülerini çözmede önemli rol oynar."
+    ]
+   },
+   {
+    "k": "Heimdall",
+    "baslik": "HEIMDALL",
+    "satirlar": [
+     "Dokuz Diyar'ın ve farklı gerçekliklerin gözlemcisidir.",
+     "Çoklu evrenlerin yok edildiğini ilk fark eden kişidir.",
+     "Thor'a rehberlik eder. Ancak Viktor'un güçleri arttıkça Heimdall'ın görüşü de sınırlanmaya başlar."
+    ]
+   },
+   {
+    "k": "Tyr",
+    "baslik": "TYR",
+    "satirlar": [
+     "Asgard'ın savaş stratejisti.",
+     "Savaşların planlanmasında, orduların yönetilmesinde ve Thor'un doğru hedeflere yönlendirilmesinde rol oynar.",
+     "Thor'a gerektiğinde yalnızca bir savaşçı değil, bir lider olması gerektiğini hatırlatır."
+    ]
+   },
+   {
+    "k": "Viktor",
+    "baslik": "VİKTOR",
+    "satirlar": [
+     "Hikâyenin ana düşmanı.",
+     "Son derece zeki, güçlü, soğukkanlı bir büyücü ve savaşçıdır.",
+     "Hem teknolojiyi hem de büyüyü kullanır.",
+     "Kendi karısını ve çocuğunu çoklu evrenler arasındaki bir deney kazasında kaybetmiştir.",
+     "Ona göre aynı felaketi başka hiçbir ailenin yaşamaması için çoklu evrenlerin tamamı ortadan kaldırılmalıdır.",
+     "Kendisini kötü biri olarak görmez.",
+     "Kendi gözünde yaptığı şey, evrenleri kurtarmaktır."
+    ]
+   },
+   {
+    "k": "Odin",
+    "baslik": "ODIN",
+    "satirlar": [
+     "Fiziksel olarak hikâyenin merkezinde bulunmaz. Ancak Thor'un geçmişinde ve Asgard'ın kaderinde etkisi devam etmektedir.",
+     "Odin Force, Thor'un henüz tam olarak anlamadığı ve kullanamadığı büyük bir mirastır.",
+     "Finalde Odin'in sesi ve kozmik varlığı Thor'a ulaşır."
+    ]
+   }
+  ]
+ },
+ "gorev_listesi": {
+  "baslik": "3. ANA GÖREV LİSTESİ",
+  "not": "Görev satırları her görev dosyasının 'liste' alanındadır.",
+  "sonlar_giris": "Finalde iki farklı sonuç bulunur:",
+  "sonlar": [
+   "İyi son: Thor, Odin Force ile Viktor'u yener.",
+   "Kötü son: Viktor, Thor'u öldürür ve bütün çoklu evreni kendi egemenliğine alır."
+  ]
+ },
+ "yan_gorevler": {
+  "baslik": "6. YAN GÖREVLER VE KARAKTER HİKÂYELERİ",
+  "kurallar": [
+   "Yan görevler ana hikâyeyi kesintiye uğratmamalı. Bunlar karakterleri derinleştirmeli ve ana hikâyede yaşananların etkisini artırmalıdır.",
+   "Her yan görev oyuncuya yeni bir hikâye detayı, özel diyalog veya keşif sunmalıdır."
+  ]
+ },
+ "kesifler": {
+  "baslik": "8. HİKÂYEDEKİ GİZLİ KEŞİFLER",
+  "giris": "Oyuncu ana görevler sırasında şu içerikleri bulabilir:",
+  "kurallar": [
+   "Bu keşifler ana hikâyeye yeni açıklamalar getirir.",
+   "Viktor'un geçmişi hakkında bütün bilgiler tek seferde verilmemelidir."
+  ]
+ },
+ "karakter_gelisimleri": {
+  "baslik": "9. KARAKTER GELİŞİMLERİ",
+  "kisiler": [
+   {
+    "k": "Thor",
+    "metin": "Thor: Başlangıçta gücüne güvenen bir savaşçıdır. Dünya'nın yok edilmesiyle sorumluluk duygusu derinleşir. Finalde Odin Force'u yalnızca güçlü olduğu için değil, bütün evrenleri koruma sorumluluğunu kabul ettiği için kazanır."
+   },
+   {
+    "k": "Loki",
+    "metin": "Loki: Başlangıçta olaylara mesafeli yaklaşır. Ancak Thor'un yaşadığı kayıp ve Viktor'un tehdidi karşısında kardeşinin yanında durur. Hikâyenin sonunda Asgard'ın sorumluluk alan bir parçası haline gelir."
+   },
+   {
+    "k": "Heimdall",
+    "metin": "Heimdall: Başlangıçta her şeyi görebileceğine inanır. Ancak Viktor'un saldırıları görüşünü sınırlar. Sonunda görmenin yeterli olmadığını, gerektiğinde harekete geçmek gerektiğini öğrenir."
+   },
+   {
+    "k": "Tyr",
+    "metin": "Tyr: Savaşların yalnızca güçle kazanılmadığını gösterir. Thor'un liderlik anlayışını geliştirir."
+   },
+   {
+    "k": "Viktor",
+    "metin": "Viktor: Ailesini kaybetmiş bir adamdan, bütün çoklu evrenin kaderini kontrol etmeye çalışan bir hükümdara dönüşür. Ancak kendi acısını başkalarının özgürlüğünden üstün tutması onun trajik sonunu hazırlar."
+   }
+  ]
+ },
+ "ana_mesaj": {
+  "baslik": "10. OYUNUN ANA MESAJI",
+  "satirlar": [
+   "Bu oyunun merkezinde şu düşünce bulunmalı:",
+   "Bir insanın yaşadığı acı gerçek olabilir. Ancak bu acı, başkalarının hayatlarını ellerinden alma hakkı vermez.",
+   "Viktor, ailesini kaybettiği için çoklu evreni yok etmeye çalışır.",
+   "Thor ise kayıplarına rağmen başkalarını korumayı seçer.",
+   "Finalde iki karakter arasındaki temel fark ortaya çıkar.",
+   "Viktor her şeyi kontrol ederek acıyı ortadan kaldırmak ister.",
+   "Thor ise hiçbir şeyin tamamen kontrol edilemeyeceğini kabul eder ve yine de korumak için savaşır.",
+   "Bu düşünce, oyunun başından sonuna kadar bütün karakterlerin ve görevlerin temelini oluşturmalıdır."
+  ]
+ },
+ "kapanis": "THOR: FRACTURED REALITY – THE END"
+}

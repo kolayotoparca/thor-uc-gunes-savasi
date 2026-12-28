@@ -1,11 +1,13 @@
 ; Kurulum dosyası. npm run exe: KAYNAK electron-builder'ın win-unpacked klasörü, CIKTI exe, SURUM x.y.z
 Unicode true
 !ifndef SURUM
-  !define SURUM "1.0.2"
+  !define SURUM "2.0.0"
 !endif
 !include "MUI2.nsh"
 !include "x64.nsh"
-!define AD "Thor - Üç Güneş Savaşı"
+!define AD "Thor - Fractured Reality"
+; oyunun önceki adı: eski kısayollar kaldırılır, kurulum klasörü ve kayıt anahtarı aynı kalır ki eski sürümün üzerine kurulsun
+!define ESKIAD "Thor - Üç Güneş Savaşı"
 !define EXE "Thor Uc Gunes Savasi.exe"
 !define KAYIT "Software\Microsoft\Windows\CurrentVersion\Uninstall\ThorUcGunesSavasi"
 Name "${AD}"
@@ -45,6 +47,8 @@ Section
   ${EndIf}
   File /r "${KAYNAK}\*.*"
   WriteUninstaller "$INSTDIR\Kaldir.exe"
+  Delete "$DESKTOP\${ESKIAD}.lnk"
+  Delete "$SMPROGRAMS\${ESKIAD}.lnk"
   CreateShortCut "$DESKTOP\${AD}.lnk" "$INSTDIR\${EXE}"
   CreateShortCut "$SMPROGRAMS\${AD}.lnk" "$INSTDIR\${EXE}"
   WriteRegStr HKCU "${KAYIT}" "DisplayName" "${AD}"

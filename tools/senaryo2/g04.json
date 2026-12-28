@@ -1,0 +1,57 @@
+{
+ "g04": {
+  "no": 4,
+  "ad": "Son Nefesini Alan Dünya",
+  "baslik": "GÖREV 4 – SON NEFESİNİ ALAN DÜNYA",
+  "konum": "Alternatif Evren – Earth 617",
+  "liste": "Son Nefesini Alan Dünya – Alternatif Dünya",
+  "ozet": "Thor, hâlâ ayakta olan alternatif bir Dünya'ya yetişir. Şehrin enerji kalkanlarını korumalı, Sentinel dalgalarını ve savaş makinelerini durdurup komuta çekirdeğine ulaşmalıdır.",
+  "hedefler": [
+   "Şehrin enerji kalkanlarını koru.",
+   "Sentinel saldırı birliklerini yen.",
+   "Üç büyük Sentinel savaş makinesini etkisiz hale getir.",
+   "Sentinel komuta çekirdeğine ulaş.",
+   "Ana Sentinel'i yen."
+  ],
+  "anlar": [
+   {"an": "acilis", "tur": "sinematik", "ne_zaman": "Görev başında: saldırı altındaki alternatif Dünya; Thor enerji patlamasının ortasında belirir."},
+   {"an": "oynanis", "tur": "oynanis", "ne_zaman": "Açılıştan hemen sonra: oynanış başlar, hedefler gösterilir."},
+   {"an": "ilk_dalga", "tur": "tetik", "ust_baslik": "SAVAŞ DİYALOGLARI", "baslik": "[İLK DALGA]", "ne_zaman": "İlk Sentinel dalgası geldiğinde."},
+   {"an": "sentinel_saldirisi", "tur": "tetik", "baslik": "[SENTINEL SALDIRISI]", "ne_zaman": "Sentinel saldırısı sırasında (Sentinel Thor'u hedef aldığında)."},
+   {"an": "ikinci_dalga", "tur": "tetik", "baslik": "[İKİNCİ DALGA]", "ne_zaman": "İkinci dalga başladığında (arkadan saldırı)."},
+   {"an": "ikinci_dalga_komuta", "tur": "tetik", "ne_zaman": "İkinci dalga sürerken, düşman sayısı artınca (önceki sözlerden ayrı bir an: senaryoda Thor'un adı art arda iki kez yazılı)."},
+   {"an": "cekirdek", "tur": "sinematik", "ne_zaman": "Ana Sentinel yenildiği an: Thor'un bitirici vuruşu."},
+   {"an": "gorev_sonu", "tur": "sinematik", "baslik": "GÖREV SONU SİNEMATİĞİ", "ne_zaman": "Ana Sentinel yenildikten sonra: görev sonu sinematiği."}
+  ],
+  "akis": [
+   {"an": "acilis", "olay": "Alternatif Dünya henüz yaşam belirtisi taşımaktadır. Ancak gökyüzünde büyük yarıklar ve Sentinel gemileri görülür. Devasa Sentineller şehirlere saldırmaktadır."},
+   {"an": "acilis", "olay": "Thor büyük bir enerji patlamasının ortasında belirir."},
+   {"an": "acilis", "k": "Thor", "tr": "Bu kez çok geç kalmadık.", "en": "This time we're not too late.", "v": "[grim relief]", "d": "azim", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "acilis", "k": "Heimdall", "tr": "Thor, dikkatli ol. Bu evrendeki enerji dengesi hızla bozuluyor.", "en": "Thor, be careful. The balance of energy in this universe is breaking down fast.", "v": "[over the link, urgent but calm]", "d": "notr", "j": "yok", "kam": "dinleyen", "bekle": 0.4},
+   {"an": "acilis", "k": "Thor", "tr": "O halde acele etmemiz gerekiyor.", "en": "Then we need to hurry.", "v": "[brisk, already moving]", "d": "azim", "j": "yok", "kam": "omuz", "bekle": 0.3},
+   {"an": "oynanis", "oyun": "OYNANIŞ HEDEFLERİ", "hedef": 1},
+   {"an": "ilk_dalga", "k": "Thor", "tr": "Asgard adına! Buradan geçemeyeceksiniz!", "en": "For Asgard! You will not get through here!", "v": "[battle cry]", "d": "haykiris", "j": "yok", "kam": "genis", "bekle": 0.3},
+   {"an": "sentinel_saldirisi", "k": "Sentinel", "tr": "TARGET IDENTIFIED. THOR. PRIORITY ELIMINATION.", "en": "TARGET IDENTIFIED. THOR. PRIORITY ELIMINATION.", "v": "[synthetic, booming, flat machine voice]", "d": "notr", "j": "yok", "kam": "genis", "bekle": 0.4},
+   {"an": "sentinel_saldirisi", "k": "Thor", "tr": "Beni tanımaları hoşuma gitti.", "en": "I like that they know who I am.", "v": "[pleased, cocky]", "d": "gulus", "j": "yok", "kam": "omuz", "bekle": 0.3},
+   {"an": "ikinci_dalga", "k": "Heimdall", "tr": "Thor, arkanda!", "en": "Thor, behind you!", "v": "[over the link, sharp warning]", "d": "korku", "j": "yok", "kam": "dinleyen", "bekle": 0.1},
+   {"an": "ikinci_dalga", "k": "Thor", "tr": "Gördüm!", "en": "I see it!", "v": "[shouted, mid-turn]", "d": "azim", "j": "yok", "kam": "omuz", "bekle": 0.3},
+   {"an": "ikinci_dalga_komuta", "k": "Thor", "tr": "Bunların sayısı hiç bitmeyecek mi?", "en": "Is there no end to these things?", "v": "[breathless, frustrated]", "d": "ofke", "j": "yok", "kam": "omuz", "bekle": 0.3},
+   {"an": "ikinci_dalga_komuta", "k": "Tyr", "tr": "Bir orduyu yenmek için her askerini öldürmek zorunda değilsin. Komuta merkezini bul!", "en": "You don't have to kill every soldier to beat an army. Find the command centre!", "v": "[over the link, commanding]", "d": "azim", "j": "yok", "kam": "dinleyen", "bekle": 0.4},
+   {"an": "cekirdek", "olay": "Thor büyük Sentinel'in enerji çekirdeğini parçalar."},
+   {"an": "gorev_sonu", "olay": "Büyük Sentinel yere yığılır. Thor çevresine bakar. Dünyanın bir kısmı hâlâ ayaktadır."},
+   {"an": "gorev_sonu", "k": "Thor", "tr": "En azından bu kez bir şeyleri kurtarabildik.", "en": "At least this time we managed to save something.", "v": "[worn, quietly relieved]", "d": "yorgun", "j": "yok", "kam": "yakin", "bekle": 0.7},
+   {"an": "gorev_sonu", "k": "Heimdall", "tr": "Thor...", "en": "Thor...", "v": "[uneasy, bracing him for bad news]", "d": "korku", "j": "yok", "kam": "dinleyen", "bekle": 0.6},
+   {"an": "gorev_sonu", "k": "Thor", "tr": "Ne oldu?", "en": "What is it?", "v": "[alert again]", "d": "saskin", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "gorev_sonu", "k": "Heimdall", "tr": "Bifrost bağlantımızı buldular.", "en": "They have found our Bifrost link.", "v": "[over the link, grave]", "d": "korku", "j": "yok", "kam": "dinleyen", "bekle": 0.7},
+   {"an": "gorev_sonu", "k": "Loki", "tr": "Bu iyi bir haber değil sanırım.", "en": "I take it that is not good news.", "v": "[dry, uneasy]", "d": "alay", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "gorev_sonu", "k": "Heimdall", "tr": "Asgard'ın konumu artık gizli değil.", "en": "Asgard's location is no longer hidden.", "v": "[over the link, low, heavy]", "d": "huzun", "j": "yok", "kam": "dinleyen", "bekle": 1.0, "tepki": {"thor": "korku"}},
+   {"an": "gorev_sonu", "olay": "Uzaktan çok büyük bir enerji dalgası görülür."},
+   {"an": "gorev_sonu", "k": "Heimdall", "tr": "Asgard'a dönmelisin. Hemen.", "en": "You must return to Asgard. Now.", "v": "[over the link, urgent, clipped]", "d": "azim", "j": "yok", "kam": "dinleyen", "bekle": 0.3},
+   {"an": "gorev_sonu", "k": "Thor", "tr": "Ama buradaki insanlar...", "en": "But the people here—", "v": "[torn, protesting]", "d": "aci", "j": "elUzat", "kam": "yakin", "bekle": 0, "kes": 1},
+   {"an": "gorev_sonu", "k": "Tyr", "tr": "Burada kalırsan onların da savunabileceği bir Asgard olmayacak.", "en": "If you stay here, there will be no Asgard left to defend them, either.", "v": "[over the link, a hard truth, steady]", "d": "azim", "j": "yok", "kam": "dinleyen", "bekle": 0.8},
+   {"an": "gorev_sonu", "olay": "Thor son kez ufka bakar."},
+   {"an": "gorev_sonu", "k": "Thor", "tr": "Dayanın. Geri döneceğiz.", "en": "Hold on. We will come back.", "v": "[quiet promise, to the city]", "d": "azim", "j": "arkaDon", "kam": "cokyakin", "bekle": 1.2},
+   {"an": "gorev_sonu", "olay": "Bifrost açılır."}
+  ]
+ }
+}

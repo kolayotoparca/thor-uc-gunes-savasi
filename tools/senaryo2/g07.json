@@ -1,0 +1,52 @@
+{
+ "g07": {
+  "no": 7,
+  "ad": "Kırılmış Köprü",
+  "baslik": "GÖREV 7 – KIRILMIŞ KÖPRÜ",
+  "konum": "Sentinel Üretim Merkezi – Boşluk Boyutu",
+  "liste": "Kırılmış Köprü – Sentinel Üretim Merkezi",
+  "ozet": "Thor ve Loki bir Sentinel gemisini izleyerek makinelerin üretildiği tesise ulaşır. Tyr'ın planıyla üretim hatlarını ve enerji çekirdeklerini devre dışı bırakıp komuta merkezine ilerlerler.",
+  "hedefler": [
+   "Sentinel üretim hatlarını devre dışı bırak.",
+   "Üç enerji çekirdeğini yok et.",
+   "Cadı muhafızlarını yen.",
+   "Ana komuta merkezine ulaş."
+  ],
+  "anlar": [
+   {"an": "acilis", "tur": "sinematik", "ne_zaman": "Görev başında: Sentinel gemisi izlenir, üretim tesisine varılır; oyuncu çok sayıda düşmanla karşılaşır."},
+   {"an": "iletisim", "tur": "tetik", "ne_zaman": "Tesise girişte, ilk düşmanlarla karşılaşılırken: Tyr uzaktan bağlanır."},
+   {"an": "oynanis", "tur": "oynanis", "ne_zaman": "Tyr'ın talimatından sonra: hedefler gösterilir."},
+   {"an": "komuta_merkezi", "tur": "sinematik", "baslik": "KOMUTA MERKEZİ", "ne_zaman": "Oyuncu ana komuta merkezine ulaştığında: Viktor'un hologramı."},
+   {"an": "heimdall_alarm", "tur": "sinematik", "ne_zaman": "Hologram kapandıktan hemen sonra: Heimdall bağlanır, Asgard saldırı altında.", "devam": 1}
+  ],
+  "akis": [
+   {"an": "acilis", "olay": "Thor ve Loki, Sentinel gemisini takip ederek Viktor'un üretim merkezine ulaşır. Burada binlerce Sentinel'in üretildiği büyük bir tesis bulunur."},
+   {"an": "acilis", "oyun": "Oyuncu çok sayıda düşmanla karşılaşır."},
+   {"an": "iletisim", "olay": "Tyr uzaktan iletişim kurar."},
+   {"an": "iletisim", "k": "Tyr", "tr": "Thor, tesisin merkezine ulaştığınızda ana enerji bağlantısını kesin.", "en": "Thor, when you reach the centre of the facility, cut the main power link.", "v": "[over the link, crisp orders]", "d": "azim", "j": "yok", "kam": "dinleyen", "bekle": 0.4},
+   {"an": "iletisim", "k": "Thor", "tr": "Anlaşıldı.", "en": "Understood.", "v": "[brisk]", "d": "azim", "j": "basSalla", "kam": "yakin", "bekle": 0.3},
+   {"an": "iletisim", "k": "Loki", "tr": "Bir planın olması güzel. Bu sefer bir şeyleri havaya uçurmadan önce ne yaptığımızı bileceğiz.", "en": "It's nice to have a plan. This time we'll know what we're doing before we blow something up.", "v": "[cheerfully sardonic]", "d": "alay", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "iletisim", "k": "Tyr", "tr": "Loki, dikkatini dağıtma.", "en": "Loki, don't distract him.", "v": "[over the link, flat, stern]", "d": "notr", "j": "yok", "kam": "dinleyen", "bekle": 0.3},
+   {"an": "iletisim", "k": "Loki", "tr": "Ben yalnızca moral desteği sağlıyorum.", "en": "I am merely providing moral support.", "v": "[innocent, smug]", "d": "gulus", "j": "gogseEl", "kam": "yakin", "bekle": 0.5},
+   {"an": "oynanis", "oyun": "OYNANIŞ", "hedef": 1},
+   {"an": "komuta_merkezi", "olay": "Oyuncu büyük bir hologramla karşılaşır. Hologramda Viktor'un silueti belirir."},
+   {"an": "komuta_merkezi", "k": "Viktor", "tr": "Beni arıyorsunuz.", "en": "You are looking for me.", "v": "[hologram, calm, unhurried]", "d": "notr", "j": "yok", "kam": "genis", "bekle": 0.6},
+   {"an": "komuta_merkezi", "k": "Thor", "tr": "Evet. Seni bulduk.", "en": "Yes. We've found you.", "v": "[hard]", "d": "azim", "j": "yok", "kam": "omuz", "bekle": 0.4},
+   {"an": "komuta_merkezi", "k": "Viktor", "tr": "Henüz değil, Asgardlı.", "en": "Not yet, Asgardian.", "v": "[cool, faintly amused]", "d": "alay", "j": "yok", "kam": "yakin", "bekle": 0.7},
+   {"an": "komuta_merkezi", "k": "Thor", "tr": "Dünyaları neden yok ediyorsun?", "en": "Why are you destroying worlds?", "v": "[demanding, angry]", "d": "ofke", "j": "yok", "kam": "yakin", "bekle": 0.5},
+   {"an": "komuta_merkezi", "k": "Viktor", "tr": "Çünkü onları kurtarmanın başka yolu yok.", "en": "Because there is no other way to save them.", "v": "[quiet, utterly sincere]", "d": "notr", "j": "yok", "kam": "cokyakin", "bekle": 0.8},
+   {"an": "komuta_merkezi", "k": "Thor", "tr": "Milyonlarca insanın hayatını sona erdirerek mi?", "en": "By ending the lives of millions of people?", "v": "[incredulous, furious]", "d": "ofke", "j": "elUzat", "kam": "omuz", "bekle": 0.5},
+   {"an": "komuta_merkezi", "k": "Viktor", "tr": "Sen yalnızca görüneni görüyorsun. Ben sonrasını görüyorum.", "en": "You see only what is visible. I see what comes after.", "v": "[patient, cold]", "d": "gurur", "j": "yok", "kam": "yakin", "bekle": 0.7},
+   {"an": "komuta_merkezi", "k": "Thor", "tr": "Bir gün yüz yüze geleceğiz.", "en": "One day we will come face to face.", "v": "[low, a promise]", "d": "azim", "j": "isaret", "kam": "cokyakin", "bekle": 0.6},
+   {"an": "komuta_merkezi", "k": "Viktor", "tr": "O gün geldiğinde bana neden teşekkür edeceğini anlayacaksın.", "en": "When that day comes, you will understand why you will thank me.", "v": "[certain, almost gentle]", "d": "gurur", "j": "yok", "kam": "cokyakin", "bekle": 1.2},
+   {"an": "komuta_merkezi", "olay": "Hologram kapanır. Loki ekrana bakar."},
+   {"an": "komuta_merkezi", "k": "Loki", "tr": "Kendine güveni oldukça yüksek.", "en": "He's rather sure of himself.", "v": "[dry, uneasy underneath]", "d": "alay", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "komuta_merkezi", "k": "Thor", "tr": "Bunun için bir sebebi var.", "en": "He has a reason to be.", "v": "[grim, thoughtful]", "d": "notr", "j": "yok", "kam": "yakin", "bekle": 0.8},
+   {"an": "heimdall_alarm", "olay": "Tam o sırada Heimdall iletişime geçer."},
+   {"an": "heimdall_alarm", "k": "Heimdall", "tr": "Thor! Asgard saldırı altında!", "en": "Thor! Asgard is under attack!", "v": "[over the link, urgent, strained]", "d": "korku", "j": "yok", "kam": "dinleyen", "bekle": 0.2, "tepki": {"thor": "saskin", "loki": "saskin"}},
+   {"an": "heimdall_alarm", "k": "Thor", "tr": "Ne?", "en": "What?", "v": "[shocked]", "d": "saskin", "j": "irkil", "kam": "yakin", "bekle": 0.2},
+   {"an": "heimdall_alarm", "k": "Heimdall", "tr": "Sentinel orduları Bifrost üzerinden geçmeye çalışıyor!", "en": "The Sentinel armies are trying to cross over the Bifrost!", "v": "[over the link, shouting over battle noise]", "d": "korku", "j": "yok", "kam": "dinleyen", "bekle": 0.3},
+   {"an": "heimdall_alarm", "k": "Thor", "tr": "Asgard'a dönüyoruz!", "en": "We're going back to Asgard!", "v": "[shouting the order]", "d": "azim", "j": "yok", "kam": "genis", "bekle": 0.5}
+  ]
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "g08": {
+  "no": 8,
+  "ad": "Asgard Kuşatması",
+  "baslik": "GÖREV 8 – ASGARD KUŞATMASI",
+  "konum": "Asgard",
+  "liste": "Asgard Kuşatması – Asgard",
+  "ozet": "Asgard kuşatma altındadır. Thor ve Loki eve döner; Tyr'ın askerleriyle birlikte sokakları ve Bifrost kulesini Sentinel ordularına ve cadı büyülerine karşı savunurlar.",
+  "hedefler": [
+   "Asgard sokaklarını savun.",
+   "Sentinel komutanlarını yen.",
+   "Bifrost kulesine ulaş.",
+   "Cadıların büyü mühürlerini kır.",
+   "Büyük Sentinel komutanını etkisiz hale getir."
+  ],
+  "anlar": [
+   {"an": "acilis", "tur": "sinematik", "alt_baslik": ["AÇILIŞ DİYALOGLARI"], "ne_zaman": "Görev başında: Bifrost'tan dönüş, gökyüzü Sentinel gemileriyle dolu; Thor Tyr'ı bulur."},
+   {"an": "oynanis", "tur": "oynanis", "ne_zaman": "Açılış konuşmasından sonra: oynanış başlar, hedefler gösterilir."},
+   {"an": "savas_sirasinda", "tur": "tetik", "baslik": "SAVAŞ SIRASINDA", "ne_zaman": "Savaş sırasında: sol kanat zorlanırken."},
+   {"an": "loki_buyu", "tur": "tetik", "ne_zaman": "Savaş sırasında, önceki atışmanın ardından: Loki büyüyle büyük bir Sentinel'in yönünü değiştirdiğinde."},
+   {"an": "gorev_sonu", "tur": "sinematik", "baslik": "GÖREV SONU", "ne_zaman": "Büyük Sentinel komutanı yenilip saldırı durdurulduğunda."},
+   {"an": "gorev_sonu_harita", "tur": "sinematik", "ne_zaman": "Devamı: Heimdall büyük haritayı açar, Viktor'un merkezi görünür; Thor yola çıkmaya karar verir.", "devam": 1}
+  ],
+  "akis": [
+   {"an": "acilis", "olay": "Thor ve Loki Bifrost üzerinden Asgard'a geri döner. Asgard'ın gökyüzü devasa Sentinel gemileriyle dolmuştur. Şehirde savaş başlamıştır."},
+   {"an": "acilis", "olay": "Tyr askerleri yönetmektedir. Heimdall gözlem kulesindedir."},
+   {"an": "acilis", "k": "Thor", "tr": "TYR!", "en": "Tyr!", "v": "[shouting across the battle]", "d": "haykiris", "j": "yok", "kam": "genis", "bekle": 0.3},
+   {"an": "acilis", "k": "Tyr", "tr": "Sonunda geldin.", "en": "You're here at last.", "v": "[gruff, relieved, not stopping]", "d": "azim", "j": "yok", "kam": "yakin", "bekle": 0.3},
+   {"an": "acilis", "k": "Thor", "tr": "Durum nedir?", "en": "What's the situation?", "v": "[brisk]", "d": "azim", "j": "yok", "kam": "iki", "bekle": 0.3},
+   {"an": "acilis", "k": "Tyr", "tr": "Sentinel orduları ana savunma hattını aştı. Bifrost'u ele geçirmeye çalışıyorlar.", "en": "The Sentinel armies have broken through the main defence line. They're trying to seize the Bifrost.", "v": "[fast, a commander's report]", "d": "azim", "j": "isaret", "kam": "yakin", "bekle": 0.4},
+   {"an": "acilis", "k": "Loki", "tr": "Güzel. Evimize kadar geldiler.", "en": "Lovely. They've come all the way to our home.", "v": "[bitter sarcasm]", "d": "alay", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "acilis", "k": "Thor", "tr": "O halde onları geri göndereceğiz.", "en": "Then we'll send them back.", "v": "[fierce]", "d": "azim", "j": "yumruk", "kam": "yakin", "bekle": 0.4},
+   {"an": "oynanis", "oyun": "OYNANIŞ", "hedef": 1},
+   {"an": "savas_sirasinda", "k": "Tyr", "tr": "Sol kanat düşüyor!", "en": "The left flank is falling!", "v": "[shouting, urgent]", "d": "azim", "j": "yok", "kam": "genis", "bekle": 0.2},
+   {"an": "savas_sirasinda", "k": "Thor", "tr": "Ben hallederim!", "en": "I'll handle it!", "v": "[shouting, charging]", "d": "azim", "j": "yok", "kam": "omuz", "bekle": 0.3},
+   {"an": "savas_sirasinda", "k": "Loki", "tr": "Beni unutmayın. Ben de buradayım.", "en": "Don't forget me. I'm here too.", "v": "[aggrieved, mid-fight]", "d": "alay", "j": "yok", "kam": "yakin", "bekle": 0.3},
+   {"an": "savas_sirasinda", "k": "Thor", "tr": "O halde bir şeyler yap!", "en": "Then do something!", "v": "[shouting, exasperated]", "d": "ofke", "j": "yok", "kam": "omuz", "bekle": 0.2},
+   {"an": "savas_sirasinda", "k": "Loki", "tr": "Zaten yapıyorum. Sızlanıyorum.", "en": "I already am. I'm complaining.", "v": "[deadpan]", "d": "alay", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "loki_buyu", "olay": "Loki büyü kullanarak büyük bir Sentinel'in yönünü değiştirir."},
+   {"an": "loki_buyu", "k": "Thor", "tr": "Güzel hareket!", "en": "Nice move!", "v": "[shouted, impressed]", "d": "gulus", "j": "yok", "kam": "omuz", "bekle": 0.3},
+   {"an": "loki_buyu", "k": "Loki", "tr": "Bunu unutma. Sık sık hatırlatabilirim.", "en": "Don't forget it. I may remind you often.", "v": "[smug]", "d": "gulus", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "gorev_sonu", "olay": "Saldırı durdurulur. Ancak Heimdall'ın yüzü endişelidir."},
+   {"an": "gorev_sonu", "k": "Thor", "tr": "Bunu şimdilik durdurduk.", "en": "We've stopped it, for now.", "v": "[catching his breath]", "d": "yorgun", "j": "yok", "kam": "yakin", "bekle": 0.5},
+   {"an": "gorev_sonu", "k": "Heimdall", "tr": "Hayır, Thor. Saldırı yalnızca bir denemeydi.", "en": "No, Thor. The attack was only a test.", "v": "[troubled, quiet]", "d": "korku", "j": "hayir", "kam": "yakin", "bekle": 0.6},
+   {"an": "gorev_sonu", "k": "Thor", "tr": "Ne demek istiyorsun?", "en": "What do you mean?", "v": "[tense, low]", "d": "saskin", "j": "yok", "kam": "omuz", "bekle": 0.4},
+   {"an": "gorev_sonu", "k": "Heimdall", "tr": "Viktor Asgard'ın yerini artık biliyor.", "en": "Viktor now knows where Asgard is.", "v": "[grave]", "d": "korku", "j": "yok", "kam": "cokyakin", "bekle": 0.7},
+   {"an": "gorev_sonu", "k": "Tyr", "tr": "Bir sonraki saldırı daha büyük olacak.", "en": "The next attack will be bigger.", "v": "[grim certainty]", "d": "notr", "j": "kolKavustur", "kam": "yakin", "bekle": 0.5},
+   {"an": "gorev_sonu", "k": "Heimdall", "tr": "Ve onun bulunduğu yeri de tespit ettim.", "en": "And I have found where he is, too.", "v": "[steadier, turning the mood]", "d": "azim", "j": "yok", "kam": "yakin", "bekle": 0.6},
+   {"an": "gorev_sonu", "olay": "Loki yaklaşır."},
+   {"an": "gorev_sonu", "k": "Loki", "tr": "Demek artık saklambaç bitti.", "en": "So the game of hide-and-seek is over.", "v": "[wry, quiet]", "d": "alay", "j": "yok", "kam": "iki", "bekle": 0.5},
+   {"an": "gorev_sonu_harita", "olay": "Heimdall büyük bir harita açar. Çoklu evrenlerin dışında kalan, karanlık bir bölge belirir."},
+   {"an": "gorev_sonu_harita", "k": "Heimdall", "tr": "Burası gerçekliklerin arasında bulunuyor. Viktor'un merkezi burada.", "en": "This place lies between the realities. Viktor's centre is here.", "v": "[pointing into the dark of the map]", "d": "notr", "j": "isaret", "kam": "nesne", "bekle": 0.6},
+   {"an": "gorev_sonu_harita", "k": "Thor", "tr": "Beni oraya götür.", "en": "Take me there.", "v": "[immediate, firm]", "d": "azim", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "gorev_sonu_harita", "k": "Tyr", "tr": "Bu yolculuk geri dönüşsüz olabilir.", "en": "There may be no return from this journey.", "v": "[low, a warning between soldiers]", "d": "huzun", "j": "yok", "kam": "iki", "bekle": 0.7},
+   {"an": "gorev_sonu_harita", "k": "Thor", "tr": "Daha fazla bekleyemeyiz.", "en": "We can't wait any longer.", "v": "[decided]", "d": "azim", "j": "hayir", "kam": "yakin", "bekle": 0.6},
+   {"an": "gorev_sonu_harita", "k": "Loki", "tr": "Bu kez kardeşini yalnız göndermeyeceğini sanıyordum.", "en": "I thought that this time you would not send your brother off alone.", "v": "[light on top, hurt underneath]", "d": "alay", "j": "yok", "kam": "yakin", "bekle": 0.5},
+   {"an": "gorev_sonu_harita", "k": "Thor", "tr": "Asgard'ı korumalısın.", "en": "You must protect Asgard.", "v": "[gentle, firm]", "d": "sefkat", "j": "elUzat", "kam": "iki", "bekle": 0.6},
+   {"an": "gorev_sonu_harita", "k": "Loki", "tr": "Ben de tam bunu yapıyorum.", "en": "That's exactly what I'm doing.", "v": "[quiet, meaning it]", "d": "duygulu", "j": "yok", "kam": "cokyakin", "bekle": 1.2}
+  ]
+ }
+}
