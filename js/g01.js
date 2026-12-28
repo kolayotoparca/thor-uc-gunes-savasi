@@ -10,7 +10,7 @@ const ISIK = [1.7, 1.08, .42], uzk = (a, b) => Math.hypot(a.x - b.x, a.z - b.z);
 export const yonu = (a, b) => Math.atan2(b.x - a.x, b.z - a.z);   // a'dan b'ye bakış yönü
 // ara sahnede Thor'u p'ye yürütür. Sahne atlanırsa bekleme çalışmaz; son yer bekleyişin dışında konur
 export function* yurut(G, p, hiz = 2.1, don = true) {
-  const h = G.hero; let ph = 0; if (don) h.yaw = yonu(h.pos, p); h.cbd = .25; h.cineF = fr => { ph += hiz * G.dts * .52; gait(ph, hiz, 0, 1, fr); };
+  const h = G.hero; if (don) h.yaw = yonu(h.pos, p); h.cbd = .25; h.cineF = fr => h.yuruF(fr, hiz);
   yield dt => { const d = uzk(p, h.pos), a = Math.min(d, hiz * dt); if (d < .06) return true; h.pos.x += (p.x - h.pos.x) / d * a; h.pos.z += (p.z - h.pos.z) / d * a; return false; };
   h.cineF = null; h.cbd = .35; h.pos.set(p.x, 0, p.z);
 }

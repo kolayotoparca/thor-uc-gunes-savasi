@@ -170,7 +170,7 @@ export function* g02(G, s) {
       yield* yurut(G, TY, 2.1); yr = null; lk.v = 0; lk.at(TY.x + 2.6, TY.z - 1.6, yw, PO.dur); h.yaw = yonu(TY, G0); h.bak = G0.clone();
       // el zırha uzanır: Asgard'ın tanımadığı bir işçilik; Loki'nin büyüsü oymaları ışıtır
       h.jest?.oyna('elUzat', { d: 2.2, sag: true }); s.shot({ p: [V(TY.x - 2.8, 1.45, TY.z - 3.6), V(TY.x - 2.1, 1.55, TY.z - 2.7)], l: [V(G0.x - .4, 1.9, G0.z - 3), V(G0.x - .4, 2.3, G0.z - 3)], fov: [46, 42], d: 4, ease: 'lin', ap: .2, hand: .7 }); yield 1.6;
-      L.buyu(G0.clone(), 'ac'); yield run(2.2, t => { if (R() < .3) { const q = V(G0.x + vr(5), 2 + R() * 4, G0.z - 3.4 + vr(.6)); fx.ring(q, .8 + R() * 1.2, MAGE, .8, V(0, .2, -1).normalize()); fx.glow(q, 1.4, MAGE, .5, 1.2); } fx.light(V(G0.x, 3, G0.z - 4), LM, 120, .08, 26); });
+      L.buyu(V(G0.x, G0.y, G0.z - 3.5), 'ac', { r: 2, n: V(0, .2, -1) }); yield run(2.2, t => { if (t > .8 && R() < .22) { const q = V(G0.x + vr(5), 2 + R() * 4, G0.z - 3.4 + vr(.6)); fx.glow(q, 1.4, MAGE, .5, 1.2); } fx.light(V(G0.x, 3, G0.z - 4), LM, 50, .08, 26); });
       // oymalardaki ışık gövde boyunca akar; aynı ışık şehrin ortasında, çekirdekte atar
       s.shot({ p: [V(TY.x - 3.6, 2.9, TY.z - 3.0), V(TY.x - 2.6, 3.2, TY.z - 2.4)], l: [V(G0.x, 4.1, G0.z - 3), V(G0.x + 13, 4.6, G0.z - 3)], fov: [48, 44], d: 2.6, ap: 0, hand: .8 }); if (!s.sk) G.audio.play('rise', null, .6);
       h.bak = V(G0.x + 30, 4, G0.z); lk.look = V(G0.x + 30, 4, G0.z); h.duygu = 'azim';

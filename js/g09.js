@@ -3,7 +3,7 @@
 // Thor geçide yürür, döner, gülümser; geçit kapanır. Sonra çoklu evrenin dışındaki köprü: üç nöbet yeri (seçkin Sentineller, cadı muhafızları),
 // kapıda Kale Muhafızı, dev kapılar açılır ve görev taht salonunun kapısında biter.
 import { V, S, C, R, vr, cl, mix, run, PO, N as AD, kap, karart, temizle, compile, tekli } from './kit.js';
-import { gait } from './rig.js'; import { cadiGerek } from './cadi.js'; import { ozelDusman, TYPES } from './foes.js'; import { MAGE } from './fx.js';
+import { gait } from './rig.js'; import { cadiGerek } from './cadi.js'; import { ozelDusman, TYPES } from './foes.js'; import { MAGE } from './fx.js'; import { kaleGerek, kaleSpawn, kaleMi } from './kaleDusman.js';
 import { gBasla, gKart, gTamam, hedefler, bekle, bolgede, kesifKoy, adla, bifrost, telef } from './gortak.js';
 
 const uz = (a, b) => Math.hypot(a.x - b.x, a.z - b.z), yon = (p, q) => Math.atan2(q.x - p.x, q.z - p.z), yuk = (p, y = 1.65) => V(p.x, y, p.z), ek = (p, x = 0, y = 0, z = 0) => V(p.x + x, (p.y || 0) + y, p.z + z);
@@ -11,27 +11,28 @@ const yerel = (c, g) => { const l = Math.hypot(g.x - c.x, g.z - c.z) || 1, zx = 
 const ALT = [2.4, 1.6, .5], KOR = [2.6, .8, .2], YES = [.3, 1.9, .7], AK = [1.5, 1.7, 1.9];
 const vekil = k => ({ k, ad: AD[k] || k, sahte: true, pos: V(), yaw: 0, vis: true, v: 0, look: null, at(x, z, y = 0) { this.pos.set(x, 0, z); this.yaw = y; return this; }, set() { return this; }, hi() { }, duy() { return this; }, jest: { oyna() { }, sus() { } } });
 const oyuncu = (G, k, p, yaw = 0, poz = PO.dur) => { let a = G.allies.l.find(q => q.k === k); if (!a) try { if (G.A2) a = G.allies.add(k); } catch (e) { console.error('oyuncu', k, e); } if (!a) a = vekil(k); a.at(p.x, p.z, yaw, poz); a.vis = true; a.v = 0; a.look = null; return a; };
-function* yuruT(G, q, v = 1.6, her) { const h = G.hero; let ph = 0, t = 0; h.yaw = yon(h.pos, q); h.cc = 'look'; h.cbd = .25; h.cineF = fr => { ph += v * G.dts * .52; gait(ph, v, 0, 1, fr); };
+function* yuruT(G, q, v = 1.6, her) { const h = G.hero; let t = 0; h.yaw = yon(h.pos, q); h.cc = 'look'; h.cbd = .25; h.cineF = fr => h.yuruF(fr, v);
   yield dt => { t += dt; const x = q.x - h.pos.x, z = q.z - h.pos.z, d = Math.hypot(x, z), m = Math.min(d, v * dt); if (d > .001) { h.pos.x += x / d * m; h.pos.z += z / d * m; } her?.(dt); return d < .05 || t > 20; };
   h.cineF = null; h.cbd = undefined; h.pos.set(q.x, 0, q.z); }
 function* yuruA(a, q, v = 1.5, sn = 9) { let t = 0; a.yaw = yon(a.pos, q); a.v = v; a.look = null; yield dt => { t += dt; if (uz(a.pos, q) > .4) a.yaw = yon(a.pos, q); return uz(a.pos, q) < .22 || t > sn; }; a.v = 0; a.pos.set(q.x, 0, q.z); }
 const muhurFx = (G, p, c = KOR, r = 3.2) => { const fx = G.fx, q = V(p.x, .06, p.z); fx.ring(q, r, c, 1.1); fx.ring(q, r * .55, c, .8); fx.burst(V(p.x, .5, p.z), r * .6, c, .5, .9); fx.sparks(V(p.x, .3, p.z), 18, 6, c, { up: 4 }); fx.light(V(p.x, 1.4, p.z), [1, .5, .2], 260, .5, 22); G.audio.play('hex', q, .7); };
 
 // ---- köprüdeki dövüş: düşmanlar c çevresindeki r yarıçaplı düzlüğe iner; köprüden taşan geri alınır; herkes yıkılınca biter
-const INSAN = t => t === 'muhafiz' || t.startsWith('cadi_');
+const INSAN = t => t === 'muhafiz' || t.startsWith('cadi_'), AGIR = { muhafiz: .5, kuzgun: .34, kuz: .34, golge: .7, rungoz: .6 }, agir = t => AGIR[t] ?? 1;   // dalga yükü: türün ağırlığı
 const canli = G => G.foes.filter(f => !f.dead && !f.free && (f.d?.sp || f.type === 'kuzgun' || f.boss));
 const inisYeri = (G, c, r0, r1) => { const hp = G.hero.pos; for (let i = 0; i < 50; i++) { const a = R() * 6.283, d = r0 + R() * (r1 - r0), x = c.x + S(a) * d, z = c.z + C(a) * d; if (i < 36 && Math.hypot(x - hp.x, z - hp.z) < 9) continue; if (G.world.cols.some(k => Math.hypot(x - k.x, z - k.z) < k.r + 2.6) || G.foes.some(f => !f.dead && Math.hypot(x - (f.sx ?? f.pos.x), z - (f.sz ?? f.pos.z)) < 5)) continue; return V(x, 0, z); } return V(c.x + vr(3), 0, c.z + vr(3)); };
 const topla = (G, c, r) => { for (const e of G.foes) { if (e.dead || e.free || e.flyer || !e.d?.sp || e.pos.y > 1.5 || e.st === 'drop') continue; const d = uz(e.pos, c); if (Math.abs(e.pos.x - c.x) < 6.4 || d < r) continue; const k = (r - 2.2) / d; e.pos.x = c.x + (e.pos.x - c.x) * k; e.pos.z = c.z + (e.pos.z - c.z) * k; } };
 function sur(G, c, r, k, o = {}) {
   if (k === 'kuz') { const a = R() * 6.283; return G.spawnDrone(c.x + S(a) * 12, 13 + R() * 6, c.z + C(a) * 12); }
   const p = inisYeri(G, c, o.r0 ?? 5, r - 3.5), t = TYPES[k], d = t && (o.kd || o.dm) ? { cd: t.cd * (o.kd || 1), dmg: t.dmg * (o.dm || 1) } : undefined;   // seçkin nöbetçi: daha sık, daha sert vurur
+  if (kaleMi(k)) return kaleSpawn(G, k, p.x, p.z, { hp: o.hpK || 1, yer: [c.x, c.z, r - 1.5] });   // kalenin kendi birlikleri (js/kaleDusman.js); uçan gözcü alandan ayrılmaz
   const e = INSAN(k) ? G.spawn(k, p.x, p.z, { hp: o.hpC || 1 }) : G.spawn(k, p.x, p.z, { hp: o.hp || 1, s: o.s, d });
   if (e && !INSAN(k) && o.ad) adla(e, o.ad); return e;
 }
 function* dalga(G, s, H, c, r, L, o = {}) {
-  const q = [...L], yuku = () => canli(G).reduce((a, f) => a + (f.type === 'muhafiz' ? .5 : f.type === 'kuzgun' ? .34 : 1), 0); let next = .2, t = 0, son = -1; G.maxTok = o.tok || 2; s.music(o.mus || 'm_savas');
+  const q = [...L], yuku = () => canli(G).reduce((a, f) => a + agir(f.type), 0); let next = .2, t = 0, son = -1; G.maxTok = o.tok || 2; s.music(o.mus || 'm_savas');
   yield dt => { t += dt; next -= dt; topla(G, c, r);
-    if (q.length && next <= 0 && yuku() + (q[0] === 'muhafiz' ? .5 : q[0] === 'kuz' ? .34 : 1) <= (o.max || 3)) { const k = q.shift(); sur(G, c, r, k, o); next = k === 'muhafiz' || k === 'kuz' ? .4 : 1.3; }
+    if (q.length && next <= 0 && yuku() + agir(q[0]) <= (o.max || 3)) { const k = q.shift(); sur(G, c, r, k, o); next = agir(k) < .6 ? .4 : kaleMi(k) ? .8 : 1.3; }
     const n = canli(G).length + q.length; if (n !== son) { son = n; H.say(`${o.yazi || 'Nöbetçi'}: ${n}`); }
     if (t > 260) for (const e of canli(G)) { e.floor = 0; e.die ? e.die() : e.kill?.(); }   // takılma olmasın
     return !q.length && !canli(G).length; };
@@ -131,7 +132,7 @@ export function* g09(G, s) {
       G.fd = 1; karart(G, 0); kT = k = 0; E.ayin?.(0); hall.tick = null; hall = null; G.allies.clear(); h.show(true);
       yield* bifrost(G, s, 'kale', { kalkis: false, tunel: false, inis: false });
       S0 = G.world.w.set; const M = S0.N, vr0 = V(M.varis.x, 0, M.varis.z), gc = M.gecit ? V(M.gecit.x, 0, M.gecit.z) : ek(vr0, 0, 0, -9), kz = M.kapi.z;
-      S0.kapi?.kapat?.(); S0.akim?.(1); S0.gecit?.(1); yield* cadiGerek(G, ['muhafiz', 'cadi_b', 'cadi_c', 'cadi_k'], 8);
+      S0.kapi?.kapat?.(); S0.akim?.(1); S0.gecit?.(1); yield* cadiGerek(G, ['muhafiz', 'cadi_b', 'cadi_c', 'cadi_k'], 8); yield* kaleGerek(G);
       // ---- varış (sözsüz): Thor geçitten çıkar, geçit arkasında kapanır; köprü ve kale görünür
       s.music('m_kale'); h.pos.copy(ek(gc, 0, 0, 2.6)); h.yaw = 0; h.gr = true; h.show(false);
       s.shot({ p: [ek(vr0, 3.4, 1.3, 9), ek(vr0, 2.6, 1.5, 7)], l: [ek(gc, 0, 5), ek(vr0, 0, 1.6)], fov: [48, 44], d: 5.5, ap: 0 }); G.fade(0, 1);
@@ -146,17 +147,18 @@ export function* g09(G, s) {
       // yeniden deneme: doğrudan köprüye
       yield* bifrost(G, s, 'kale', { kalkis: false, tunel: false, inis: false }); S0 = G.world.w.set; S0.kapi?.kapat?.(); S0.akim?.(1); S0.gecit?.(0); s.music('m_kale');
       { const M = S0.N, p = a < 2 ? M.varis : a < 5 ? M.nobet[a - 2] : ek(M.kapi, 0, 0, -10); h.pos.set(p.x, 0, p.z); h.yaw = G.cam.yaw = 0; }
-      yield* cadiGerek(G, ['muhafiz', 'cadi_b', 'cadi_c', 'cadi_k'], 8);
+      yield* cadiGerek(G, ['muhafiz', 'cadi_b', 'cadi_c', 'cadi_k'], 8); yield* kaleGerek(G);
     }
     // ================================================================= KÖPRÜ
     S0 = G.world.w.set; const N = S0.N, NB = N.nobet, KP = V(N.kapi.x, 0, N.kapi.z), DH = N.dehliz ? V(N.dehliz.x, 0, N.dehliz.z) : ek(KP, 0, 0, 20), BC = ek(KP, 0, 0, -8);
     kesifKoy(G, 'harita_3', ek(N.varis, 4.5, 0, 9)); kesifKoy(G, 'deney_3', N.kesif?.[0] || ek(NB[0], -9, 0, 6)); kesifKoy(G, 'aile_3', N.kesif?.[1] || ek(NB[2], 9, 0, 7));
     // ---- 1) köprüyü geç: üç nöbet yeri, her biri bir öncekinden çetin
     // her nöbet yerinde iki dalga: nöbetçiler, sonra kaleden gelen takviye
+    // kalenin kendi birlikleri (Kale Şövalyesi, Rün Gözcüsü, Gölge Suikastçı) çoğunlukta; Sentineller azınlıkta. Üçüncü yerde Köprü Bekçisi
     const NOBET = [
-      { D: [['siper', 'tepe', 'avci', 'kuz', 'kuz', 'tepe', 'kuz'], ['bicer', 'havan', 'kuz', 'siper', 'kuz', 'avci', 'tepe']], o: { max: 4.5, tok: 3, hp: 1.7, kd: .85, dm: 1.2, ad: 'Kale Nöbetçisi' } },
-      { D: [['muhafiz', 'muhafiz', 'cadi_b', 'kuz', 'muhafiz', 'avci', 'muhafiz', 'cadi_c', 'kuz', 'bicer'], ['uyar', 'muhafiz', 'muhafiz', 'cadi_k', 'avci', 'muhafiz', 'bicer', 'muhafiz', 'cadi_b', 'kuz', 'cadi_c']], o: { max: 6.5, tok: 4, hp: 1.8, hpC: 1.6, kd: .8, dm: 1.25, ad: 'Kale Nöbetçisi', yazi: 'Cadı muhafızları' } },
-      { D: [['tac', 'muhafiz', 'muhafiz', 'cadi_k', 'havan', 'kuz', 'kuz', 'bicer'], ['uyar', 'bicer', 'cadi_c', 'avci', 'muhafiz', 'muhafiz', 'tac', 'kuz', 'cadi_b', 'kuz']], o: { max: 7, tok: 4, hp: 1.9, hpC: 1.8, kd: .75, dm: 1.3, ad: 'Seçkin Nöbetçi', yazi: 'Seçkin nöbetçiler' } }];
+      { D: [['sovalye', 'muhafiz', 'muhafiz', 'sovalye', 'rungoz', 'muhafiz'], ['siper', 'sovalye', 'rungoz', 'kuz', 'sovalye', 'rungoz', 'kuz']], o: { max: 4.5, tok: 3, hp: 1.7, hpC: 1.4, kd: .85, dm: 1.2, ad: 'Kale Nöbetçisi' } },
+      { D: [['golge', 'cadi_b', 'golge', 'sovalye', 'muhafiz', 'muhafiz', 'rungoz', 'golge'], ['bicer', 'golge', 'cadi_k', 'sovalye', 'sovalye', 'rungoz', 'golge', 'cadi_c', 'golge']], o: { max: 5.5, tok: 3, hp: 1.8, hpC: 1.6, hpK: 1.1, kd: .8, dm: 1.25, ad: 'Kale Nöbetçisi', yazi: 'Gölgeler ve cadılar' } },
+      { D: [['tac', 'sovalye', 'golge', 'rungoz', 'rungoz', 'golge', 'sovalye', 'kuz', 'kuz'], ['bekci', 'rungoz', 'golge', 'sovalye', 'golge', 'rungoz', 'muhafiz', 'muhafiz']], o: { max: 6, tok: 4, hp: 1.9, hpC: 1.8, hpK: 1.2, kd: .75, dm: 1.3, ad: 'Seçkin Nöbetçi', yazi: 'Seçkin nöbetçiler' } }];
     for (let i = Math.max(0, a - 1); i < 3; i++) {
       H.ac(0); H.say(`Nöbet yeri ${i} / 3`);
       yield* bekle(G, s, bolgede(G, NB[i], 22), { isaret: NB[i], r: 4 });
@@ -178,7 +180,7 @@ export function* g09(G, s) {
       yield 2.2; h.bak = null; h.tutK = null; s.cut(false, .7);
       // dövüş: canı azaldıkça kapıdan cadı muhafızları ve seçkin nöbetçiler çıkar
       G.ui.boss(boss); G.lock = boss; G.lk = true; G.maxTok = 4; const b = tekli(), ekle = L => { for (const k of L) sur(G, BC, 13, k, { hp: 1.5, hpC: 1.5, r0: 3, kd: .8, dm: 1.25, ad: 'Seçkin Nöbetçi' }); }; let t = 0, son = -1;
-      yield dt => { t += dt; topla(G, BC, 13); b('a', boss.hp < boss.maxHp * .75, () => ekle(['muhafiz', 'muhafiz', 'muhafiz', 'cadi_k', 'kuz', 'kuz'])); b('b', boss.hp < boss.maxHp * .5, () => ekle(['bicer', 'siper', 'muhafiz', 'muhafiz', 'avci'])); b('c', boss.hp < boss.maxHp * .25, () => ekle(['muhafiz', 'muhafiz', 'cadi_c', 'tepe', 'kuz']));
+      yield dt => { t += dt; topla(G, BC, 13); b('a', boss.hp < boss.maxHp * .75, () => ekle(['golge', 'golge', 'rungoz', 'muhafiz', 'muhafiz'])); b('b', boss.hp < boss.maxHp * .5, () => ekle(['sovalye', 'sovalye', 'rungoz', 'kuz'])); b('c', boss.hp < boss.maxHp * .25, () => ekle(['golge', 'cadi_c', 'muhafiz', 'muhafiz', 'rungoz']));
         if (!boss.dead && !boss.free && G.ui.bs !== boss) G.ui.boss(boss); const n = canli(G).length; if (n !== son) { son = n; H.say(n > 1 ? `Kale Muhafızı ve ${n - 1} nöbetçi` : n ? 'Kale Muhafızı' : ''); }
         if (t > 420) for (const e of canli(G)) { e.floor = 0; e.die ? e.die() : e.kill?.(); }
         return (boss.dead || boss.free) && !canli(G).length; };

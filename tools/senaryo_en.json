@@ -855,6 +855,54 @@
 "d": "notr",
 "kayit": 0
 },
+"Cadi|Efendim... Viktor... Beni bırakma.": {
+"k": "Cadi",
+"tr": "Efendim... Viktor... Beni bırakma.",
+"en": "Master... Viktor... Do not forsake me.",
+"v": "[broken, on her knees, pleading upward]",
+"d": "aci",
+"kayit": 0
+},
+"Cadi|Bana gücünden ver! Onları senin adına ezeyim!": {
+"k": "Cadi",
+"tr": "Bana gücünden ver! Onları senin adına ezeyim!",
+"en": "Grant me your power! Let me crush them in your name!",
+"v": "[desperate, rising to a cry]",
+"d": "haykiris",
+"kayit": 0
+},
+"Viktor|Son bir kez. Beni yanıltma.": {
+"k": "Viktor",
+"tr": "Son bir kez. Beni yanıltma.",
+"en": "One last time. Do not fail me.",
+"v": "[distant, cold, unhurried; a voice from beyond the seal]",
+"d": "notr",
+"kayit": 0
+},
+"Loki|Demek efendisi dinliyormuş. Ne hoş.": {
+"k": "Loki",
+"tr": "Demek efendisi dinliyormuş. Ne hoş.",
+"en": "So her master was listening. How lovely.",
+"v": "[dry, shielding his eyes from the glare]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Fark etmez. Yine düşecek.": {
+"k": "Thor",
+"tr": "Fark etmez. Yine düşecek.",
+"en": "It makes no difference. She will fall again.",
+"v": "[flat, certain, hefting the hammer]",
+"d": "azim",
+"kayit": 0
+},
+"Cadi|Artık onun iradesiyim!": {
+"k": "Cadi",
+"tr": "Artık onun iradesiyim!",
+"en": "Now I am his will!",
+"v": "[transformed, exultant, ringing]",
+"d": "haykiris",
+"kayit": 0
+},
 "Loki|İşte şimdi sorunlarımızın adını biliyoruz.": {
 "k": "Loki",
 "tr": "İşte şimdi sorunlarımızın adını biliyoruz.",
@@ -908,6 +956,70 @@
 "tr": "Hayır. Ama merkezlerine ulaşabiliriz.",
 "en": "No. But we can reach their centre.",
 "v": "[sly, already planning]",
+"d": "azim",
+"kayit": 0
+},
+"Loki|Dur. Şu soluk hat... Mührü besleyen bağ bu. Ötekilerden çok daha eski.": {
+"k": "Loki",
+"tr": "Dur. Şu soluk hat... Mührü besleyen bağ bu. Ötekilerden çok daha eski.",
+"en": "Wait. That faint line... It is the bond that fed the seal. Far older than the rest.",
+"v": "[noticing, leaning toward the map]",
+"d": "saskin",
+"kayit": 0
+},
+"Thor|Heimdall. Bu izi görüyor musun?": {
+"k": "Thor",
+"tr": "Heimdall. Bu izi görüyor musun?",
+"en": "Heimdall. Do you see this trail?",
+"v": "[calling upward, steady]",
+"d": "notr",
+"kayit": 0
+},
+"Heimdall|Görüyorum. Ölü bir dünyada son buluyor; ilk yarığın açıldığı yerde.": {
+"k": "Heimdall",
+"tr": "Görüyorum. Ölü bir dünyada son buluyor; ilk yarığın açıldığı yerde.",
+"en": "I see it. It ends on a dead world, where the first rift was opened.",
+"v": "[over the link, grave, unhurried]",
+"d": "notr",
+"kayit": 0
+},
+"Heimdall|Orada terk edilmiş bir laboratuvar duruyor. Bifrost'u oraya açabilirim.": {
+"k": "Heimdall",
+"tr": "Orada terk edilmiş bir laboratuvar duruyor. Bifrost'u oraya açabilirim.",
+"en": "An abandoned laboratory stands there. I can open the Bifrost to it.",
+"v": "[over the link, measured]",
+"d": "notr",
+"kayit": 0
+},
+"Loki|Ölü bir dünya, terk edilmiş bir laboratuvar. Ne davetkâr.": {
+"k": "Loki",
+"tr": "Ölü bir dünya, terk edilmiş bir laboratuvar. Ne davetkâr.",
+"en": "A dead world, an abandoned laboratory. How inviting.",
+"v": "[dry, straightening up]",
+"d": "alay",
+"kayit": 0
+},
+"Thor|Aç, Heimdall.": {
+"k": "Thor",
+"tr": "Aç, Heimdall.",
+"en": "Open it, Heimdall.",
+"v": "[quiet, resolved]",
+"d": "azim",
+"kayit": 0
+},
+"Heimdall|İz şu yapının içinde bitiyor. Ötesini göremiyorum.": {
+"k": "Heimdall",
+"tr": "İz şu yapının içinde bitiyor. Ötesini göremiyorum.",
+"en": "The trail ends inside that structure. Beyond it, I see nothing.",
+"v": "[over the link, grave, a little uneasy]",
+"d": "notr",
+"kayit": 0
+},
+"Thor|O halde biz bakarız.": {
+"k": "Thor",
+"tr": "O halde biz bakarız.",
+"en": "Then we will look for ourselves.",
+"v": "[quiet, resolved]",
 "d": "azim",
 "kayit": 0
 },
@@ -1599,12 +1711,20 @@
 "d": "huzun",
 "kayit": 0
 },
-"Thor|Bunun farkındayım.": {
+"Thor|Laboratuvarını gördüm. Yerdeki oyuncağı da.": {
 "k": "Thor",
-"tr": "Bunun farkındayım.",
-"en": "I'm aware of that.",
-"v": "[steady, not unkind]",
-"d": "notr",
+"tr": "Laboratuvarını gördüm. Yerdeki oyuncağı da.",
+"en": "I saw your laboratory. And the toy on the floor.",
+"v": "[quiet, without accusation]",
+"d": "huzun",
+"kayit": 0
+},
+"Viktor|Oğluma \"birazdan\" demiştim. O birazdan hiç gelmedi.": {
+"k": "Viktor",
+"tr": "Oğluma \"birazdan\" demiştim. O birazdan hiç gelmedi.",
+"en": "I told my son, \"in a little while.\" That little while never came.",
+"v": "[flat, tired, almost to himself]",
+"d": "yorgun",
 "kayit": 0
 },
 "Viktor|O halde ne yaşadığımı anlayabilirsin.": {
@@ -1620,6 +1740,54 @@
 "tr": "Acını anlayabilirim. Ama senin yaptıklarını asla kabul edemem.",
 "en": "I can understand your pain. But I can never accept what you have done.",
 "v": "[firm, compassionate but unbending]",
+"d": "azim",
+"kayit": 0
+},
+"Viktor|Hesaplarım doğruydu. Onları başka dünyalardan sızan kaos aldı.": {
+"k": "Viktor",
+"tr": "Hesaplarım doğruydu. Onları başka dünyalardan sızan kaos aldı.",
+"en": "My calculations were correct. What took them was chaos, bleeding in from other worlds.",
+"v": "[cold, exact]",
+"d": "notr",
+"kayit": 0
+},
+"Viktor|Tek gerçeklik, tek düzen. Bir daha hiçbir baba çocuğunu gömmeyecek.": {
+"k": "Viktor",
+"tr": "Tek gerçeklik, tek düzen. Bir daha hiçbir baba çocuğunu gömmeyecek.",
+"en": "One reality. One order. And no father will ever bury his child again.",
+"v": "[weary certainty, a creed]",
+"d": "azim",
+"kayit": 0
+},
+"Thor|Midgard'da kaç çocuk vardı, Viktor? Onlar da hesabında mıydı?": {
+"k": "Thor",
+"tr": "Midgard'da kaç çocuk vardı, Viktor? Onlar da hesabında mıydı?",
+"en": "How many children were there on Midgard, Viktor? Were they in your calculations too?",
+"v": "[low, controlled grief]",
+"d": "ofke",
+"kayit": 0
+},
+"Viktor|Hepsini saydım. O bedeli göze alan tek kişi benim.": {
+"k": "Viktor",
+"tr": "Hepsini saydım. O bedeli göze alan tek kişi benim.",
+"en": "I counted every one. I am the only one willing to bear that cost.",
+"v": "[quiet, no pride in it]",
+"d": "yorgun",
+"kayit": 0
+},
+"Viktor|Midgard için yas tutuyorsun. Benim dünyamda yas olmayacak. Çekicini indir, yanımda dur.": {
+"k": "Viktor",
+"tr": "Midgard için yas tutuyorsun. Benim dünyamda yas olmayacak. Çekicini indir, yanımda dur.",
+"en": "You mourn Midgard. In my world, no one will mourn again. Lower your hammer, and stand with me.",
+"v": "[almost gentle, an honest offer]",
+"d": "duygulu",
+"kayit": 0
+},
+"Thor|Kimse her şeyi koruyamaz, Viktor. Yitirdiklerim için yas tutarım; kalanlar için savaşırım.": {
+"k": "Thor",
+"tr": "Kimse her şeyi koruyamaz, Viktor. Yitirdiklerim için yas tutarım; kalanlar için savaşırım.",
+"en": "No one can protect everything, Viktor. I mourn what I have lost. And I fight for what remains.",
+"v": "[calm, settled, the anger is gone]",
 "d": "azim",
 "kayit": 0
 },
@@ -1716,6 +1884,14 @@
 "tr": "Hepsi benim.",
 "en": "All of it is mine.",
 "v": "[absolute]",
+"d": "gurur",
+"kayit": 0
+},
+"Viktor|Çoklu evren bir hastalık. Yok edilmeli.": {
+"k": "Viktor",
+"tr": "Çoklu evren bir hastalık. Yok edilmeli.",
+"en": "The multiverse is a disease. It must be eradicated.",
+"v": "[cold, final, passing sentence]",
 "d": "gurur",
 "kayit": 0
 },

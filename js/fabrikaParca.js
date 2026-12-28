@@ -159,6 +159,7 @@ export function donat(K) {
 
   // ================================================================= ANA GÜVERTE: aydınlatma, depolar, askılar
   for (const [x, z, ry] of [[-24, -57.5, 0], [-56, -58, PI], [24, -44, PI], [48.5, -25.5, PI / 2], [-16.5, -18.5, 0], [16.6, -5.5, PI], [22, -74, PI / 2], [-45, -97.2, -PI / 2], [34, -66, 0], [-58, -8, 0], [50, 12, PI]]) direk(x, z, ry, 10);
+  for (const [x, z, ry] of [[-6.4, 73.4, 0], [6.4, 73.4, PI]]) direk(x, z, ry, 10, ISI.beyaz, 0, 80);   // köprü başı: kuzey çekirdeği sönünce güverte karanlıkta kalıyordu (cadı muhafızları burada dövüşür)
   silo(46, -91, 3, 13); silo(53, -86.6, 3, 16, C.pas); silo(40, -94.2, 2.5, 10); silo(-72, -54.5, 2.6, 14); silo(-66.5, -49.5, 2.2, 11, C.pas);
   yigin(-66, -63, 0, 1, 2, 2); yigin(-74.5, -72, PI / 2, 1, 2, 3); yigin(71.6, -6.4, PI / 2, 1, 1, 2); yigin(-52, 17, .6, 1, 2, 2); yigin(30, -93.5, 0, 2, 2, 2); yigin(-36, -6, PI / 2, 1, 2, 2); yigin(52, 4.5, -.75, 1, 2, 3);
   { const o = kur(-70, -66); for (const [x, z] of [[-.8, 2.6], [.1, 3.2], [-.3, 4.0], [2.4, -1.2]]) varil(o, x, z); o.mat(C.celik, .6, .8, 4).kutu(3.2, .5, 1.6, 1.4, 1, 1.1).kutu(3.3, 1.35, 1.5, 1, .7, .9); const p = kur(70, -1); for (const [x, z] of [[1.6, 1.2], [2.3, .6], [-1.8, 1.6]]) varil(p, x, z, C.kizil); p.mat(C.celik, .6, .8, 4).kutu(2.4, .6, -1.3, 1.6, 1.2, 1.2); L.isik(ISI.kor, 3, 0, 2).kutu(2.4, 1.24, -1.3, .5, .05, .3); }

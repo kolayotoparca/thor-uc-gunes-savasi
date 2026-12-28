@@ -17,7 +17,7 @@ const ODC = [2.5, 1.45, .4], ODL = [1, .72, .3], KOR = [2.6, .8, .2], MAV = [.5,
 const vekil = k => ({ k, ad: AD[k] || k, sahte: true, pos: V(), yaw: 0, vis: true, v: 0, look: null, at(x, z, y = 0) { this.pos.set(x, 0, z); this.yaw = y; return this; }, set() { return this; }, hi() { }, duy() { return this; }, jest: { oyna() { }, sus() { } } });
 const oyuncu = (G, k, p, yaw = 0, poz = PO.dur) => { let a = G.allies.l.find(q => q.k === k); if (!a) try { if (G.A2) a = G.allies.add(k); } catch (e) { console.error('oyuncu', k, e); } if (!a) a = vekil(k); a.at(p.x, p.z, yaw, poz); a.vis = true; a.v = 0; a.look = null; return a; };
 // ara sahnede yürüyüş: Thor adım döngüsüyle, dostlar kendi yürüyüşleriyle. Sahne atlanırsa varılacak yere konurlar
-function* yuruT(G, q, v = 1.6, her) { const h = G.hero; let ph = 0, t = 0; h.yaw = yon(h.pos, q); h.cc = 'look'; h.cbd = .25; h.cineF = fr => { ph += v * G.dts * .52; gait(ph, v, 0, 1, fr); };
+function* yuruT(G, q, v = 1.6, her) { const h = G.hero; let t = 0; h.yaw = yon(h.pos, q); h.cc = 'look'; h.cbd = .25; h.cineF = fr => h.yuruF(fr, v);
   yield dt => { t += dt; const x = q.x - h.pos.x, z = q.z - h.pos.z, d = Math.hypot(x, z), m = Math.min(d, v * dt); if (d > .001) { h.pos.x += x / d * m; h.pos.z += z / d * m; } her?.(dt); return d < .05 || t > 20; };
   h.cineF = null; h.cbd = undefined; h.pos.set(q.x, 0, q.z); }
 function* yuruA(a, q, v = 1.5, sn = 9, her) { let t = 0; a.yaw = yon(a.pos, q); a.v = v; a.look = null; yield dt => { t += dt; if (uz(a.pos, q) > .4) a.yaw = yon(a.pos, q); her?.(dt); return uz(a.pos, q) < .22 || t > sn; }; a.v = 0; a.pos.set(q.x, 0, q.z); }

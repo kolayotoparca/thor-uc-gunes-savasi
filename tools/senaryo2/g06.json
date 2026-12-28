@@ -9,6 +9,7 @@
   "hedefler": [],
   "anlar": [
    {"an": "acilis", "tur": "sinematik", "ne_zaman": "Görev başında: Loki haritadaki izi fark eder; terk edilmiş laboratuvara varılır, Loki kayıtları açar."},
+   {"an": "varis", "tur": "sinematik", "ne_zaman": "Açılışın içinde, Bifrost inişinden hemen sonra: Heimdall izin bittiği yapıyı gösterir; içerisini göremez.", "devam": 1},
    {"an": "kayit1", "tur": "sinematik", "ne_zaman": "Loki kayıtları açınca: ilk kayıt (yalnız ses).", "devam": 1},
    {"an": "kayit2", "tur": "sinematik", "ne_zaman": "İlk kaydın ardından: ikinci kayıt (görüntülü, deney hazırlığı).", "devam": 1},
    {"an": "kayit3", "tur": "sinematik", "ne_zaman": "İkinci kaydın ardından: üçüncü kayıt (kaza; ekran kararır, yalnız ses).", "devam": 1},
@@ -17,6 +18,9 @@
   ],
   "akis": [
    {"an": "acilis", "olay": "Loki, büyülü haritadaki enerji izlerinin birinin eski bir deney merkezine uzandığını fark eder. Thor ve Loki terk edilmiş bir laboratuvara gider."},
+   {"an": "varis", "olay": "Heimdall, mührü besleyen izi buraya dek sürmüş ve Bifrost'u açmıştır (görev 5'in sonu). İz, yıkık yapının içinde biter."},
+   {"an": "varis", "k": "Heimdall", "tr": "İz şu yapının içinde bitiyor. Ötesini göremiyorum.", "en": "The trail ends inside that structure. Beyond it, I see nothing.", "v": "[over the link, grave, a little uneasy]", "d": "notr", "j": "yok", "kam": "nesne", "bekle": 0.5},
+   {"an": "varis", "k": "Thor", "tr": "O halde biz bakarız.", "en": "Then we will look for ourselves.", "v": "[quiet, resolved]", "d": "azim", "j": "yok", "kam": "yakin", "bekle": 0.5},
    {"an": "acilis", "olay": "Burası teknolojik cihazlar ve büyüsel sembollerle doludur. Ortada büyük bir deney makinesi vardır."},
    {"an": "acilis", "olay": "Loki cihazın üzerindeki kayıtları açar."},
    {"an": "kayit1", "yazi": "KAYIT 1"},

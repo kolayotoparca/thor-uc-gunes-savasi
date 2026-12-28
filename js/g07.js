@@ -176,7 +176,7 @@ export function* g07(G, s) {
       h.show(true); h.pos.set(K0.x - kd.x * 3.2, 0, K0.z - kd.z * 3.2); h.yaw = ky; h.gr = true; h.cc = 'look'; L.dur(V(h.pos.x + ks.x * 2 - kd.x * .6, 0, h.pos.z + ks.z * 2 - kd.z * .6), ky); const mh = V(K0.x + kd.x * 4, 4, K0.z + kd.z * 4);
       if (eng) {
         s.shot({ p: [V(K0.x - kd.x * 8 - ks.x * 5, 1.5, K0.z - kd.z * 8 - ks.z * 5), V(K0.x - kd.x * 7 - ks.x * 4, 1.7, K0.z - kd.z * 7 - ks.z * 4)], l: V(K0.x + kd.x + ks.x, 3, K0.z + kd.z + ks.z), fov: [50, 46], d: 4 }); h.bak = mh;   // bakış perdeyle ikili arasına: büyüyü yapan Loki kadrajın kenarında kesiliyordu
-        yield .7; L.buyu(mh, 'ac'); const e0 = eng; yield run(1.9, t => e0.k(1 - yum(t / 1.7)));
+        yield .7; L.buyu(mh, 'ac', { r: 2.3, n: V(-kd.x, 0, -kd.z) }); const e0 = eng; yield run(2.6, t => e0.k(1 - yum((t - .9) / 1.6)));   // şeritler perdeye varır, üç kilit halkası oturur; perde kilit açılırken söner (seidr.js)
         if (!s.sk) { fx.burst(mh, 6, MOR, .6, 1.2); fx.sparks(mh, 40, 14, MOR, { up: 4 }); G.audio.play('vanish', mh); }
       }
       eng?.sil(); eng = null; kapali = false;

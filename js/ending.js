@@ -16,7 +16,7 @@ export const haunt = (G, k = 1) => { let a = 0, b = 0, c = 1; const fx = G.fx; r
   if (c < 0) { c = 1.6 + R(); G.world.w.gm.userData.u.uPulse.value = Math.max(G.world.w.gm.userData.u.uPulse.value, .55 * k); }
 }; };
 const plant = (G, p, y) => { const h = G.hero; h.show(true); h.pos.copy(p); h.yaw = y; h.go('cine'); h.gr = true; h.flying = false; h.vel.set(0, 0, 0); };
-const walk = (h, v) => { let ph = 0; h.cineF = (fr) => { ph += v * h.G.dts * .52; gait(ph, v, 0, 1, fr); }; };
+const walk = (h, v) => { h.cineF = fr => h.yuruF(fr, v); };
 const stream = (G, c, n, r0, r1, col, up = 0) => { for (let i = 0; i < n; i++) { const a = R() * 6.283, r = r0 + R() * (r1 - r0), y = R() * 5 * (up || .3), l = .9 + R() * .6; G.fx.p(3, c.x + S(a) * r, y, c.z + C(a) * r, -S(a) * r / l + C(a) * 3, (c.y - y) / l, -C(a) * r / l - S(a) * 3, l, .07, .03, 0, 0, col); } };
 // ================================================================= JENERİK
 const row = (a, L) => `<h3>${a}</h3>${L.map(x => `<p>${x}</p>`).join('')}`;

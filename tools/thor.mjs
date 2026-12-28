@@ -116,10 +116,29 @@ const org2H = (x, y, z) => { const ax = abs(x); let d = 9; for (const Y of [1.65
 // ---- deri boyası: kas çukurları koyulaşır, tepeleri güneş görmüş
 const tenP = (q, x, y, z) => { if (abs(x) < .2) return q; const s = x > 0 ? 1 : -1, X = armX(x, y), Y = (s * x - sh[0]) * sin(AA) + (y - sh[1]) * cos(AA), a = atan2(Y, z - sh[2]), k = kas(x, y, z); q = { ...q, c: q.c.map((v, i) => v * (1 + clamp((k - .005) * 13, -.14, .10) * [.6, 1, 1.1][i])) }; return q; };
 const TENO = { c: TEN, lip: [.43, .175, .145], blush: .30, shade: .55, lid: .34, frec: .12, oily: .05, paint: tenP };
-// sakal: üst kenarı düz bir şerit gibi kesilmez; yanağa doğru seyrelir ve kısalır, favoriyle saça bağlanır, uçları tek tek ayrılır
-const sakalT = (() => { const S0 = KT.sakal([.235, .122, .040], [.42, .255, .092], .030, 5200, { w: .00150, biy: 2.6, seed: 9, yan: 1.12 }); return { ...S0, w: () => 'head', strands: () => { const Q = S.rnd ? S.rnd(41) : (n => () => (n = (n * 16807) % 2147483647) / 2147483647)(41), L = S0.strands(), O = [];
-  for (const t of L) { const [x, y, z] = t.p, ax = abs(x), byk = ax < .032 && y > 1.668, us = 1.660 + .022 * sstep(.026, .056, ax) + .040 * sstep(.058, .070, ax), f = byk ? 0 : clamp((y - us + .012) / .030, 0, 1); if (Q() < f * 1.05) continue;
-    const k = 1 - .62 * f, yat = byk ? 1 : mix(1, .34, f); O.push({ ...t, len: t.len * k * (byk ? 1 : .80 + .55 * Q()), w: t.w * (1 - .35 * f), d: [t.d[0] * yat, t.d[1], t.d[2] * yat], off: t.off * mix(1, .35, f) }); } return O; } }; })();
+// ---- sakal: yontulmuş gövde (tutam olukları) + üstünde taranmış teller. Gövde her uzaklıkta temiz okunur; teller yakında kıl dokusunu verir, kenarı yumuşatır
+// kırpılmış tam sakal: yanakta ince, çenede dolgun, alt kenarı tutam tutam; bıyık dudağın üst kenarını örter, ortadan ayrılır, ağız köşesinden sakala iner
+const SK = [.300, .168, .054], SKK = [.37, .192, .056], SKU = [.56, .31, .104], my = KT.my, hsh = i => fract(sin(i * 127.1 + 3.7) * 43758.5453);
+const skUst = ax => my - .0065 + .016 * sstep(.026, .044, ax) + .034 * sstep(.044, .066, ax) + .020 * sstep(.066, .078, ax), skAlt = ax => my - .064 + .020 * sstep(.035, .065, ax) + .028 * sstep(.065, .080, ax);
+const skTut = (x, y, z) => { const u = (atan2(abs(x), z + .02) - 4.0 * (y - 1.60)) * 9.9 + .35 * sin(y * 70 + 3 * vnoise(x * 40, y * 40, z * 40)); return [1 - pow2(2 * fract(u) - 1), floor(u)]; }; // tutam sırtı 0..1 ve sırası: tutamlar aşağı ve çeneye doğru akar
+const bykTut = (ax, y) => 1 - pow2(2 * fract((y + .85 * ax) * 215 + .3 * sin(ax * 300)) - 1);
+const sakalD = (x, y, z) => { const ax = abs(x), f = HF(x, y, z); if (f > .03 || y > 1.75 || y < 1.555) return max(f - .012, .004); const [sr, li] = skTut(x, y, z), on = sstep(.06, .012, ax) * sstep(.02, .07, z);
+  const k = sstep(-.001, .016, skUst(ax) - y) * max(sstep(.027, .034, ax), sstep(-.003, .004, my - .0125 + 9 * ax * ax - y)) * sstep(-.004, .028, z) * sstep(-.004, .010, y - skAlt(ax) - .005 * (hsh(li) - .5));
+  const lb = ell(x, y, z, 0, my - .052 - .004 * (hsh(li + 7) - .5), .062, .038, .024, .032); let d = smin(f - mix(.0048, .0100, on) * k + .0035 * (1 - k), lb, .016); d -= (.0010 + .0008 * on) * sr * max(k, sstep(.004, -.004, lb));
+  // bıyık
+  const yl = my + .0072 - 9 * ax * ax, yn = my + .0200 - 5 * ax * ax, lo = yl - .0040 - .0150 * sstep(.022, .032, ax), v = (y - lo) / (yn - lo), kb = sstep(-.03, .16, v) * sstep(1.03, .62, v) * sstep(.0012, .0055, ax) * sstep(.0395, .0325, ax);
+  d = smin(d, f - .0054 * kb + .0030 * (1 - kb) - .0007 * bykTut(ax, y) * kb, .003); return max(d, -(f + .012)) * .7; };
+const sakalM = (x, y, z) => { const ax = abs(x), byk = y > my + .004 - 9 * ax * ax && ax < .034, sr = byk ? bykTut(ax, y) : skTut(x, y, z)[0], t = .50 + .44 * sr + .14 * (vnoise(x * 260, y * 260, z * 260) - .5); return { c: [0, 1, 2].map(i => mix(SK[i] * .80, SARIU[i], sstep(.2, 1, sr) * .55) * t), r: .50, d: 3 }; };
+const sakalG = { name: 'sakal gövdesi', f: sakalD, bb: [-.097, 1.565, -.012, .097, 1.742, .135], h: .0019, keep: .62, err: .0012, w: 'head', ifade: (o, x, y, z) => H.ifade(-1, x, y, z), mat: sakalM };
+const sakalT = (() => { const jaw = (X, Y, Z) => min(HF(X, Y, Z), G(X, Y, Z) - (Y < 1.54 ? .034 : 0), sakalD(X, Y, Z) / .7), yuz = (X, Y, Z) => min(HF(X, Y, Z), sakalD(X, Y, Z) / .7);
+  return { name: 'sakal', kart: 1, ifade: H.ifade, w: () => 'head', strands: () => { const Q = rnd(41), v = q => (Q() * 2 - 1) * q, L = [], teg = (d, N, lf) => { const q = d[0] * N[0] + d[1] * N[1] + d[2] * N[2]; d = d.map((t, m) => t - N[m] * q); const l = hypot(...d) || 1; return d.map((t, m) => t / l + N[m] * lf); };
+    const NA = 66, NY = 30; for (let j = 0; j < NY; j++) for (let i = 0; i < NA; i++) { const a = ((i + .5 + v(.42) + (j & 1) * .5) / NA * 2 - 1) * 1.5, p0 = onto(HF, sin(a) * .08, mix(my - .066, my + .068, (j + .5 + v(.42)) / NY), .01 + cos(a) * .095, 9), ax = abs(p0[0]), y = p0[1], e = skUst(ax) - y;
+      if (e < 0 || y < skAlt(ax) + .007 * sstep(.035, .055, ax) || p0[2] < -.002 || ax < .030 && y > my - .0135 || ax < .034 && y > my - .006) continue; const N0 = grad(HF, ...p0); if (N0[1] < -.80) continue; // çenenin düz altı: boyna tel sarkmaz
+      const p = onto(yuz, p0[0] + N0[0] * .012, p0[1] + N0[1] * .012, p0[2] + N0[2] * .012, 7), N = grad(yuz, ...p), s = p[0] > 0 ? 1 : -1, c0 = sstep(.070, 0, ax), on = sstep(.06, .012, ax) * sstep(.02, .07, p[2]), kn = sstep(0, .014, e), t = .86 + .28 * Q();
+      L.push({ p, d: teg([-s * .14 * (1 - c0), -1, .42 * (1 - c0) + .08], N, .06 + .08 * on), len: min(mix(.013, .030, on) * mix(.45, 1, kn), max(.007, (y - (my - .090 + .030 * sstep(.015, .070, ax))) * 1.06)) * (.86 + .24 * Q()), w: .0023 * mix(.62, 1, kn) * (.8 + .4 * Q()), k: 5, g: .45, col: jaw, off: .0006 + .0028 * Q(), c: tint(SKK, t * .92), tip: tint(SKU, t), ao: .56, r: .46, tw: v(.22), bend: (X, YY, Z, T) => [-X * 1.5 * T, 0, -.22 * T * on] }); }
+    for (const s of [1, -1]) for (let i = 0; i < 20; i++) for (let j = 0; j < 5; j++) { const u = (i + .5 + v(.4)) / 20, x = s * (.0030 + u * .0315), yl = my + .0072 - 9 * x * x, yn = my + .0200 - 5 * x * x, p = onto(yuz, x, mix(yl + .0010, yn - .0050, (j + .5 + v(.4)) / 5), .13, 9), N = grad(yuz, ...p), t = .88 + .26 * Q(); if (N[1] < -.45 || N[2] < .35) continue; // burun altına düşen kök: bıyık teli yana fırlamaz
+      L.push({ p, d: teg([s * (.20 + .70 * u), -1 + .12 * u, 0], N, .05), len: (max(0, p[1] - yl) + .0045 + .0085 * sstep(.52, 1, u)) * (.9 + .2 * Q()), w: .0016 * (.8 + .4 * Q()), k: 4, g: .5, col: yuz, off: .0005 + .0016 * Q(), c: tint(SKK, t * .95), tip: tint(SKU, t), ao: .62, r: .46, tw: v(.18), bend: (X, YY, Z, T) => [s * .25 * T * u, -.15 * T, -.10 * T] }); }
+    return L; } }; })();
 const arB = s => s > 0 ? [.1, .93, -.13, .78, 1.61, .14] : [-.78, .93, -.13, -.1, 1.61, .14], TW = H.wN;
 const P = [
   { name: 'gövde', f: ic, bb: [-.30, .28, -.24, .30, 1.60, .24], h: .0062, keep: .10, w: TW, mat: (x, y, z) => y > .985 ? lea(KARA, .55)(x, y, z) : clo(LACI, .86)(x, y, z) },
@@ -151,7 +170,7 @@ const P = [
   { name: 'miğfer', f: migf, bb: [-.105, 1.69, -.14, .105, 1.9, .115], h: .0030, keep: .24, w: 'head', mat: met([.36, .375, .40], .24, 13) }, { name: 'miğfer altını', f: migK, bb: [-.11, 1.69, -.145, .11, 1.91, .15], h: .0022, keep: .28, w: 'head', mat: migKM },
   { name: 'miğfer kanadı', f: kanat, bb: [-.20, 1.72, -.21, .20, 1.98, .05], h: .0020, keep: .52, w: 'head', mat: kanatM }, { name: 'şakak rozeti', f: rozet, bb: [-.125, 1.74, -.03, .125, 1.80, .045], h: .0020, keep: .30, w: 'head', mat: alt },
   { name: 'ön örgü', f: org2, bb: [-.125, 1.49, 0, .125, 1.73, .12], h: .0024, keep: .22, w: (x, y) => { const k = sstep(1.62, 1.54, y); return [['head', 1.001 - k * .6], ['chest', k * .6 + .001]]; }, mat: (x, y, z) => ({ c: tint(SARI, .85 + .45 * sin(x * 700 + y * 240)), r: .40, d: 3 }) }, { name: 'örgü halkası', f: org2H, bb: [-.125, 1.50, 0, .125, 1.68, .12], h: .0022, keep: .24, w: 'head', mat: alt },
-  sakalT,
+  sakalG, sakalT,
   SACH,
 ];
 const kaba = L => Q0 === 1 ? L : L.map(p => p.h ? { ...p, h: p.h * Q0 } : p);

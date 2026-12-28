@@ -160,7 +160,7 @@ export function* g08(G, s) {
         tik(dt); ct += dt; if (!cv && dev.dead) dev = yeni();
         // Thor'un övgüsü büyünün sonucuna gelir: çevrilen Sentinel kendi tarafına ilk darbesini savururken (en geç üç saniye sonra)
         if (cv && ov >= 0 && ((ov += dt) > 3 || dev.dead || dev.st === 'atk')) { ov = -1; soz(G, s, 'g08', 'loki_buyu'); }
-        if (!cv && (ct > 45 || dev.st !== 'drop' && !dev.untouch && dev.pos.y < 1)) { const d = V(h.pos.x - dev.pos.x, 0, h.pos.z - dev.pos.z).normalize(), r = dev.rad + 4.5; L.isinla(V(dev.pos.x + d.x * r + d.z * 2.5, 0, dev.pos.z + d.z * r - d.x * 2.5)); if ((typeof dev.cevir === 'function' ? L.buyu(dev, 'ac') && dev.cevir(12) : L.buyu(dev, 'cevir')) || ct > 45) { cv = true; lt = 12; G.slow?.(.4, 1); G.cam.shake(.3); G.ui.toast('Loki, Sentinel\'in yönünü değiştirdi', 2.6); } }
+        if (!cv && (ct > 45 || dev.st !== 'drop' && !dev.untouch && dev.pos.y < 1)) { const d = V(h.pos.x - dev.pos.x, 0, h.pos.z - dev.pos.z).normalize(), r = dev.rad + 4.5; L.isinla(V(dev.pos.x + d.x * r + d.z * 2.5, 0, dev.pos.z + d.z * r - d.x * 2.5)); if ((typeof dev.cevir === 'function' ? L.buyu(dev, 'ac', { renk: 'cevir' }) && dev.cevir(12) : L.buyu(dev, 'cevir')) || ct > 45) { cv = true; lt = 12; G.slow?.(.4, 1); G.cam.shake(.3); G.ui.toast('Loki, Sentinel\'in yönünü değiştirdi', 2.6); } }
         return cv && ov < 0 && dev.dead && yan.every(e => e.dead) && !canli(h.pos, 60).length || ct > 150 && ov < 0;
       }, {});
       savunKapa(); G.drop(h.pos.clone().add(V(0, 3, 3)), 6); asYaz(3);

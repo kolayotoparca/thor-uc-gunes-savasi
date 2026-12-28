@@ -137,7 +137,7 @@ class Etki {
 }
 // ================================================================ insan boyu düşmanın ortak gövdesi
 const adimF = (f, P) => { // yürürken üst gövde nöbet duruşunu korur
-  const y = P[4] + P[7] + P[10] - f[4], b = f[16] - (-.20); f[7] = y * .4; f[10] = y * .6; f[6] = f[6] * .4 + P[6] * .6; f[9] = f[9] * .4 + P[9] * .6; f[12] = P[12]; f[13] = P[13] + P[4] - f[4]; f[14] = P[14]; for (let i = 15; i < 30; i++) f[i] = P[i]; f[16] += b * .35; f[22] += b * .35; f[40] = P[40]; f[43] = P[43]; return f; };
+  const y = P[4] + P[7] + P[10] - f[4], b = (f[1] + .035) * 1.7; f[7] = y * .4; f[10] = y * .6; f[6] = f[6] * .4 + P[6] * .6; f[9] = f[9] * .4 + P[9] * .6; f[12] = P[12]; f[13] = P[13] + P[4] - f[4]; f[14] = P[14]; for (let i = 15; i < 30; i++) f[i] = P[i]; f[16] += b * .35; f[22] += b * .35; f[40] = P[40]; f[43] = P[43]; return f; };
 class Insan {
   constructor(G) { this.G = G; this.pos = V(); this.vel = V(); this.kv = V(); this.wv = V(); this.yaw = 0; this.free = true; this.dead = true; this.t = 0; this.st = 'drop'; this.bl = new Blender(); this.f = new Float32Array(PN); this.op = new Float32Array(PN); this.sec = { sw: V() }; this.sway = V(); this.mk = []; this.dn = {}; this.vz = []; this.rec = null; this.sd = R() * 9; this.no = (G.cdN0 = (G.cdN0 || 0) + 1); this.bg = []; this.flyer = false; this.hy = 0; this.w = []; }
   // beden ve silahları kur: bir kez, sonra havuzda yaşar
@@ -478,6 +478,8 @@ export function cadiKur(G) {
   const s0 = G.spawn; G.spawn = (t, x, z, o) => TUR[t] ? G.spawnCadi(t, x, z, o) : s0(t, x, z, o);
 }
 const kur = cadiKur;
+// js/cadiLider.js (GÖREV 5'in iki aşamalı boss'u) bu dosyanın kliplerini, uyarı renklerini ve örgü aracını kullanır
+export { KL as CKL, TC as CTC, SAHNE as CSAHNE, Orgu as COrgu, Etki as CEtki, sesler as cadiSes };
 // GÖREV 5'in boss'u: Sis'in bedeni ve görüntü oyunu, adı "Cadı Lideri"; yenilince diz çöker ve e.sondur() denene dek bekler
 export const cadiLideri = (G, x, z, o = {}) => G.spawnCadi('sis', x, z, { ad: 'Cadı Lideri', bekle: true, ...o });
 // kaydı olmayan sesler: Sis'in ninnisi (dört kısa ezgi, sırayla), çığlığı ve alev; data/ses.json'da aynı adla kayıt varsa o çalar

@@ -2,6 +2,18 @@
 
 Dosyada ücretli yayıncı imzası yok. Windows uyarı verirse "Ek bilgi", sonra "Yine de çalıştır"a bas.
 
+**2.0.2 yenilikleri**
+- Yürüme ve koşma yeniden yazıldı: ayaklar kaymadan basar, kollar omuzdan çapraz sallanır; her karakterin kendi yürüyüşü var.
+- Thor'un sakalı ve bıyığı yeniden modellendi; ara sahnelerde başı baktığı yere döner; beklerken çekici tek elle asa gibi tutar.
+- Işın durdurma: tek, sabit üç çeyrek kadraj; sarsıntı yalnız dört anda; yeni gösterge (nişan kadranı, kalkan halkası, itiş yayı).
+- Loki artık savaşır: Thor'a büyü kalkanı, hançerler, suretler, bağ halkası, ışınlanma; kapı ve mühür büyüsü yenilendi.
+- Düşmanların başında işaret ve can çubuğu, nişandaki düşmanda kilit halkası, gidilecek yerde ışık sütunu ve uzaklık, hedefte "Kalan: N".
+- Görev 5: cadı boss'u iki aşamalı; yenilince Viktor'dan güç dilenir ve Mühür Kraliçesi olarak döner. Heimdall mührün izini laboratuvara dek sürer.
+- Görev 9: üç yeni düşman (Kale Şövalyesi ve Köprü Bekçisi, Gölge Suikastçı, Rün Gözcüsü).
+- Görev 10: Thor ile Viktor'un savaş öncesi yüzleşmesi yeniden yazıldı; Viktor'a "Çoklu evren bir hastalık. Yok edilmeli." repliği eklendi. Thor'un düşüşü yeniden canlandırıldı.
+- Bitirici vuruşlar (X): muhafız, cadı ve dev Sentinel için yeni koreografi ve çekim.
+- Vuruşlarda basan ayak artık kaymaz.
+
 **2.0.1 düzeltmeleri**
 - Ara sahnelerin sözsüz giriş kısmında Enter'a tek basış bütün sahneyi, içindeki konuşmalarla birlikte atlıyordu; bu yüzden sesler ve altyazılar hiç çıkmayabiliyordu. Artık bir sahneyi geçmek için Enter basılı tutulur; kısa basış yalnız sıradaki söze geçer.
 - Geçilen bir sahnenin sözleri Duraklat menüsündeki Konuşmalar sayfasına yazılır.

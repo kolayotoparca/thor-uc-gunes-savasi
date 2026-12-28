@@ -19,7 +19,9 @@
    {"an": "kapi", "tur": "sinematik", "ne_zaman": "Devamı: Loki mühürlü bir kapının önünde durur.", "devam": 1},
    {"an": "oynanis", "tur": "oynanis", "ne_zaman": "Kapı sahnesinden sonra: oynanış başlar, hedefler gösterilir."},
    {"an": "cadi_lideri", "tur": "sinematik", "baslik": "CADI LİDERİ", "ne_zaman": "Cadı lideriyle karşılaşma (son hedef: cadı lideriyle savaş)."},
-   {"an": "gorev_sonu", "tur": "sinematik", "baslik": "GÖREV SONU", "ne_zaman": "Cadı lideri yenildikten sonra: Loki mühürleri inceler, büyülü haritayı açar."}
+   {"an": "yalvaris", "tur": "sinematik", "baslik": "MÜHÜR KRALİÇESİ", "ne_zaman": "Cadı lideri ilk kez yenilince: diz çöker, Viktor'dan güç dilenir; mühürden inen güçle Mühür Kraliçesi olarak savaşa döner (dövüşün ikinci aşaması)."},
+   {"an": "gorev_sonu", "tur": "sinematik", "baslik": "GÖREV SONU", "ne_zaman": "Cadı lideri yenildikten sonra: Loki mühürleri inceler, büyülü haritayı açar."},
+   {"an": "iz", "tur": "sinematik", "ne_zaman": "Devamı: haritadaki soluk iz; Heimdall izi kaynağına dek sürer ve Bifrost'u terk edilmiş laboratuvara açar (görev 6'ya köprü).", "devam": 1}
   ],
   "akis": [
    {"an": "acilis", "olay": "Asgard'a dönmeden önce Thor ve Loki, saldırıları yöneten büyülü sistemi çözmek için Heimdall'ın belirlediği bir ara boyuta gider. Bu boyut, Viktor'un cadı ordularının kullandığı eski bir büyü merkezidir."},
@@ -42,6 +44,16 @@
    {"an": "cadi_lideri", "k": "Cadi", "tr": "Viktor sizi bekliyor.", "en": "Viktor is waiting for you.", "v": "[soft, a threat spoken like a promise]", "d": "gurur", "j": "yok", "kam": "cokyakin", "bekle": 1.2, "tepki": {"thor": "saskin", "loki": "saskin"}, "ad": "Cadı"},
    {"an": "cadi_lideri", "olay": "Thor ve Loki birbirlerine bakar."},
    {"an": "cadi_lideri", "k": "Thor", "tr": "Viktor...", "en": "Viktor...", "v": "[under his breath, weighing the name]", "d": "notr", "j": "yok", "kam": "cokyakin", "bekle": 1.0},
+   {"an": "yalvaris", "olay": "Cadı lideri yenilir, dizlerinin üstüne çöker. Gökteki mühre doğru uzanır."},
+   {"an": "yalvaris", "k": "Cadi", "tr": "Efendim... Viktor... Beni bırakma.", "en": "Master... Viktor... Do not forsake me.", "v": "[broken, on her knees, pleading upward]", "d": "aci", "j": "yok", "kam": "nesne", "bekle": 0.5, "ad": "Cadı"},
+   {"an": "yalvaris", "k": "Cadi", "tr": "Bana gücünden ver! Onları senin adına ezeyim!", "en": "Grant me your power! Let me crush them in your name!", "v": "[desperate, rising to a cry]", "d": "haykiris", "j": "yok", "kam": "genis", "bekle": 0.9, "ad": "Cadı"},
+   {"an": "yalvaris", "olay": "Mühür yeşil bir ışıkla dolar. Soğuk bir ses yanıt verir."},
+   {"an": "yalvaris", "k": "Viktor", "tr": "Son bir kez. Beni yanıltma.", "en": "One last time. Do not fail me.", "v": "[distant, cold, unhurried; a voice from beyond the seal]", "d": "notr", "j": "yok", "kam": "nesne", "bekle": 0.6, "tepki": {"thor": "saskin", "loki": "saskin"}},
+   {"an": "yalvaris", "olay": "Mühürden inen yeşil güç cadıyı sarar; cadı daha güçlü bir hâle bürünür: Mühür Kraliçesi."},
+   {"an": "yalvaris", "k": "Loki", "tr": "Demek efendisi dinliyormuş. Ne hoş.", "en": "So her master was listening. How lovely.", "v": "[dry, shielding his eyes from the glare]", "d": "alay", "j": "yok", "kam": "yakin", "bekle": 0.3},
+   {"an": "yalvaris", "k": "Thor", "tr": "Fark etmez. Yine düşecek.", "en": "It makes no difference. She will fall again.", "v": "[flat, certain, hefting the hammer]", "d": "azim", "j": "yok", "kam": "yakin", "bekle": 0.4},
+   {"an": "yalvaris", "k": "Cadi", "tr": "Artık onun iradesiyim!", "en": "Now I am his will!", "v": "[transformed, exultant, ringing]", "d": "haykiris", "j": "yok", "kam": "nesne", "bekle": 0.5, "ad": "Mühür Kraliçesi"},
+   {"an": "yalvaris", "oyun": "Dövüş ikinci aşamayla sürer."},
    {"an": "gorev_sonu", "olay": "Loki yerdeki mühürleri inceler."},
    {"an": "gorev_sonu", "k": "Loki", "tr": "İşte şimdi sorunlarımızın adını biliyoruz.", "en": "So. Now we know the name of our troubles.", "v": "[wry, crouched over the seals]", "d": "alay", "j": "yok", "kam": "yakin", "bekle": 0.5},
    {"an": "gorev_sonu", "k": "Thor", "tr": "Viktor.", "en": "Viktor.", "v": "[grim, committing it to memory]", "d": "azim", "j": "yok", "kam": "cokyakin", "bekle": 0.7},
@@ -50,7 +62,15 @@
    {"an": "gorev_sonu", "olay": "Loki büyülü bir harita açar. Farklı evrenlere giden enerji hatları görülür."},
    {"an": "gorev_sonu", "k": "Loki", "tr": "Bak. Sentineller bu merkezlerden yönlendiriliyor.", "en": "Look. The Sentinels are being directed from these centres.", "v": "[focused, pointing at the map]", "d": "notr", "j": "isaret", "kam": "nesne", "bekle": 0.4},
    {"an": "gorev_sonu", "k": "Thor", "tr": "Hepsini kapatabilir miyiz?", "en": "Can we shut them all down?", "v": "[practical, hopeful]", "d": "notr", "j": "yok", "kam": "omuz", "bekle": 0.3},
-   {"an": "gorev_sonu", "k": "Loki", "tr": "Hayır. Ama merkezlerine ulaşabiliriz.", "en": "No. But we can reach their centre.", "v": "[sly, already planning]", "d": "azim", "j": "hayir", "kam": "yakin", "bekle": 0.6}
+   {"an": "gorev_sonu", "k": "Loki", "tr": "Hayır. Ama merkezlerine ulaşabiliriz.", "en": "No. But we can reach their centre.", "v": "[sly, already planning]", "d": "azim", "j": "hayir", "kam": "yakin", "bekle": 0.6},
+   {"an": "iz", "olay": "Loki haritada ötekilerden soluk, tek bir hat fark eder: kırılan mührü besleyen bağ."},
+   {"an": "iz", "k": "Loki", "tr": "Dur. Şu soluk hat... Mührü besleyen bağ bu. Ötekilerden çok daha eski.", "en": "Wait. That faint line... It is the bond that fed the seal. Far older than the rest.", "v": "[noticing, leaning toward the map]", "d": "saskin", "j": "isaret", "kam": "nesne", "bekle": 0.5},
+   {"an": "iz", "k": "Thor", "tr": "Heimdall. Bu izi görüyor musun?", "en": "Heimdall. Do you see this trail?", "v": "[calling upward, steady]", "d": "notr", "j": "yok", "kam": "yakin", "bekle": 0.5},
+   {"an": "iz", "k": "Heimdall", "tr": "Görüyorum. Ölü bir dünyada son buluyor; ilk yarığın açıldığı yerde.", "en": "I see it. It ends on a dead world, where the first rift was opened.", "v": "[over the link, grave, unhurried]", "d": "notr", "j": "yok", "kam": "nesne", "bekle": 0.4},
+   {"an": "iz", "k": "Heimdall", "tr": "Orada terk edilmiş bir laboratuvar duruyor. Bifrost'u oraya açabilirim.", "en": "An abandoned laboratory stands there. I can open the Bifrost to it.", "v": "[over the link, measured]", "d": "notr", "j": "yok", "kam": "dinleyen", "bekle": 0.5},
+   {"an": "iz", "k": "Loki", "tr": "Ölü bir dünya, terk edilmiş bir laboratuvar. Ne davetkâr.", "en": "A dead world, an abandoned laboratory. How inviting.", "v": "[dry, straightening up]", "d": "alay", "j": "omuzSilk", "kam": "yakin", "bekle": 0.4},
+   {"an": "iz", "k": "Thor", "tr": "Aç, Heimdall.", "en": "Open it, Heimdall.", "v": "[quiet, resolved]", "d": "azim", "j": "yok", "kam": "cokyakin", "bekle": 0.6},
+   {"an": "iz", "olay": "Bifrost iner; Thor ve Loki ışığın içinde yükselir."}
   ]
  }
 }

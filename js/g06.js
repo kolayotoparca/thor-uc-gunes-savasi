@@ -1,12 +1,13 @@
 // GÖREV 6 — Savaşın Ardındaki Adam (yok edilmiş evrendeki eski laboratuvar) ve YAN GÖREV 6 — Bir Ailenin Son Günü (aile köşesi).
-// Akış: mekân tanıtımı → Bifröst inişi → Loki haritadaki izi fark eder, içeri girerler (`acilis`, sözsüz) → keşif: üç kayıt uçbirimine
+// Akış: mekân tanıtımı → Bifröst inişi → Loki haritadaki izi fark eder (`acilis`, sözsüz; içinde `varis`: Heimdall izin bittiği yapıyı
+// gösterir, görev 5'in sonundaki köprünün devamı), içeri girerler → keşif: üç kayıt uçbirimine
 // güç verilir (arada laboratuvarın eski gözcüleri uyanır) → makinenin başında Loki kayıtları açar: KAYIT 1 (yalnız ses), KAYIT 2 (deney
 // hazırlığı), KAYIT 3 (kaza, kararan ekran, yerdeki oyuncak) → `kayit_sonrasi` → `gorev_sonu` (dev Sentinel gemisi).
 // Senaryo kayıtların ve iki konuşmanın art arda, araya oynanış girmeden oynamasını ister; bu yüzden keşif kayıtlardan önce gelir.
 // Aşamalar (s.as): 1 açılış · 2 uçbirimler açık. Belgeler: notlar/CATI-API.md, notlar/SET-NOTLARI.md (lab), notlar/TASARIM.md §3.
 import { V, S, C, R, vr, cl, PI, run, PO } from './kit.js';
 import { gait } from './rig.js'; import { satirlar } from './diyalog.js'; import { hedefKoy as hedefAc } from './hedef.js'; import { MAGE, CYAN, EMB } from './fx.js'; import { GOREV } from './senaryo.js';
-import { gBasla, gKart, gTamam, hedefler, bekle, bolgede, yoldas, adla, kesifKoy, yanKoy, yanKaydet, yanBitti, kayitModu, bifrost, telef } from './gortak.js';
+import { gBasla, gKart, gTamam, hedefler, bekle, bolgede, yoldas, adla, uzak, kesifKoy, yanKoy, yanKaydet, yanBitti, kayitModu, bifrost, telef } from './gortak.js';
 
 const CAM = [.45, 1.25, 1.9], MOR = [1.15, .45, 2.5], ALT = [2.4, 1.7, .45], PEM = [2.1, .5, 1.5], RENK = [CYAN, MAGE, EMB, MOR, ALT, PEM];
 const uz = (a, b) => Math.hypot(a.x - b.x, a.z - b.z), yon = (a, b) => Math.atan2(b.x - a.x, b.z - a.z), ss = (t, a, b) => { const k = cl((t - a) / (b - a), 0, 1); return k * k * (3 - 2 * k); };
@@ -31,7 +32,7 @@ function golgeKisi(G, k, olc = 1) {
 // Thor ve Loki ara sahnede yan yana yürür
 function* yuruIkisi(G, L, tp, lp, v = 2.2) {
   const h = G.hero, a = L.a, sn = Math.max(uz(h.pos, tp), uz(a.pos, lp)) / v; let ph = 0; h.yaw = yon(h.pos, tp); a.yaw = yon(a.pos, lp); a.look = null; h.cbd = .3;
-  h.cineF = fr => { if (uz(h.pos, tp) > .25) { ph += v * G.dts * .52; gait(ph, v, 0, 1, fr); } };
+  h.cineF = fr => { if (uz(h.pos, tp) > .25) h.yuruF(fr, v); };
   yield run(sn, (t, dt) => { if (uz(h.pos, tp) > .25) { h.pos.x += S(h.yaw) * v * dt; h.pos.z += C(h.yaw) * v * dt; } a.v = uz(a.pos, lp) > .3 ? v : 0; });
   h.cineF = null; h.cbd = undefined; a.v = 0;
 }
@@ -68,7 +69,10 @@ function* acilis(G, s, St, L) {
     s.shot({ p: [V(ap.x - 1.5, 1.55, ap.z + 2.1), V(ap.x - 1.2, 1.5, ap.z + 1.8)], l: V(ap.x + .1, 1.36, ap.z + .3), fov: [36, 33], d: 3, ap: .6 });
     yield run(2.8, (t, dt) => harita(dt, 0));
     s.shot({ p: [V(v0.x + 4.3, 2.2, v0.z - 5.0), V(v0.x + 3.8, 2.4, v0.z - 4.2)], l: [V(ap.x, 1.4, ap.z + .4), V(kp.x, 5.6, kp.z + 10)], fov: [40, 47], d: 3.4 }); a.look = hd; h.bak = hd;
-    yield run(3.4, (t, dt) => harita(dt, 1)); a.set(PO.dur, .6); a.look = null; h.bak = null; }
+    yield run(3.4, (t, dt) => harita(dt, 1));
+    // `varis`: Heimdall mührü besleyen izi buraya dek sürdü (görev 5'in sonu); iz yıkık yapının içinde bitiyor, ötesini o da göremiyor
+    { uzak(G, ['Heimdall']); const K = s.sahne({ kisi: { Loki: a }, nesne: { varis: { p: [V(v0.x - 2.8, 1.7, v0.z - 4.8), V(v0.x - 2.3, 1.9, v0.z - 3.9)], l: V(kp.x, 5, kp.z + 6), fov: [48, 44], ap: 0 } } }); K.ses = { Heimdall: () => hd.clone() }; yield* s.oyna('g06', 'varis', K); s.bit(K); uzak(G); }
+    a.set(PO.dur, .6); a.look = null; h.bak = null; }
   // terk edilmiş laboratuvara yürürler
   s.shot({ p: [V(v0.x - 5.4, 1.1, v0.z - 5), V(v0.x - 4.4, 1.6, v0.z - 1)], l: [V(kp.x, 3, kp.z), V(kp.x, 5.5, kp.z)], fov: [46, 42], d: 5 });
   yield* yuruIkisi(G, L, V(-.9, 0, v0.z + 10), V(1.2, 0, v0.z + 11.6), 2.3); G.fade(1, 2.2); yield .55;

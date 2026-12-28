@@ -3,10 +3,10 @@
 // Belgesi (imzalar, örnekler, tuzaklar): notlar/CATI-API.md
 import * as T from 'three';
 import { V, S, C, R, vr, cl, N, PO, need, compile, Bifrost, isikMat, karart, sis } from './kit.js';
-import { MAGE, LM } from './fx.js'; import { SN, GOREV } from './senaryo.js'; import { HARITA } from './setler.js';
-import { izYaz, xpVer } from './gelisim.js'; import { ABIL } from './powers.js'; import { kesifKoy, kesifTik, kesifSil } from './kesif.js';
+import { MAGE, LM } from './fx.js'; import { seidr } from './seidr.js'; import { SN, GOREV } from './senaryo.js'; import { HARITA } from './setler.js';
+import { izYaz, xpVer } from './gelisim.js'; import { ABIL } from './powers.js'; import { kesifKoy, kesifTik, kesifSil } from './kesif.js'; import { lokiSavasKur } from './lokiSavas.js';
 export { kesifKoy };
-const ISR = [.75, 1.25, 2.3], YANC = [1.9, 1.2, .38], GV = V(), uz = (a, b) => Math.hypot(a.x - b.x, a.z - b.z), nokta = p => typeof p === 'function' ? p() : p;
+const ISR = [2.0, 1.45, .62] /* görev noktası: altın (ışık sütunu ve ekrandaki elmasla aynı; js/yon.js) */, YANC = [1.9, 1.2, .38], GV = V(), uz = (a, b) => Math.hypot(a.x - b.x, a.z - b.z), nokta = p => typeof p === 'function' ? p() : p;
 const canli = G => G.foes.filter(e => !e.dead && !e.free && !e.cevrik && (e.d?.sp || e.boss));
 
 // ================================================================= GÖREV BAŞI / SONU
@@ -120,10 +120,13 @@ export function yoldas(G, k, x, z, o = {}) {
     izle() { L.mod = 'izle'; L.vardi = true; return L; },
     isinla(p, sessiz) { if (L.bitti) return L; if (!sessiz && a.vis && !G.cine) isilti(G, a.pos); a.pos.set(p.x, 0, p.z); a.v = 0; G.world.collide(a.pos, .5); a.yaw = Math.atan2(h.pos.x - a.pos.x, h.pos.z - a.pos.z); if (!sessiz) isilti(G, a.pos, 0); return L; },
     // hedef: düşman ya da nokta. tip: 'sasirt' (sn = 3 sersemletir), 'bagla' (sn = 5 yerine bağlar), 'cevir' (sn = 12 kendi tarafına saldırtır, sonra yıkılır), 'ac' (kapı / mühür: yalnız görüntü)
+    // 'ac'ta sn yerine seçenek verilebilir: { r: kilit yarıçapı, n: mührün baktığı yön, w, h, taban: kapının eni boyu ve eşik yüksekliği (dikişlerde rün yürür), sure: salıvermeye dek saniye,
+    //   kanal: () => 0..1 (süren büyünün ilerlemesi: halkalar ona göre kilitlenir; çağrı yinelendikçe sürer), bitir: true (süren büyüyü şimdi salıver), renk: 'sasirt' | 'bagla' | 'cevir' (vurgu) }
     buyu(hedef, tip = 'sasirt', sn) { return buyu(G, L, hedef, tip, sn); },
     birak(sessiz) { if (L.bitti) return; L.bitti = true; if (!sessiz && a.vis && !a.sahte) isilti(G, a.pos); if (!a.sahte) { const l = G.allies.l, i = l.indexOf(a); if (i >= 0) { l.splice(i, 1); G.eng.scene.remove(a.rig.root); const son = () => { try { a.free(); } catch { } }; G.derle ? G.derle.then(son) : son(); } } G.yol = G.yol.filter(q => q !== L); },
     tik(dt) {
       if (L.bitti) return; if (!a.sahte && !G.allies.l.includes(a)) { L.bitti = true; G.yol = G.yol.filter(q => q !== L); return; } /* G.allies.clear() ile gitti */ if (G.cine || G.state !== 'play') { if (!L.cn) { L.cn = 1; a.v = 0; /* sahne başlarken durur; sahne içinde senaryo yönetir */ } return; } L.cn = 0;
+      if (G.sdr?.mesgul(L)) { a.v = 0; return; }   // büyü yaparken yürümez; yönünü büyü tutar (seidr.js)
       if (L.mod === 'dur') { a.v = 0; if (L.hy !== null) don(L.hy, dt); return; }
       if (L.mod === 'git') { const d = uz(a.pos, L.hd); if (d < .6) { L.dur(null, L.hy ?? a.yaw); return; } don(Math.atan2(L.hd.x - a.pos.x, L.hd.z - a.pos.z), dt); a.v = Math.min(hiz, 1.5 + d * 1.4); a.look = null; G.world.collide(a.pos, .45); return; }
       const d = uz(a.pos, h.pos); if (d > (o.uzak ?? 30)) { L.isinla(V(h.pos.x - S(h.yaw) * 2.6 + C(h.yaw) * 1.3, 0, h.pos.z - C(h.yaw) * 2.6 - S(h.yaw) * 1.3)); return; }
@@ -131,14 +134,15 @@ export function yoldas(G, k, x, z, o = {}) {
       if (e) { a.v = 0; don(Math.atan2(e.pos.x - a.pos.x, e.pos.z - a.pos.z), dt); a.look = e.aim(V()); } else pes(dt);
       G.world.collide(a.pos, .45);
     } };
-  G.yol.push(L); return L;
+  G.yol.push(L); if (k === 'loki' && !a.sahte) try { seidr(G); } catch (e) { console.error('seidr', e); }   // büyü ağları görev başında kurulur (gölgelendiriciler ilk büyüde derlenmesin)
+  if (k === 'loki') try { lokiSavasKur(G, L); } catch (e) { console.error('lokiSavas', e); }   // dövüşte özerk davranış (lokiSavas.js): L.savas = false kapatır
+  return L;
 }
 // görünen yeşil büyü + oynanış etkisi
 function buyu(G, L, hedef, tip, sn) {
   const a = L.a, fx = G.fx, e = hedef && hedef.pos && typeof hedef.hit === 'function' ? hedef : null, q = e ? e.aim(V()) : hedef?.isVector3 ? hedef.clone() : hedef?.pos ? V(hedef.pos.x, (hedef.pos.y || 0) + 1.4, hedef.pos.z) : null; if (!q || L.bitti || e && (e.dead || e.free)) return false;
-  const el = a.rig?.world ? a.rig.world('handR', V(0, -.06, .04)) : V(a.pos.x, a.pos.y + 1.5, a.pos.z);
-  a.yaw = Math.atan2(q.x - a.pos.x, q.z - a.pos.z); a.look = q.clone(); if (G.cine) a.jest?.oyna('elUzat', { d: 1.5, sag: true }); else { a.set(PO.dur3, .25); G.after(1.3, () => { if (!L.bitti && !G.cine) a.set(PO.dur, .7); }); }
-  fx.bolt(el, q, { w: .07, k: 6, c: MAGE, seg: 40, jag: .09, br: 2, life: .6 }); fx.glow(el, 1.1, MAGE, .45, 1.6); fx.light(el, LM, 220, .45, 20); fx.ring(V(q.x, .08, q.z), e ? 2.2 * (e.s || 1) : 2, MAGE, .9); fx.burst(q, e ? 1.8 * (e.s || 1) : 1.3, MAGE, .5, .8); fx.sparks(q, 14, 7, MAGE); fx.light(q, LM, 260, .5, 24); G.audio.play('hex', q); G.audio.play('whoosh', el, .6);
+  // görüntü ve jest seidr.js'te: el çemberleri, hedefe akan şeritler, kilit mührü, salıverme. Oynanış etkisi aşağıda, çağrı anında işler
+  const o = sn && typeof sn === 'object' ? sn : null; if (o) sn = undefined; try { seidr(G).at(L, q, { ...o, tip, e }); } catch (er) { console.error('seidr', er); }
   if (!e || tip === 'ac') return true; const B = G.buy = G.buy || [];
   if (tip === 'sasirt') { if (!e.sasirt?.(sn ?? 3)) e.stun?.(sn ?? 3); for (let i = 0; i < 5; i++) fx.glow(V(q.x + vr(2.2), q.y + vr(1), q.z + vr(2.2)), .9, MAGE, .6, .7); G.ui.pop('Şaşırdı', q, 'c'); }
   else if (tip === 'bagla') { if (!(typeof e.bagla === 'function' && e.bagla(sn ?? 5))) B.push({ e, tip, x: e.pos.x, z: e.pos.z, t: sn ?? 5, z0: 0 }); G.ui.pop('Bağlandı', q, 'c'); }
@@ -236,10 +240,10 @@ export function jenerik(G, s, d = 20, satirlar = [], son = 1) {
 
 // ================================================================= TİK / TEMİZLİK
 // her oyun karesinde (story.js update): keşif ışıkları, yan görev ışıkları, yol arkadaşları, süren büyüler
-export function gTik(G, raw, dt) { if (!G.kes?.length && !G.isk?.length && !G.yol?.length && !G.buy?.length) return; kesifTik(G, dt); isikTik(G, dt); for (const L of [...(G.yol || [])]) L.tik(dt); buyuTik(G, dt); }
+export function gTik(G, raw, dt) { if (!G.kes?.length && !G.isk?.length && !G.yol?.length && !G.buy?.length && !G.sdr?.l.length) return; kesifTik(G, dt); isikTik(G, dt); for (const L of [...(G.yol || [])]) L.tik(dt); buyuTik(G, dt); G.sdr?.tik(dt); }
 // çatının sahaya koyduğu her şeyi kaldırır (G.clear çağırır): yol arkadaşları, ışıklar, panel, kayıt görüntüsü, bağlantı
 export function gTemizle(G) {
-  for (const L of [...(G.yol || [])]) L.birak(true); G.yol = []; kesifSil(G); yanKaldir(G); for (const b of G.buy || []) { b.e.cevrik = false; if ('hedef' in b.e) b.e.hedef = null; } G.buy = [];
+  for (const L of [...(G.yol || [])]) L.birak(true); G.yol = []; G.sdr?.sil(); kesifSil(G); yanKaldir(G); for (const b of G.buy || []) { b.e.cevrik = false; if ('hedef' in b.e) b.e.hedef = null; } G.buy = [];
   G.hdf = null; G.ui?.hedef(null); G.ui?.yan(); G.yanM = null; G.yanSu = null; G.kisiYer = {}; if (G.ui) { uzak(G); kayitModu(G, false); }
 }
 // görevin finally bloğu için: çatının koyduklarını kaldırır ve bir görevin açık bırakabileceği bütün bayrakları olağan değerine döndürür
