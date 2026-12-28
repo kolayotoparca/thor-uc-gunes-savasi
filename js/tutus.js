@@ -8,23 +8,23 @@ export const TUTUS = {
   // sakin
   el: { R: [-.33, -.45, .05], W: [.22, -.10, .97], kay: .12, L: [.31, -.43, .05], sw: 1, eR: .35 },                         // başına yakın, ucu ileri; sapın kuyruğu pelerinden dışarı bakar: yol yürüyen adamın tutuşu
   sark: { R: [-.33, -.44, .06], W: [.06, -.62, .78], kay: .06, L: [.31, -.43, .05], sw: .8, eR: .35 },                       // başı öne ve aşağı sarkar: bilek sapa dik kalır, kırılmaz
-  omuz: { R: [-.20, -.03, .27], W: [-.04, .74, -.67], kay: -.10, L: [.30, -.43, .06], sw: .12, eR: .28, c: [-.03, .05, .02], n: [0, -.04, -.03] }, // omza yaslı
+  omuz: { R: [-.18, -.03, .27], W: [-.24, .66, -.71], kay: -.10, L: [.30, -.43, .06], sw: .12, eR: .28, c: [-.03, .05, .02], n: [0, -.04, -.03] }, // omza yaslı; sap dışa açılır: baş miğferin ardına değil omzun dışına düşer
   yer: { R: [-.27, -.22, .25], W: [-.03, -1, .05], P: [-.27, 1.06, .27], kay: -.28, L: [.31, -.44, .04], sw: 0, eR: .30, eL: .32, c: [.03, 0, 0], n: [.03, 0, 0], h: [0, -.008, .01, .02], yerde: 1 }, // asa gibi: başı yerde, sağ el alt sargıda, dirsek gevşek, sol kol serbest. P ve W gövdeye göre değil yere göre (kök uzayı): el ve sap yerinden oynamaz
   kol: { R: [-.19, -.42, .17], W: [.96, .16, .18], kay: -.05, d: .37, sw: .15, eR: .35, eL: .35, c: [.02, 0, 0] },              // iki elde, uylukların önünde
   dirsek: { R: [-.10, -.10, .30], W: [.62, .66, -.10], kay: .10, L: [.19, .03, .27], g: .2, sw: .1, eR: .3, eL: .3, c: [-.02, -.05, 0] }, // göğsünde, dirseğinin içine yatmış
   // tetikte
-  hazir: { R: [-.30, -.17, .24], W: [-.18, .66, .62], kay: 0, L: [.30, -.13, .28], sw: .7 },
+  hazir: { R: [-.30, -.24, .23], W: [-.33, .56, .76], kay: 0, L: [.30, -.13, .28], sw: .7, c: [.01, -.06, 0], n: [0, .09, 0], h: [0, -.014, 0, .01, -.04] },   // baş göğüs hizasında ve dışarıda: yüzü örtmez; gövde hafif yan, dizler kilitli değil
   iki: { R: [-.13, -.27, .28], W: [-.26, .80, .54], kay: -.10, d: .24, sw: .25, eR: .5, eL: .4, c: [.03, -.14, 0], n: [0, .16, 0], h: [0, -.02, 0, .02] },
   kuyruk: { R: [-.35, -.33, -.05], W: [-.30, -.18, -.93], kay: -.04, L: [.25, -.10, .34], sw: .3, eR: .4, c: [.05, -.26, 0], s: [.03, -.10, 0], n: [-.02, .34, 0], h: [0, -.035, 0, .03, -.10] },
   yuksek: { R: [-.23, .15, .13], W: [.05, .72, -.69], kay: .03, d: -.24, sw: .2, eR: .75, eL: .5, c: [-.03, -.20, 0], s: [0, -.06, 0], n: [.02, .26, 0], h: [0, -.02, 0, 0, -.06] },
   yan: { R: [-.36, -.28, .20], W: [-.62, .10, .78], kay: .02, L: [.24, -.18, .30], sw: .5, eR: .6, c: [.05, .06, .02], h: [0, -.03, 0, .03] },
   // yürürken ve koşarken (hareket tutuşlarında sol kol yürüyüşün kendi salınımını yapar; eR: dirsek gövdeye yakın). Baş ve sap bacağın, eteğin, pelerinin dışında kalır
   yur: { R: [-.385, -.365, .04], W: [-.03, .22, .975], kay: .25, sw: .42, eR: -.8 },                                         // yanda, denge yerinden: baş önde, bacağın dışında ve hafif yukarıda; kuyruğu pelerinin dışından geçer
-  yurOmuz: { R: [-.20, -.03, .27], W: [-.04, .74, -.67], kay: -.10, sw: .10, eR: .1, c: [-.02, .04, .02] },                    // omzunda
+  yurOmuz: { R: [-.18, -.03, .27], W: [-.24, .66, -.71], kay: -.10, sw: .10, eR: .1, c: [-.02, .04, .02] },                    // omzunda
   kosKuy: { R: [-.34, -.35, -.09], W: [-.14, -.62, -.77], kay: -.30, sw: .36, eR: -.6, c: [.04, -.10, 0], n: [0, .10, 0] },   // sapın ucundan: baş geride, alçakta ve dışarıda sürüklenir, vuruşa hazır
   kos: { R: [-.34, -.34, -.07], W: [-.16, -.50, -.85], kay: -.26, sw: .36, eR: -.6, c: [.03, -.08, 0], n: [0, .08, 0] },      // aynı taşıyış, baş biraz daha yukarıda
   kosIki: { R: [-.17, -.06, .25], W: [.50, .74, .30], kay: -.04, d: .25, sw: .28, eR: .2, eL: .2 },                           // iki elde, göğsün önünde çapraz
-  kosOmuz: { R: [-.22, .02, .25], W: [-.04, .72, -.69], kay: -.06, sw: .14, eR: .1 },
+  kosOmuz: { R: [-.20, .02, .25], W: [-.24, .65, -.72], kay: -.06, sw: .14, eR: .1 },
   // yaralı
   surt: { R: [-.35, -.47, -.04], W: [-.12, -.90, -.42], kay: -.20, L: [.10, -.30, .16], g: 0, sw: .35, eR: .3, eL: .3, s: [.12, 0, .04], c: [.16, .06, .05], n: [-.12, 0, -.05], h: [0, -.05, 0, .07] },
 };

@@ -18,14 +18,14 @@ function* yuruA(a, q, v = 1.5, sn = 9) { let t = 0; a.yaw = yon(a.pos, q); a.v =
 const muhurFx = (G, p, c = KOR, r = 3.2) => { const fx = G.fx, q = V(p.x, .06, p.z); fx.ring(q, r, c, 1.1); fx.ring(q, r * .55, c, .8); fx.burst(V(p.x, .5, p.z), r * .6, c, .5, .9); fx.sparks(V(p.x, .3, p.z), 18, 6, c, { up: 4 }); fx.light(V(p.x, 1.4, p.z), [1, .5, .2], 260, .5, 22); G.audio.play('hex', q, .7); };
 
 // ---- köprüdeki dövüş: düşmanlar c çevresindeki r yarıçaplı düzlüğe iner; köprüden taşan geri alınır; herkes yıkılınca biter
-const INSAN = t => t === 'muhafiz' || t.startsWith('cadi_'), AGIR = { muhafiz: .5, kuzgun: .34, kuz: .34, golge: .7, rungoz: .6 }, agir = t => AGIR[t] ?? 1;   // dalga yükü: türün ağırlığı
+const INSAN = t => t === 'muhafiz' || t.startsWith('cadi_'), AGIR = { muhafiz: .5, kuzgun: .34, kuz: .34, golge: .7, rungoz: .6, gargoyl: .9, bekci: 2.5 }, agir = t => AGIR[t] ?? 1;   // dalga yükü: türün ağırlığı
 const canli = G => G.foes.filter(f => !f.dead && !f.free && (f.d?.sp || f.type === 'kuzgun' || f.boss));
 const inisYeri = (G, c, r0, r1) => { const hp = G.hero.pos; for (let i = 0; i < 50; i++) { const a = R() * 6.283, d = r0 + R() * (r1 - r0), x = c.x + S(a) * d, z = c.z + C(a) * d; if (i < 36 && Math.hypot(x - hp.x, z - hp.z) < 9) continue; if (G.world.cols.some(k => Math.hypot(x - k.x, z - k.z) < k.r + 2.6) || G.foes.some(f => !f.dead && Math.hypot(x - (f.sx ?? f.pos.x), z - (f.sz ?? f.pos.z)) < 5)) continue; return V(x, 0, z); } return V(c.x + vr(3), 0, c.z + vr(3)); };
 const topla = (G, c, r) => { for (const e of G.foes) { if (e.dead || e.free || e.flyer || !e.d?.sp || e.pos.y > 1.5 || e.st === 'drop') continue; const d = uz(e.pos, c); if (Math.abs(e.pos.x - c.x) < 6.4 || d < r) continue; const k = (r - 2.2) / d; e.pos.x = c.x + (e.pos.x - c.x) * k; e.pos.z = c.z + (e.pos.z - c.z) * k; } };
 function sur(G, c, r, k, o = {}) {
   if (k === 'kuz') { const a = R() * 6.283; return G.spawnDrone(c.x + S(a) * 12, 13 + R() * 6, c.z + C(a) * 12); }
   const p = inisYeri(G, c, o.r0 ?? 5, r - 3.5), t = TYPES[k], d = t && (o.kd || o.dm) ? { cd: t.cd * (o.kd || 1), dmg: t.dmg * (o.dm || 1) } : undefined;   // seçkin nöbetçi: daha sık, daha sert vurur
-  if (kaleMi(k)) return kaleSpawn(G, k, p.x, p.z, { hp: o.hpK || 1, yer: [c.x, c.z, r - 1.5] });   // kalenin kendi birlikleri (js/kaleDusman.js); uçan gözcü alandan ayrılmaz
+  if (kaleMi(k)) { const b = k === 'bekci', e = kaleSpawn(G, k, p.x, p.z, { hp: o.hpK || 1, dm: o.dmK || 1, cdK: o.kd || 1, yer: [c.x, c.z, r - 1.5], soz: b ? ev => { if (ev === 'yari') for (const t of ['golge', 'golge', 'rungoz']) sur(G, c, r, t, o); } : undefined }); if (b && !G.story.sk) { G.audio.play('horn', p, .9); G.ui.toast('Köprü Bekçisi', 2.6); } return e; }   // kalenin kendi birlikleri (js/kaleDusman.js); uçan gözcü alandan ayrılmaz
   const e = INSAN(k) ? G.spawn(k, p.x, p.z, { hp: o.hpC || 1 }) : G.spawn(k, p.x, p.z, { hp: o.hp || 1, s: o.s, d });
   if (e && !INSAN(k) && o.ad) adla(e, o.ad); return e;
 }
@@ -156,9 +156,9 @@ export function* g09(G, s) {
     // her nöbet yerinde iki dalga: nöbetçiler, sonra kaleden gelen takviye
     // kalenin kendi birlikleri (Kale Şövalyesi, Rün Gözcüsü, Gölge Suikastçı) çoğunlukta; Sentineller azınlıkta. Üçüncü yerde Köprü Bekçisi
     const NOBET = [
-      { D: [['sovalye', 'muhafiz', 'muhafiz', 'sovalye', 'rungoz', 'muhafiz'], ['siper', 'sovalye', 'rungoz', 'kuz', 'sovalye', 'rungoz', 'kuz']], o: { max: 4.5, tok: 3, hp: 1.7, hpC: 1.4, kd: .85, dm: 1.2, ad: 'Kale Nöbetçisi' } },
-      { D: [['golge', 'cadi_b', 'golge', 'sovalye', 'muhafiz', 'muhafiz', 'rungoz', 'golge'], ['bicer', 'golge', 'cadi_k', 'sovalye', 'sovalye', 'rungoz', 'golge', 'cadi_c', 'golge']], o: { max: 5.5, tok: 3, hp: 1.8, hpC: 1.6, hpK: 1.1, kd: .8, dm: 1.25, ad: 'Kale Nöbetçisi', yazi: 'Gölgeler ve cadılar' } },
-      { D: [['tac', 'sovalye', 'golge', 'rungoz', 'rungoz', 'golge', 'sovalye', 'kuz', 'kuz'], ['bekci', 'rungoz', 'golge', 'sovalye', 'golge', 'rungoz', 'muhafiz', 'muhafiz']], o: { max: 6, tok: 4, hp: 1.9, hpC: 1.8, hpK: 1.2, kd: .75, dm: 1.3, ad: 'Seçkin Nöbetçi', yazi: 'Seçkin nöbetçiler' } }];
+      { D: [['sovalye', 'muhafiz', 'muhafiz', 'sovalye', 'rungoz', 'muhafiz', 'rungoz'], ['gargoyl', 'gargoyl', 'siper', 'sovalye', 'rungoz', 'sovalye', 'kuz', 'kuz']], o: { max: 5.5, tok: 3, hp: 1.7, hpC: 1.4, hpK: 1.4, dmK: 1.25, kd: .85, dm: 1.2, ad: 'Kale Nöbetçisi' } },
+      { D: [['golge', 'cadi_b', 'golge', 'sovalye', 'muhafiz', 'muhafiz', 'rungoz', 'golge', 'gargoyl'], ['bicer', 'golge', 'cadi_k', 'sovalye', 'sovalye', 'rungoz', 'golge', 'gargoyl', 'cadi_c', 'golge']], o: { max: 6.5, tok: 4, hp: 1.8, hpC: 1.6, hpK: 1.7, dmK: 1.45, kd: .8, dm: 1.25, ad: 'Kale Nöbetçisi', yazi: 'Gölgeler ve cadılar' } },
+      { D: [['tac', 'gargoyl', 'sovalye', 'golge', 'rungoz', 'gargoyl', 'rungoz', 'golge', 'sovalye'], ['bekci', 'rungoz', 'golge', 'gargoyl', 'sovalye', 'golge', 'rungoz', 'muhafiz', 'muhafiz']], o: { max: 7.5, tok: 5, hp: 1.9, hpC: 1.8, hpK: 2.0, dmK: 1.6, kd: .75, dm: 1.3, ad: 'Seçkin Nöbetçi', yazi: 'Seçkin nöbetçiler' } }];
     for (let i = Math.max(0, a - 1); i < 3; i++) {
       H.ac(0); H.say(`Nöbet yeri ${i} / 3`);
       yield* bekle(G, s, bolgede(G, NB[i], 22), { isaret: NB[i], r: 4 });
@@ -179,8 +179,8 @@ export function* g09(G, s) {
       s.shot({ p: [ek(KP, -6, 1.1, -13), ek(KP, -4.6, .9, -11.4)], l: () => boss.aim?.(V()) || ek(KP, 0, 6, -4), fov: [42, 37], d: 2.6, ease: 'lin', ap: 0, hand: 1.3 }); if (!s.sk) G.cam.shake(.4);
       yield 2.2; h.bak = null; h.tutK = null; s.cut(false, .7);
       // dövüş: canı azaldıkça kapıdan cadı muhafızları ve seçkin nöbetçiler çıkar
-      G.ui.boss(boss); G.lock = boss; G.lk = true; G.maxTok = 4; const b = tekli(), ekle = L => { for (const k of L) sur(G, BC, 13, k, { hp: 1.5, hpC: 1.5, r0: 3, kd: .8, dm: 1.25, ad: 'Seçkin Nöbetçi' }); }; let t = 0, son = -1;
-      yield dt => { t += dt; topla(G, BC, 13); b('a', boss.hp < boss.maxHp * .75, () => ekle(['golge', 'golge', 'rungoz', 'muhafiz', 'muhafiz'])); b('b', boss.hp < boss.maxHp * .5, () => ekle(['sovalye', 'sovalye', 'rungoz', 'kuz'])); b('c', boss.hp < boss.maxHp * .25, () => ekle(['golge', 'cadi_c', 'muhafiz', 'muhafiz', 'rungoz']));
+      G.ui.boss(boss); G.lock = boss; G.lk = true; G.maxTok = 4; const b = tekli(), ekle = L => { for (const k of L) sur(G, BC, 13, k, { hp: 1.5, hpC: 1.5, hpK: 1.7, dmK: 1.5, r0: 3, kd: .8, dm: 1.25, ad: 'Seçkin Nöbetçi' }); }; let t = 0, son = -1;
+      yield dt => { t += dt; topla(G, BC, 13); b('a', boss.hp < boss.maxHp * .75, () => ekle(['golge', 'golge', 'rungoz', 'gargoyl'])); b('b', boss.hp < boss.maxHp * .5, () => ekle(['sovalye', 'sovalye', 'rungoz', 'kuz', 'kuz'])); b('c', boss.hp < boss.maxHp * .25, () => ekle(['golge', 'gargoyl', 'cadi_c', 'muhafiz', 'muhafiz', 'rungoz']));
         if (!boss.dead && !boss.free && G.ui.bs !== boss) G.ui.boss(boss); const n = canli(G).length; if (n !== son) { son = n; H.say(n > 1 ? `Kale Muhafızı ve ${n - 1} nöbetçi` : n ? 'Kale Muhafızı' : ''); }
         if (t > 420) for (const e of canli(G)) { e.floor = 0; e.die ? e.die() : e.kill?.(); }
         return (boss.dead || boss.free) && !canli(G).length; };

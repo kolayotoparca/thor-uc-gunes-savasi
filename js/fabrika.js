@@ -4,8 +4,8 @@
 // Kırık köprünün ağzında yalnız alçak engel vardır: yürüyerek geçilmez, uçarak geçilir.
 import * as T from 'three'; import { uber } from './materials.js'; import { Orgu, rast } from './fabrikaOrgu.js'; import { isikMat, huzmeMat, boslukMat, gecitMat } from './fabrikaIsik.js'; import { donat, RAY, ASKI, ADIM } from './fabrikaParca.js'; import { govdeParcalari, kaba } from './fabrikaGovde.js';
 const { PI, sin, cos, sqrt, hypot, max, min, abs, floor, ceil, atan2 } = Math, V = (x = 0, y = 0, z = 0) => new T.Vector3(x, y, z);
-export const DEF = { fabrika: { name: 'Sentinel Üretim Merkezi', R: 150, sunDir: [-.30, .40, .87], sunC: [.70, .80, 1], sunI: 2.6, zen: [.004, .005, .012], hor: [.016, .019, .042], sunG: [.20, .22, .42], cs: [.20, .24, .46], ca: [.006, .008, .018], amb: [.14, .16, .22], fogC: [.012, .016, .032], fogS: [.10, .14, .26], fog: [.0030, .03], cov: .42, den: .8, eye: 3600, envK: 3.4, expM: 1.3,
-  ground: { kind: 'fabrika', a: [.012, .013, .016], b: [.060, .066, .076], em: [1.3, .34, .065], wet: .85, tile: 16, env: 1, edge: 1e4, zm: [0, 0, .25, 0], zc: [.03, .03, .035] }, lift: [.002, .003, .008], gain: [1.02, 1.0, 1.03], sat: 1.1, pat: [.30, 1.9, 1.5], refl: 1, rain: 0, stars: .9, snd: 'void', sis: [.34, .30, .26] } };
+export const DEF = { fabrika: { name: 'Sentinel Üretim Merkezi', R: 150, sunDir: [-.30, .40, .87], sunC: [.70, .80, 1], sunI: 2.6, zen: [.004, .005, .012], hor: [.016, .019, .042], sunG: [.20, .22, .42], cs: [.20, .24, .46], ca: [.006, .008, .018], amb: [.21, .24, .33], fogC: [.012, .016, .032], fogS: [.10, .14, .26], fog: [.0030, .03], cov: .42, den: .8, eye: 3600, envK: 3.4, expM: 1.42,
+  ground: { kind: 'fabrika', a: [.012, .013, .016], b: [.085, .092, .105], em: [1.3, .34, .065], wet: .85, tile: 16, env: 1, edge: 1e4, zm: [0, 0, .25, 0], zc: [.03, .03, .035] }, lift: [.002, .003, .008], gain: [1.02, 1.0, 1.03], sat: 1.1, pat: [.30, 1.9, 1.5], refl: 1, rain: 0, stars: .9, snd: 'void', sis: [.34, .30, .26] } };
 // güverte sacı: 4 m'lik levhalar; baklava desenli, düz ve altından kor sızan ızgaralı türler
 export const ZEMIN = { fabrika: `vec4 F(vec2 u){vec2 p=u*4.,ci=mod(floor(p),4.),f=fract(p),e=abs(f-.5);float tip=h21(ci+2.3),r1=h21(ci+7.1),d=max(e.x,e.y),derz=smoothstep(.482,.494,d),n=tf(u,8.,5),n2=tf(u+.37,32.,3),h=1.3,em=0.,ton=.42+.34*(r1-.5)+.24*(n-.5),ust=0.;
   vec2 e2=abs(fract(p*2.)-.5);float ic=smoothstep(.472,.490,max(e2.x,e2.y))*(1.-derz),civ=smoothstep(.020,.010,length(e-.44));
@@ -90,7 +90,7 @@ export function kur(W, grup, kayit, def) {
 
   // ---- donatı
   const Y = donat({ bolge, L, H, UZ, C, ISI, R, engel, YER, kal }), fxs = W.fx, own = [];
-  const mat = uber(e, { scale: 1.1, nk: .3, em: 6, pat: def.pat, patE: 2.2, occ: .85, fill: [.30, .34, .44], rim: [.012, .016, .026] });
+  const mat = uber(e, { scale: 1.1, nk: .3, em: 6, pat: def.pat, patE: 2.2, occ: .85, fill: [.46, .52, .68], rim: [.04, .055, .095] });
   for (const o of BOL.values()) { if (!o.k) continue; const m = new T.Mesh(o.geo(), mat); m.castShadow = m.receiveShadow = true; grup.add(m); }
   { const m = new T.Mesh(UZ.geo(), uber(e, { scale: .12, nk: .5, em: 7, fill: [.22, .26, .36], rim: [.02, .03, .05] })); m.userData.noRefl = true; m.frustumCulled = false; grup.add(m); }
   const lm = new T.Mesh(L.geo(), isikMat(e, uG)); lm.frustumCulled = false; grup.add(lm);
@@ -143,7 +143,7 @@ export function kur(W, grup, kayit, def) {
   const kolHedef = (h, k, t) => { const g = h.g, w = h.s > 0 ? 1 - min(1, sin(PI * h.s / ADIM) * 1.6) : 1, q = g * w, sl = sin(t * .9 + k.f) * .9, wx = k.h[0] + h.dx * sl, wy = k.h[1] + cos(t * 1.27 + k.f * 2) * .8, wz = k.h[2] + h.dz * sl, mx = k.b[0] + (k.h[0] - k.b[0]) * .5, mz = k.b[2] + (k.h[2] - k.b[2]) * .5, my = 1.7 + 4.4 * g; return [mx + (wx - mx) * q, my + (wy - my) * q, mz + (wz - mz) * q]; };
   for (const h of HT) { h.kt = 0; hatCiz(h); kafaCiz(h); h.kol.forEach(k => { k.q = Y.kol.indexOf(k); kolCiz(k.q, k, ...kolHedef(h, k, 0)); }); } KF.forEach(kafesCiz); Y.pres.forEach((p, i) => kirisYaz(iPres + i, p.p[0], 4.4, p.p[1], 0, 1, 0, 2.1, cos(p.ry), -sin(p.ry), 3.5, 2.7));
   for (const m of [...GV, kolM, bacM, basM, hr, hk, dm]) m.instanceMatrix.needsUpdate = true; hr.instanceColor.needsUpdate = true;
-  const isiklar = [0, 1, 2].map(() => ({ p: V(), c: [1, 1, 1], k: 0, life: 0, t: 0, dist: 26, em: null, hedef: null })), _p = V(), _c = [0, 0, 0];
+  const isiklar = [0, 1, 2].map(() => ({ p: V(), c: [1, 1, 1], k: 0, life: 0, t: 0, dist: 34, em: null, hedef: null })), _p = V(), _c = [0, 0, 0];
   const holo = { k: 0, h: 0 }, kapi = { k: 0, h: 0 }; let zmn = 0, sec = 0, parT = 0;
   uG[9] = 0; uG[7] = .14; uG[8] = .22; uG[14] = 0; uG[10] = uG[11] = uG[12] = 0;
   const yakin = (p, hp, d) => (p[0] - hp.x) ** 2 + (p[2] - hp.z) ** 2 < d * d, P3 = p => _p.set(p[0], p[1], p[2]);

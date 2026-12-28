@@ -159,7 +159,7 @@ function* varis(G, s, N) {
   // Thor çevresine bakar: duman, yıkık köprü, sessizlik
   s.shot({ p: [V(v.x + 1.0, 1.66, v.z + 2.5), V(v.x + .8, 1.66, v.z + 2.2)], l: V(v.x, 1.66, v.z), fov: [31, 28], d: 3.4, ease: 'lin', ap: .8, hand: .7 }); h.duygu = 'huzun'; h.bak = V(v.x - 40, 6, v.z + 60); yield 1.5; h.bak = V(v.x + 46, 10, v.z + 70); yield 1.6;
   // Heimdall kuzeyi gösterir: gidilecek nokta
-  s.shot({ p: [V(v.x - 2.6, 2.6, v.z - 10.6), V(v.x - 2.0, 2.3, v.z - 9.0)], l: [V(v.x + 2, 3.2, v.z + 30), V(v.x + 1.4, 4.4, v.z + 42)], fov: [50, 46], d: 4.5, ease: 'lin', ap: .15, hand: .5 });
+  s.shot({ p: [V(v.x - 2.6, 2.6, v.z - 10.6), V(v.x - 2.2, 2.5, v.z - 10.0)], l: [V(v.x + 2, 2.6, v.z + 30), V(v.x + 1.4, 3.2, v.z + 42)], fov: [50, 46], d: 4.5, ease: 'lin', ap: 0, hand: .5 });   // ekip net ve kadrajın içinde: eskiden bulanık kalıp alt kenarda kesiliyordu
   E.heimdall?.jest?.oyna('isaret', { d: 2.6, sag: true }); if (E.heimdall) E.heimdall.look = V(N.bakis.x, 3, N.bakis.z); h.bak = V(N.bakis.x, 3, N.bakis.z); yield 1.5; h.jest?.oyna('basSalla', { d: 1.1 }); h.duygu = 'azim'; yield 1.5;
   h.bak = null; h.duygu = null; h.tutK = null; bekcile(E, v);   // tutuş serbest: yoksa ilk yürüyüş boyunca çekiç 'hazir' tutuşta kilitli kalırdı
 }

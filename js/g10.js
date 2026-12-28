@@ -183,10 +183,10 @@ export function* g10(G, s) {
       // Viktor'un örtüsü (kisiV gibi); bk açıkken başını konuşma motoru çeviremez
       const kV = new Proxy(b, { get: (o, k) => k === 'jest' ? undefined : o[k], set: (o, k, v) => { if (k !== 'look' || !bk) o[k] = v; return true; } });
       const GEN = [{ p: [V(-1.9, 1.5, T0.z - 4.4), V(-1.5, 1.55, T0.z - 3.8)], l: [V(.3, 2.8, TP.z), V(.3, 2.9, TP.z)], fov: [32, 30] },   // Thor'un ardından uzaktaki taht
-        { p: [V(.62, 1.72, T0.z - 1.35), V(.55, 1.72, T0.z - 1.2)], l: [V(-.25, 3.15, VA.z), V(-.25, 3.2, VA.z)], fov: [31, 30], ap: .5 },         // Thor'un omzundan kürsüde ayakta duran Viktor
+        { p: [V(1.0, 1.80, T0.z - 2.1), V(.92, 1.80, T0.z - 1.9)], l: [V(-.2, 3.0, VA.z), V(-.2, 3.05, VA.z)], fov: [21, 20], ap: .5 },         // Thor'un omzundan kürsüde ayakta duran Viktor
         { p: [V(-2.6, .7, T0.z + 1.6), V(-2.2, .75, T0.z + 2.4)], l: () => b.aim(V()), fov: [42, 38] },                                     // basamaklardan iniş
-        { p: [V(1.0, 1.7, VB.z - .7), V(.95, 1.7, VB.z - .8)], l: V(-.1, 1.45, T0.z), fov: [27, 25], ap: .5 },                               // Viktor'un yanından Thor
-        { p: [V(-6.8, 1.2, T0.z + 2.2), V(-6.5, 1.2, T0.z + 2.2)], l: V(0, 1.7, T0.z + 2.2), fov: [33, 32], ap: .2 }];                       // yandan ikisi birden: teklif
+        { p: [V(1.15, 1.6, T0.z + 3.4), V(1.05, 1.6, T0.z + 3.1)], l: V(-.05, 1.48, T0.z), fov: [27, 25], ap: .5 },                               // Viktor'un yanından Thor
+        { p: [V(-4.4, 1.45, T0.z - 1.6), V(-4.1, 1.45, T0.z - 1.3)], l: V(0, 1.5, T0.z + 1.9), fov: [41, 40], ap: .2 }];                       // yandan ikisi birden: teklif
       const K = s.sahne({ kisi: { Viktor: { a: kV, otur: 1, goz: () => b.rig.world('head', V(0, .06, .03)) } }, genis: () => GEN[gs], on: {
         // Viktor yavaşça ayağa kalkar; yitirilen ailenin ezgisi (laboratuvar) girer
         'taht_aile': function* () { s.music('m_lab'); K.kisi.Viktor.o.otur = 0; b.ayaga(1.2, 2.8); if (!s.sk) au.play('servo', null, .4); s.shot({ p: [V(2.6, TP.y + .4, TP.z - 7), V(2.0, TP.y + .9, TP.z - 6)], l: [V(0, TP.y + 1.4, TP.z), V(0, TP.y + 2.5, TP.z - .8)], fov: [40, 36], d: 3.6, ease: 'lin' }); yield 3; b.pl = null; b.pos.copy(VA); },

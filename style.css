@@ -165,3 +165,10 @@ body:has(#scr.dim) #gtm,body.gel #gtm,body.gel #kyt,body:has(#scr.dim) #toast,bo
 #hdf.dk li.s span{animation:hdn .9s ease-in-out infinite alternate}@keyframes hdn{to{color:#ffd98a;text-shadow:0 0 12px #f0c58fb0,0 0 2px #000}}
 @media (max-height:430px){#ret b{display:none}#inds em{font-size:.78em}}
 @media (prefers-reduced-motion:reduce){#mrk i,#ret .rk,#inds b,#inds i::before,#inds i::after,#hdf li.s,#hdf li.s span{animation:none!important}}
+/* cila: parlak sahnede sol üst görev yazılarının okunurluğu, bölüm kartı gölgesi, alçak ekranda duraklat listesi iki sütun */
+#sol{text-shadow:0 1px 2px #000d,0 0 10px #000a}
+#obj,#hdf,#yan{background:linear-gradient(90deg,#04070a70,#04070a00 94%);padding:.26rem 1.5rem .32rem .8rem;border-radius:0 .3rem .3rem 0}
+#obj:empty{padding:0;background:none}
+#chap{text-shadow:0 1px 3px #000e,0 2px 18px #000,0 0 44px #000a}
+#chap small{letter-spacing:.09em}
+@media (max-height:480px) and (orientation:landscape){.pan .list{grid-template-columns:repeat(2,max-content);gap:.15rem 2.4rem}.pan>h2{margin-bottom:.15rem}.pan .lead{margin-bottom:.6rem}}

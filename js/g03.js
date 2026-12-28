@@ -57,7 +57,7 @@ export function* g03(G, s) {
     if (!a) {
       // ============ 1) Asgard'a dönüş: gökkuşağı sütunu salonun yoluna iner (sözsüz)
       s.cut(true); s.music('m_gozlem');
-      const vp = sal(0, 41), DZ = [[0, 40], [-1.5, 41.3], [1.5, 41.3], [0, 42.6]], kim = [null, O.loki, O.heimdall, O.tyr];
+      const vp = sal(0, 41), DZ = [[0, 40], [-1.7, 41.2], [1.75, 41.0], [-.6, 42.9]], kim = [null, O.loki, O.heimdall, O.tyr];   // açık diziliş: Tyr Thor'un tam ardında kalmaz, kimse kimseyi örtmez
       h.show(false); h.pos.copy(sal(0, 40)); h.yaw = yon(h.pos, mk); h.gr = true; h.cc = 'look';
       kim.forEach((q, i) => { if (q) { const p = sal(...DZ[i]); q.at(p.x, p.z, yon(p, mk), PO.dur); q.vis = false; } });
       bf = new Bifrost(G);
@@ -70,9 +70,10 @@ export function* g03(G, s) {
       h.show(true); for (const q of kim) if (q) q.vis = true;
       yield .5; bf.kapa(); yield 1.6;
       // salona yürürler
-      s.shot({ p: [sal(3.2, 50, 2.8), sal(2.0, 45, 2.2)], l: [ek(mk, 0, 7), ek(mk, 0, 6)], fov: [44, 40], d: 5, ease: 'lin' });
-      for (const q of kim) if (q) { q.yaw = yon(q.pos, mk); q.v = 1.55; }
-      yield* yuruT(G, sal(0, 33.5), 1.6);
+      // önce karşıdan (yüzler ve adımlar), sonra arkadan: dördü boydan boya kadrajda, kubbe önlerinde yükselir (eski çekimde ekip kadrajın alt köşesinde kesiliyordu)
+      s.shot({ p: [sal(-.9, 33.2, 1.5), sal(-1.2, 32.0, 1.55)], l: () => V(h.pos.x, 1.3, h.pos.z), fov: [40, 36], d: 2.6, ease: 'lin', ap: .2 });
+      { const yw = yon(sal(0, 40), mk); for (const q of kim) if (q) { q.yaw = yw; q.v = 1.6; } }   // koşut yürürler: diziliş daralmaz
+      { let yt = 0, arka = false; yield* yuruT(G, sal(0, 31), 1.6, dt => { if (!arka && (yt += dt) > 2.4) { arka = true; s.shot({ p: [sal(-2.6, 55, 2.3), sal(-1.9, 50.5, 2.1)], l: [sal(0, 18, 4.2), sal(0, 18, 3.8)], fov: [44, 41], d: 4.5, ease: 'lin' }); } }); }
       for (const q of kim) if (q) q.v = 0;
       G.fade(1, 2.6); yield .5;
       // ============ 2) gözlem salonu: Heimdall haritayı açar, ışıklar birer birer söner

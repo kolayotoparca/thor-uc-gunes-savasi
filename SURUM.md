@@ -14,7 +14,10 @@ Dosyada ücretli yayıncı imzası yok. Windows uyarı verirse "Ek bilgi", sonra
 - Odin Force sahnesi: Thor güçle dolup taşar (üç dalga), derisinin altında altın damarlar parlar, haykırır; Viktor kolunu siper eder. Odin hâlinde damar parıltısı kalır.
 - Kötü son: Viktor gerçek adımlarla döner ve tahtına kaymadan oturur; salona sütun süsleri, ateşlikler, sancaklar ve ocaklar eklendi.
 - Bitirici vuruşlar (X): muhafız, cadı ve dev Sentinel için yeni koreografi ve çekim.
-- Vuruşlarda basan ayak artık kaymaz.
+- Vuruş animasyonları yenilendi: zincirin bütün vuruşları, ağır vuruşlar, dönerek vuruş, iki elli kavrama; basan ayak kaymaz.
+- Bitiricilerde uçan birlik için havadan yere çakma; daha güçlü darbe, yıldırım ve dağılma efektleri.
+- Görev 9'a Kale Gargoyli eklendi; bölüm zorlaştırıldı (Gölge Suikastçı artık vurur, Köprü Bekçisi takviye çağırır).
+- Genel cila: fabrikada yüzey ayrıntısı ve ışık, iyi sonda daha çok ve daha parlak gökyüzü penceresi, taht salonunda dolgu ışığı, karanlık haritalarda daha açık pozlama, karakterlerde kenar ışığı, daha az kenar tırtığı ve titreme, görev yazılarında gölge.
 
 **2.0.1 düzeltmeleri**
 - Ara sahnelerin sözsüz giriş kısmında Enter'a tek basış bütün sahneyi, içindeki konuşmalarla birlikte atlıyordu; bu yüzden sesler ve altyazılar hiç çıkmayabiliyordu. Artık bir sahneyi geçmek için Enter basılı tutulur; kısa basış yalnız sıradaki söze geçer.
