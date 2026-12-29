@@ -47,6 +47,8 @@ KES = {
     '6f3a1bb365abfe47': (0, 2.72, 4.72),  # Thor: I hope it's a little better this time.
     '4b3163ae05511789': (0, 1.16, 2.4),  # Loki: Thor...
     '6e6d086bec58ca39': (0, 1.14, 2.16),  # Thor: You know them.
+    'a5528f3cea5fb4f6': (0, 1.02, 2.27),  # Thor: Father... (ikinci okuma)
+    '6d058da683aaed03': (1.27, 3.1, 3.16),  # Loki: That is a witch's seal.
     'd666b0c461cb1f44': (3.1, 5.76, 5.76),  # Odin: May the Odin Force be with you!
     '6d058da683aaed03': (1.24, 3.12, 3.12),  # Loki: That is a witch's seal.
     '84ca4832ce6643e9': (1.08, 3.2, 3.2),  # Loki: No. They had not.
@@ -155,7 +157,7 @@ def r_odin(y, r):  # gökyüzünü dolduran ses: hafif alt oktav katmanı + dağ
     except Exception: pass
     y = kaydir(y, -2.2)  # daha kalın: perde 2,2 yarım ses aşağı
     al = kaydir(y, -12); b = topla(np.concatenate([y, np.zeros(int(1.2 * SR))]) * .9, sos(al, 'low', 420) * .55); b = np.tanh(b * 1.5) / np.tanh(1.5)  # daha gür: alt oktav katmanı güçlü + hafif doyum
-    z = topla(b, gecik(sos(b, 'low', 2400), 290, .21), gecik(sos(b, 'low', 1700), 550, .13), gecik(sos(b, 'low', 1100), 930, .08)); return salon(z, 3.6, .36, 2800, 7)
+    return salon(b, 2.4, .24, 2800, 7)  # ayrık yankılar kaldırıldı (söz yineleniyor gibi duyuluyordu); salon kısa ve ölçülü
 def r_cadi(y, r): return salon(topla(y, gecik(kaydir(y, .35, 100, 600), 23, .22), gecik(kaydir(y, -.4, 100, 600), 41, .16)), 1.8, .17, 4600, 5)  # ürkütücü hafif çiftleme + salon
 def r_sentinel(y, r):  # makine: perde neredeyse düz, halka kipleme (taşıyıcı 52 Hz), metal tarak, dar bant; söz anlaşılır kalır
     import parselmouth; from parselmouth.praat import call; from scipy.signal import lfilter

@@ -12,8 +12,8 @@ const yer = (r, p, y0 = 0) => { const R = r.R; govde(r, p); let d = Math.max(.14
   if (d > 0) { p[1] += d; _cp.y += d; } for (const o of [15, 21]) { const y = _v.set(p[o], p[o + 1], p[o + 2]).applyQuaternion(_cq).add(_cp).y + y0; if (y < .05) { _w.set(0, .05 - y, 0).applyQuaternion(_iq); p[o] += _w.x; p[o + 1] += _w.y; p[o + 2] += _w.z; } } p[31] = Math.max(p[31], .055 - y0); p[36] = Math.max(p[36], .055 - y0); };
 // titreme: yorgun kas, taşan güç
 const tit = (p, t, k) => { if (k <= 0) return; p[1] += k * .005 * S(t * 47); p[5] += k * .010 * S(t * 39 + 1); p[9] += k * .012 * S(t * 43 + 2); p[11] += k * .010 * S(t * 51); p[15] += k * .008 * S(t * 57 + 3); p[16] += k * .008 * S(t * 49); p[21] += k * .008 * S(t * 53 + 1); p[22] += k * .008 * S(t * 61 + 2); p[13] += k * .012 * S(t * 45 + 4); };
-// nefes: göğüs kabarır, omuzlar kalkar (k derinlik, hz hız)
-const nefes = (p, t, k, hz = 1.5) => { const a = S(t * hz * 6.283), b = Math.max(0, a); p[9] -= k * .05 * a; p[6] -= k * .025 * a; p[1] += k * .006 * b; p[12] += k * .03 * a; };
+// nefes: yavaş ve kesintisiz (0,38 Hz), oyunun saatine bağlı: poz işlevi değişince evre sıçramaz. Eskiden 1,5-1,9 Hz'di; diz çökmüş Thor ileri geri titriyordu
+const zm = (h, t) => h.G ? h.G.time : t, nefes = (p, t, k) => { const a = S(t * 2.39), b = .5 + .5 * a; p[9] -= k * .030 * a; p[6] -= k * .015 * a; p[1] += k * .004 * b; p[12] += k * .018 * a; };
 
 // ---- yerde: sırtüstü serilmiş (baş çekiçten yana düşmüş), dizler yere serbest düşer
 const BAC = { FR: [-.20, .075, .85, 1.15, -.40], FL: [.36, .10, .52, .95, .60], tR: 0, tL: 0 };
@@ -30,7 +30,7 @@ const UCUS = clip(2.6, [
   [1.25, { ...SIRT, n: [.18, -.35, 0], L: [.46, -.12, -.04] }], [1.9, { ...SIRT }], [2.6, {}]]);
 // kökün yolu: f ilerleme (0-1), y yükseklik
 export const dusYol = t => { const f = t < .56 ? t * 1.104 : t < .86 ? .618 + (t - .56) * .733 : .838 + .162 * (1 - (1 - cl((t - .86) / .9, 0, 1)) ** 2); return { f, y: t < .56 ? Math.max(0, .42 + 2.75 * t - 6.25 * t * t) : t < .86 ? .26 * S(PI * (t - .56) / .30) : 0 }; };
-export const dusPoz = (h, fr, t) => { sample(UCUS, t, fr); const y0 = dusYol(t).y, r = h.rig; govde(r, fr); if (t > .86) { const w = ss(t, .86, 1.2); el(fr, -1, -.76, .07, -.24, w); el(fr, 1, .50, .065, .02, w); } if (t > 1.3) nefes(fr, t, .9, 1.9); yer(r, fr, y0); };
+export const dusPoz = (h, fr, t) => { sample(UCUS, t, fr); const y0 = dusYol(t).y, r = h.rig; govde(r, fr); if (t > .86) { const w = ss(t, .86, 1.2); el(fr, -1, -.76, .07, -.24, w); el(fr, 1, .50, .065, .02, w); } if (t > 1.3) nefes(fr, zm(h, t), .9, 1.9); yer(r, fr, y0); };
 
 // ---- doğrulma denemesi: sağ dirseğine yaslanır, çekice uzanır, kolu titrer, yeniden yığılır (3,4 sn)
 const DOGRUL = clip(3.4, [
@@ -41,11 +41,11 @@ const DOGRUL = clip(3.4, [
   [2.30, { h: [-.05, -.79, .05, -.94, 0, .50], L: [-.36, -.02, .50] }],
   [2.62, { h: [0, -.85, 0, -1.47, 0, .18], s: [.05, 0, .04], c: [.07, 0, 0], n: [.25, -.62, 0], L: [-.10, -.30, .22], k: .4, FL: [.36, .10, .52, .95, .6], FR: [-.20, .075, .85, 1.15, -.4] }],
   [3.0, { ...SIRT, L: [.22, -.34, .10], n: [.14, -.60, 0] }], [3.4, {}]]);
-export const dogrulPoz = (h, fr, t) => { sample(DOGRUL, t, fr); const r = h.rig; tit(fr, t, ss(t, 1.2, 1.9) * (1 - ss(t, 2.3, 2.5)) * (1.2 + 1.6 * ss(t, 1.9, 2.3))); govde(r, fr); const w = 1; el(fr, -1, mix(-.76, -.40, ss(t, .4, 1.2) * (1 - ss(t, 2.3, 2.7))), .07, mix(-.24, -.16, ss(t, .4, 1.2) * (1 - ss(t, 2.3, 2.7))), w); if (t < .6 || t > 2.75) el(fr, 1, mix(.50, .30, ss(t, 2.7, 3.1)), mix(.065, .30, ss(t, 2.7, 3.1)), mix(.02, .12, ss(t, 2.7, 3.1)), t < .6 ? 1 - ss(t, .2, .6) : ss(t, 2.75, 3.0)); nefes(fr, t, 1, 1.9); yer(r, fr); };
+export const dogrulPoz = (h, fr, t) => { sample(DOGRUL, t, fr); const r = h.rig; tit(fr, t, ss(t, 1.2, 1.9) * (1 - ss(t, 2.3, 2.5)) * (1.2 + 1.6 * ss(t, 1.9, 2.3))); govde(r, fr); const w = 1; el(fr, -1, mix(-.76, -.40, ss(t, .4, 1.2) * (1 - ss(t, 2.3, 2.7))), .07, mix(-.24, -.16, ss(t, .4, 1.2) * (1 - ss(t, 2.3, 2.7))), w); if (t < .6 || t > 2.75) el(fr, 1, mix(.50, .30, ss(t, 2.7, 3.1)), mix(.065, .30, ss(t, 2.7, 3.1)), mix(.02, .12, ss(t, 2.7, 3.1)), t < .6 ? 1 - ss(t, .2, .6) : ss(t, 2.75, 3.0)); nefes(fr, zm(h, t), 1, 1.9); yer(r, fr); };
 
 // ---- dua: sırtüstü, yüzü göğe döner (k: 0-1), "duyabiliyor musun"da eli göğe kalkar (e: 0-1)
 const GOK = { ...SIRT, n: [-.10, 0, 0], L: [.22, -.34, .10], c: [.03, 0, 0] };
-export const gokPoz = (h, fr, t, k, e = 0) => { const a = h._oa || (h._oa = { A: clip(1, [[0, { ...SIRT, L: [.22, -.34, .10], n: [.14, -.60, 0] }], [1, {}]]), B: clip(1, [[0, GOK], [1, {}]]), f: new Float32Array(fr.length) }); sample(a.A, 0, fr); sample(a.B, 0, a.f); for (let i = 0; i < fr.length; i++) fr[i] += (a.f[i] - fr[i]) * k; const r = h.rig; govde(r, fr); el(fr, -1, -.76, .07, -.24, 1); el(fr, 1, mix(.30, .16, e), mix(.30, .62, e), mix(.12, .10, e), 1); fr[40] = mix(.4, .05, e); nefes(fr, t, 1.1, 1.6); yer(r, fr); };
+export const gokPoz = (h, fr, t, k, e = 0) => { const a = h._oa || (h._oa = { A: clip(1, [[0, { ...SIRT, L: [.22, -.34, .10], n: [.14, -.60, 0] }], [1, {}]]), B: clip(1, [[0, GOK], [1, {}]]), f: new Float32Array(fr.length) }); sample(a.A, 0, fr); sample(a.B, 0, a.f); for (let i = 0; i < fr.length; i++) fr[i] += (a.f[i] - fr[i]) * k; const r = h.rig; govde(r, fr); el(fr, -1, -.76, .07, -.24, 1); el(fr, 1, mix(.30, .16, e), mix(.30, .62, e), mix(.12, .10, e), 1); fr[40] = mix(.4, .05, e); nefes(fr, zm(h, t), 1.1, 1.6); yer(r, fr); };
 
 // ---- diz çöküş: iki dizi yerde, topuklarına çökmüş, sol eli yere dayalı, başı önde
 const DZ = { FR: [-.15, .11, -.083, -2.90, -.06], FL: [.15, .11, -.083, -2.90, .06], tR: 0, tL: 0 };
@@ -57,11 +57,11 @@ const KALK = clip(2.6, [
   [1.45, { h: [0, -.70, .06, .10, 0, 0], s: [.30, 0, 0], c: [.24, 0, 0], n: [.45, 0, 0], R: [-.24, -.36, .22], L: [.30, -.44, .22], FR: [-.17, .10, .16, -.7, -.1], FL: [.18, .10, .20, -.7, .1], tR: .8, tL: .8 }],
   [2.1, { ...DIZ, h: [0, -.60, .04, .42, 0, 0], FR: [-.15, .12, -.07, -2.2, -.06], FL: [.15, .12, -.07, -2.2, .06], tR: .5, tL: .5 }],
   [2.6, { ...DIZ }]]);
-export const kalkPoz = (h, fr, t) => { sample(KALK, t, fr); const r = h.rig; govde(r, fr); const a = ss(t, .25, .7) * (1 - ss(t, 1.0, 1.4)); el(fr, -1, -.36, .06, -.40, a); el(fr, 1, .36, .06, -.38, a); el(fr, 1, .16, .25, .24, ss(t, 1.5, 2.0)); tit(fr, t, .5 * ss(t, .3, .8) * (1 - ss(t, 2.1, 2.5))); nefes(fr, t, 1, 1.7); yer(r, fr); };
+export const kalkPoz = (h, fr, t) => { sample(KALK, t, fr); const r = h.rig; govde(r, fr); const a = ss(t, .25, .7) * (1 - ss(t, 1.0, 1.4)); el(fr, -1, -.36, .06, -.40, a); el(fr, 1, .36, .06, -.38, a); el(fr, 1, .16, .25, .24, ss(t, 1.5, 2.0)); tit(fr, t, .5 * ss(t, .3, .8) * (1 - ss(t, 2.1, 2.5))); nefes(fr, zm(h, t), 1, 1.7); yer(r, fr); };
 // diz üstünde bekleyiş. o: { bas: baş eğimi (+ öne), yan: baş dönüşü, dik: 0-1 gövde doğrulur, ac: 0-1 göğsünü göğe açar, nf: nefes }
 const DIK = { ...DIZ, h: [0, -.56, .09, .10, 0, 0], s: [.08, 0, 0], c: [.04, 0, 0], n: [0, 0, 0], L: [.24, -.46, .22], R: [-.22, -.44, .20] }, AC = { ...DIZ, h: [0, -.50, .17, -.06, 0, 0], s: [-.08, 0, 0], c: [-.14, 0, 0], n: [-.50, 0, 0], R: [-.30, -.46, .20], W: [-.2, .3, .9], L: [.30, -.46, .20], Lq: [0, 0, -1.2], k: .1 };
 const KD = [DIZ, DIK, AC].map(p => clip(1, [[0, p], [1, {}]])), _f = [0, 1].map(() => new Float32Array(44));
-export const dizPoz = (h, fr, t, o = {}) => { sample(KD[0], 0, fr); const dk = o.dik || 0, ac = o.ac || 0; if (dk > 0) { sample(KD[1], 0, _f[0]); for (let i = 0; i < 44; i++) fr[i] += (_f[0][i] - fr[i]) * dk; } if (ac > 0) { sample(KD[2], 0, _f[1]); for (let i = 0; i < 44; i++) fr[i] += (_f[1][i] - fr[i]) * ac; } if (o.bas !== undefined) fr[12] = o.bas; fr[13] = o.yan || 0; fr[10] += (o.yan || 0) * .25; const r = h.rig; nefes(fr, t, o.nf ?? 1, 1.5); govde(r, fr); el(fr, 1, .16, .25, .24, (1 - dk) * (1 - ac)); yer(r, fr); };
+export const dizPoz = (h, fr, t, o = {}) => { sample(KD[0], 0, fr); const dk = o.dik || 0, ac = o.ac || 0; if (dk > 0) { sample(KD[1], 0, _f[0]); for (let i = 0; i < 44; i++) fr[i] += (_f[0][i] - fr[i]) * dk; } if (ac > 0) { sample(KD[2], 0, _f[1]); for (let i = 0; i < 44; i++) fr[i] += (_f[1][i] - fr[i]) * ac; } if (o.bas !== undefined) fr[12] = o.bas; fr[13] = o.yan || 0; fr[10] += (o.yan || 0) * .25; const r = h.rig; nefes(fr, zm(h, t), o.nf ?? 1, 1.5); govde(r, fr); el(fr, 1, .16, .25, .24, (1 - dk) * (1 - ac)); yer(r, fr); };
 
 // ---- Odin Force (t: sahne saati). 15,70 güç iner: gövde yay gibi gerilir · 17,0-17,86 çekice uzanır, yakalar · 17,86 ikinci dalga ·
 // 18,2-20,6 kalkar (önce sol diz, çekice yaslanır, sonra gövde, omuzlar geri, baş yukarı) · 21,1-23,4 gücü tutamaz: büzülür, ayakları yerden kesilir ·
@@ -99,6 +99,6 @@ const DENE = clip(2.4, [[0, { ...DIZ }],
   [.75, { h: [.03, -.46, .10, .42, 0, 0], s: [.26, 0, 0], c: [.20, 0, 0], n: [.30, 0, 0], R: [-.30, -.44, .22], L: [.26, -.34, .34], k: .8, FL: [.20, .09, .42, 0, .1], tL: 0 }],
   [1.25, { h: [.04, -.33, .14, .46, 0, .03], FR: [-.16, .13, -.10, -1.0, -.1], tR: 1 }], [1.55, { h: [.03, -.38, .12, .50, 0, -.04] }],
   [1.80, { h: [0, -.62, .04, .62, 0, 0], s: [.30, 0, 0], c: [.26, 0, 0], n: [.58, 0, 0], R: [-.26, -.50, .30], L: [.30, -.52, .30], ...DZ }], [2.4, { ...DIZ }]]);
-export const denePoz = (h, fr, t) => { if (t < 2.6) return kalkPoz(h, fr, t); const u = t - 2.6, r = h.rig; sample(DENE, u, fr); tit(fr, t, 1.6 * ss(u, .5, 1.25) * (1 - ss(u, 1.55, 1.8))); nefes(fr, t, 1, 1.8); govde(r, fr); const w = ss(u, 1.6, 1.8) * (1 - ss(u, 2.3, 3.2)); el(fr, -1, -.34, .06, .52, w); el(fr, 1, .34, .06, .52, w); el(fr, 1, .16, .25, .24, 1 - ss(u, .3, .6) + ss(u, 2.6, 3.2)); el(fr, 1, .20, .50, .40, ss(u, .5, .75) * (1 - ss(u, 1.5, 1.7))); yer(r, fr); };
+export const denePoz = (h, fr, t) => { if (t < 2.6) return kalkPoz(h, fr, t); const u = t - 2.6, r = h.rig; sample(DENE, u, fr); tit(fr, t, 1.6 * ss(u, .5, 1.25) * (1 - ss(u, 1.55, 1.8))); nefes(fr, zm(h, t), 1, 1.8); govde(r, fr); const w = ss(u, 1.6, 1.8) * (1 - ss(u, 2.3, 3.2)); el(fr, -1, -.34, .06, .52, w); el(fr, 1, .34, .06, .52, w); el(fr, 1, .16, .25, .24, 1 - ss(u, .3, .6) + ss(u, 2.6, 3.2)); el(fr, 1, .20, .50, .40, ss(u, .5, .75) * (1 - ss(u, 1.5, 1.7))); yer(r, fr); };
 // Viktor'un tepkisi: kolunu yüzüne siper eder, geri savrulur (boss.js cineP için düz poz)
 export const SIPER = clip(1, [[0, { h: [0, .06, 0, -.52, .55, .10], s: [-.10, .16, 0], c: [-.14, .22, 0], n: [.34, -.60, 0], R: [-.60, .02, -.22], W: [-.6, .2, .6], L: [.06, .40, .30], Lq: [0, 0, 0], g: 0, k: .9, sl: .3, eL: .9, FR: [-.13, .06, -.34, 1.1, -.2], FL: [.15, .50, .20, .2, .1] }], [1, {}]]).K[0].p; // geri savrulur: gövde geride ve yan dönük, sol kolu yüzünün önünde, sağ kolu geride, bir dizi karnına çekik

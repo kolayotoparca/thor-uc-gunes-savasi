@@ -2,6 +2,10 @@
 
 Dosyada ücretli yayıncı imzası yok. Windows uyarı verirse "Ek bilgi", sonra "Yine de çalıştır"a bas.
 
+**2.0.4 düzeltmeleri**
+- Odin Force sahnesi: Thor diz çökmüşken ileri geri titremez (tek, yavaş nefes); düşüş, kalkma ve diz çökme geçişleri sıçramasız.
+- Odin'in sesindeki ayrık yankılar kaldırıldı (söz yineleniyor gibi duyuluyordu); çift okunmuş iki kayıt kesildi.
+
 **2.0.3 düzeltmeleri**
 - Odin Force sahnesi yeniden kuruldu: Thor'un düşüşü tek ve kesintisiz (kalkıp yeniden yatma hatası giderildi); balta elinden fırlayıp yere saplanır, güç gelince eline uçar; Thor Odin'e yakarır, Odin göklerden gürleyerek yanıt verir (sahnenin 23 repliği yeniden yazıldı); başlık "Odin Force Uyanıyor"; sahne sonunda kamera sıfırlanır.
 - Odin'in sesi daha kalın ve gür.
