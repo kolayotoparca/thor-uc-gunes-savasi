@@ -4,6 +4,7 @@ Dosyada ücretli yayıncı imzası yok. Windows uyarı verirse "Ek bilgi", sonra
 
 **2.0.4 düzeltmeleri**
 - Odin Force sahnesi: Thor diz çökmüşken ileri geri titremez (tek, yavaş nefes); düşüş, kalkma ve diz çökme geçişleri sıçramasız.
+- Bütün bölümler baştan açık: Hikâye akışından, oyunu bitirmeden ve kayıt olmadan da istediğin bölümden başlayabilirsin.
 - Odin'in sesindeki ayrık yankılar kaldırıldı (söz yineleniyor gibi duyuluyordu); çift okunmuş iki kayıt kesildi.
 
 **2.0.3 düzeltmeleri**

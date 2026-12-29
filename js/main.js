@@ -83,7 +83,7 @@ G.kesifAc = geri => {
   G.state = 'akis'; G.ui.kesifler(() => { G.state = 'pause'; if (geri) geri(); else G.resume(); });
 };
 // akış ekranından bir göreve geç: en ileri görev kayıtta kalır, görev baştan (aşamasız) oynanır
-G.bolumOyna = i => { gelYaz(); const s = kayit(1); if (!s || !BEATS[i] || i > s.enb) return false; delete s.as; delete s.bit; G.save.put({ ...s, beat: i, label: BEATS[i].n }); G.mb = -1; G.startStory(i); return true; };
+G.bolumOyna = i => { gelYaz(); const s = kayit(1); if (!BEATS[i]) return false; if (!s) { G.mb = -1; G.startStory(i, true); return true; } /* kayıt yokken seçilen bölümden yeni oyun */ delete s.as; delete s.bit; G.save.put({ ...s, beat: i, label: BEATS[i].n }); G.mb = -1; G.startStory(i); return true; };
 G.resume = () => { play(); if (G.bmK) G.audio.loop('beam', G.bmK); G.bmK = 0; };
 G.choose = () => new Promise(r => { }); G.pick = cb => { const h = G.hero, a = UPS.filter(u => h.up[u.k] < 3).sort(() => R() - .5).slice(0, 3).map(u => ({ ...u, l: h.up[u.k] })); if (!a.length) return cb(); G.state = 'pick'; G.input.on = false; G.input.unlock(); G.audio.play('ready'); const f = u => { h.up[u.k]++; izYaz(G, `Gök armağanı: ${u.n} ${h.up[u.k]}`); if (u.k === 'hp') h.hp = h.maxHp; h.heal(40); G.audio.sting('up'); play(); cb(); }; G.ui.upgrade(a, f); G.pickNow = () => { G.ui.hide(); f(a[0]); }; };
 G.toMenu = () => { gelYaz(); G.susK = false; if (G.audio.ready) G.audio.start(); kes(); G.clear(); G.state = 'menu'; G.endless = false; G.over = 0; G.input.on = false; G.input.unlock(); G.ui.hud(false); G.fade(0, 1.2); G.audio.hush(1); G.audio.cueSus?.(.5); G.audio.music('m_menu'); G.story.menu(); G.ui.menu(); };
